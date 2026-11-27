@@ -1,0 +1,110 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - img [ref=e4]
+    - generic [ref=e5]:
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link " Homepage" [ref=e10] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e11]: 
+            - text: Homepage
+        - listitem [ref=e12]:
+          - link "  Single UI Elements" [ref=e13] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e14]: 
+            - generic [ref=e15]: 
+            - text: Single UI Elements
+        - listitem [ref=e16]:
+          - link "  Forms" [ref=e17] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e18]: 
+            - generic [ref=e19]: 
+            - text: Forms
+          - list [ref=e20]:
+            - listitem [ref=e21]:
+              - link "Practice Form" [ref=e22] [cursor=pointer]:
+                - /url: /forms/practice-form
+      - generic [ref=e23]:
+        - generic [ref=e25]:
+          - heading "Student Registration Form" [level=5] [ref=e26]
+          - generic [ref=e27]:
+            - generic [ref=e29]:
+              - generic [ref=e30]: First Name*
+              - textbox "First Name*" [ref=e31]:
+                - /placeholder: First Name
+            - generic [ref=e33]:
+              - generic [ref=e34]: Last Name*
+              - textbox "Last Name*" [ref=e35]:
+                - /placeholder: Last Name
+          - generic [ref=e36]:
+            - generic [ref=e37]: Email
+            - textbox "Email" [ref=e38]:
+              - /placeholder: name@example.com
+          - generic [ref=e39]:
+            - generic [ref=e40]: Gender*
+            - generic [ref=e41]:
+              - generic [ref=e42]:
+                - radio "Male" [ref=e43]
+                - generic [ref=e44]: Male
+              - generic [ref=e45]:
+                - radio "Female" [ref=e46]
+                - generic [ref=e47]: Female
+              - generic [ref=e48]:
+                - radio "Other" [ref=e49]
+                - generic [ref=e50]: Other
+          - generic [ref=e51]:
+            - generic [ref=e52]: Mobile (10 Digits)*
+            - textbox "Mobile (10 Digits)*" [ref=e53]:
+              - /placeholder: Mobile Number
+          - generic [ref=e54]:
+            - generic [ref=e55]: Date of Birth
+            - generic [ref=e56]:
+              - textbox "Date of Birth" [ref=e57] [cursor=pointer]: 17 Nov 2026
+              - button "event" [ref=e58] [cursor=pointer]:
+                - generic [ref=e59]: event
+          - generic [ref=e60]:
+            - generic [ref=e61]: Subjects
+            - textbox "Type to search subjects..." [ref=e63]
+          - generic [ref=e64]:
+            - generic [ref=e65]: Hobbies
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - checkbox "Sports" [ref=e68]
+                - generic [ref=e69]: Sports
+              - generic [ref=e70]:
+                - checkbox "Reading" [ref=e71]
+                - generic [ref=e72]: Reading
+              - generic [ref=e73]:
+                - checkbox "Music" [ref=e74]
+                - generic [ref=e75]: Music
+          - generic [ref=e76]:
+            - generic [ref=e77]: Picture
+            - button "Picture" [ref=e79] [cursor=pointer]
+          - generic [ref=e80]:
+            - generic [ref=e81]: Current Address
+            - textbox "Current Address" [ref=e82]
+          - generic [ref=e83]:
+            - generic [ref=e85]:
+              - generic [ref=e86]: State
+              - generic [ref=e89] [cursor=pointer]: Select State
+            - generic [ref=e92]:
+              - generic [ref=e93]: City
+              - generic [ref=e94]:
+                - generic:
+                  - generic: Select City
+          - button "Submit" [ref=e95] [cursor=pointer]
+        - generic [ref=e96]: Ad placeholder - This element may overlap with form fields during automation
+  - generic [ref=e97]:
+    - link "Contact" [ref=e98] [cursor=pointer]:
+      - /url: /contact/
+    - link "What's new" [ref=e99] [cursor=pointer]:
+      - /url: /whats_new/
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - text: "© 2026 Copyright:"
+      - link "www.qa-practice.com" [ref=e102] [cursor=pointer]:
+        - /url: https://www.qa-practice.com/
+```

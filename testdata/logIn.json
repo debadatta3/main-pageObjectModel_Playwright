@@ -1,0 +1,14 @@
+[
+    {
+        "url":"http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login",
+        "username": "Ravi",
+        "password": "12345",
+        "title": "orangehrm"
+    },
+    { 
+        "url" : "http://orangehrm.qedgetech.com/",
+        "username":"Admin",
+        "password":"Qedge123!@#",
+        "incorrectPassword" :"ranga"
+    }   
+]

@@ -1,0 +1,3 @@
+3
+undefined
+[ 'd', 'b', 'c' ]

@@ -1,0 +1,3 @@
+confirm
+Select Ok or Cancel
+[ '\n    You selected\n    Ok\n    ' ]

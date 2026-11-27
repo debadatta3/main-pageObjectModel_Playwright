@@ -1,0 +1,1 @@
+getByRole('table').locator('tbody').locator('tr')

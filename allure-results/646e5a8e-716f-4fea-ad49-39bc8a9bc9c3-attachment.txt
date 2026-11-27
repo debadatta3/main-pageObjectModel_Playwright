@@ -1,0 +1,21 @@
+APIResponse: 405 Method Not Allowed
+  Date: Fri, 20 Nov 2026 06:03:10 GMT
+  Content-Type: application/json;charset=UTF-8
+  Transfer-Encoding: chunked
+  Connection: keep-alive
+  Server: cloudflare
+  Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+  Vary: Origin
+  Vary: Access-Control-Request-Method
+  Vary: Access-Control-Request-Headers
+  Allow: PUT, DELETE, PATCH, GET
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+  Pragma: no-cache
+  Expires: 0
+  X-Frame-Options: DENY
+  cf-cache-status: DYNAMIC
+  Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vC68cYwvf8E44uAcHAkJPgPDtWZr3RxdauhtRHrvlA2Ztg7x5jCifPzknusiGgKlcG0GE%2Fc2QjvUtjBhSr14AeFTBr1hxVcTUTpE8qW9GK4Jyt4H%2Bz2KOGRCBpHfft8CeGEaOdw%2F2dJnmHxZxC6EGk3n"}]}
+  CF-RAY: a5d53ffc190970a0-SIN
+  alt-svc: h3=":443"; ma=86400

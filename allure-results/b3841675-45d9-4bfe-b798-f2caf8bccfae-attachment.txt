@@ -1,0 +1,47 @@
+APIResponse: 200 OK
+  Date: Thu, 19 Nov 2026 05:55:38 GMT
+  Content-Type: application/json; charset=utf-8
+  Transfer-Encoding: chunked
+  Connection: keep-alive
+  Access-Control-Allow-Origin: *
+  Access-Control-Expose-Headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+  Cache-Control: public, max-age=30
+  Cdn-Cache-Control: no-store
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: cross-origin
+  Etag: W/"64a-u8E0TKsw8yebkF34MWHvT19LNBM"
+  Link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+  Link: <https://reqres.in/api/users?page=1>; rel="first", <https://reqres.in/api/users?page=2>; rel="next", <https://reqres.in/api/users?page=2>; rel="last"
+  Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+  Origin-Agent-Cluster: ?1
+  Ratelimit-Limit: 20
+  Ratelimit-Policy: 20;w=60
+  Ratelimit-Remaining: 18
+  Ratelimit-Reset: 50
+  Referrer-Policy: strict-origin-when-cross-origin
+  Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=4RqU8%2BTJpvydzotWWyK4K9aKYzLNtwazuZ5T%2BwyqfsY%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1795067738"}],"max_age":3600}
+  Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=4RqU8%2BTJpvydzotWWyK4K9aKYzLNtwazuZ5T%2BwyqfsY%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1795067738"
+  Server: cloudflare
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Via: 1.1 heroku-router
+  X-Content-Type-Options: nosniff
+  X-Dns-Prefetch-Control: off
+  X-Download-Options: noopen
+  X-Frame-Options: DENY
+  X-Permitted-Cross-Domain-Policies: none
+  X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+  X-Ratelimit-Limit: 40
+  X-Ratelimit-Remaining: 38
+  X-Ratelimit-Reset: 1795132800
+  X-Reqres-Docs: https://reqres.in
+  X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+  X-Reqres-Templates: https://app.reqres.in/templates
+  X-Reqres-Tip: Create your own backend with persistent data - app.reqres.in/dashboard
+  X-Reqres-Upgrade: https://app.reqres.in/upgrade
+  X-Request-Id: 771f64c8-bf86-876e-8fb8-71ce7e4ffc59
+  X-Robots-Tag: noindex, nofollow
+  X-Total-Count: 12
+  X-Xss-Protection: 0
+  cf-cache-status: BYPASS
+  Content-Encoding: br
+  CF-RAY: a5ccf795585e78ab-FRA

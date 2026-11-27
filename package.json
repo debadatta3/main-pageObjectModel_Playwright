@@ -1,0 +1,19 @@
+{
+  "name": "playwright-workplace",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "smokeTest": "npx playwright test --grep \"@smoke\"",
+    "regressionTest": "npx playwright test --grep \"@regression\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^24.10.1",
+    "allure-playwright": "^3.6.0",
+    "xlsx": "^0.18.5"
+  }
+}

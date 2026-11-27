@@ -1,0 +1,199 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - img [ref=e4]
+    - generic [ref=e5]:
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link " Homepage" [ref=e10] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e11]: 
+            - text: Homepage
+        - listitem [ref=e12]:
+          - link "  Single UI Elements" [ref=e13] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e14]: 
+            - generic [ref=e15]: 
+            - text: Single UI Elements
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link "Inputs" [ref=e18] [cursor=pointer]:
+                - /url: /elements/input
+            - listitem [ref=e19]:
+              - link "Buttons" [ref=e20] [cursor=pointer]:
+                - /url: /elements/button
+            - listitem [ref=e21]:
+              - link "Checkbox" [ref=e22] [cursor=pointer]:
+                - /url: /elements/checkbox
+            - listitem [ref=e23]:
+              - link "Select" [ref=e24] [cursor=pointer]:
+                - /url: /elements/select
+            - listitem [ref=e25]:
+              - link "New tab" [ref=e26] [cursor=pointer]:
+                - /url: /elements/new_tab
+            - listitem [ref=e27]:
+              - link "Text area" [ref=e28] [cursor=pointer]:
+                - /url: /elements/textarea
+            - listitem [ref=e29]:
+              - link "Alerts" [ref=e30] [cursor=pointer]:
+                - /url: /elements/alert
+            - listitem [ref=e31]:
+              - link "Drag and Drop" [ref=e32] [cursor=pointer]:
+                - /url: /elements/dragndrop
+            - listitem [ref=e33]:
+              - link "Iframes" [ref=e34] [cursor=pointer]:
+                - /url: /elements/iframe/iframe_page
+            - listitem [ref=e35]:
+              - link "Pop-Up" [ref=e36] [cursor=pointer]:
+                - /url: /elements/popup
+        - listitem [ref=e37]:
+          - link "  Forms" [ref=e38] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e39]: 
+            - generic [ref=e40]: 
+            - text: Forms
+      - generic [ref=e41]:
+        - heading "Iframes" [level=1] [ref=e42]
+        - list [ref=e43]:
+          - listitem [ref=e44]:
+            - link "Iframe" [ref=e45] [cursor=pointer]:
+              - /url: /elements/iframe/iframe_page
+        - iframe [ref=e46]:
+          - generic [ref=f1e2]:
+            - banner [ref=f1e3]:
+              - generic [ref=f1e5]:
+                - link "Album" [ref=f1e6] [cursor=pointer]:
+                  - /url: "#"
+                  - img [ref=f1e7]
+                  - strong [ref=f1e10]: Album
+                - button "Toggle navigation" [ref=f1e11] [cursor=pointer]
+            - main [ref=f1e13]:
+              - generic [ref=f1e16]:
+                - heading "Album example" [level=1] [ref=f1e17]
+                - paragraph [ref=f1e18]: Something short and leading about the collection below—its contents, the creator, etc. Make it short and sweet, but not too short so folks don’t simply skip over it entirely.
+                - paragraph [ref=f1e19]:
+                  - link "Main call to action" [ref=f1e20] [cursor=pointer]:
+                    - /url: "#"
+                  - link "Secondary action" [ref=f1e21] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f1e24]:
+                - generic [ref=f1e26]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e27]':
+                    - generic [ref=f1e29]: Thumbnail
+                  - generic [ref=f1e30]:
+                    - paragraph [ref=f1e31]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e32]:
+                      - generic [ref=f1e33]:
+                        - button "View" [ref=f1e34] [cursor=pointer]
+                        - button "Edit" [ref=f1e35] [cursor=pointer]
+                      - generic [ref=f1e36]: 9 mins
+                - generic [ref=f1e38]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e39]':
+                    - generic [ref=f1e41]: Thumbnail
+                  - generic [ref=f1e42]:
+                    - paragraph [ref=f1e43]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e44]:
+                      - generic [ref=f1e45]:
+                        - button "View" [ref=f1e46] [cursor=pointer]
+                        - button "Edit" [ref=f1e47] [cursor=pointer]
+                      - generic [ref=f1e48]: 9 mins
+                - generic [ref=f1e50]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e51]':
+                    - generic [ref=f1e53]: Thumbnail
+                  - generic [ref=f1e54]:
+                    - paragraph [ref=f1e55]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e56]:
+                      - generic [ref=f1e57]:
+                        - button "View" [ref=f1e58] [cursor=pointer]
+                        - button "Edit" [ref=f1e59] [cursor=pointer]
+                      - generic [ref=f1e60]: 9 mins
+                - generic [ref=f1e62]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e63]':
+                    - generic [ref=f1e65]: Thumbnail
+                  - generic [ref=f1e66]:
+                    - paragraph [ref=f1e67]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e68]:
+                      - generic [ref=f1e69]:
+                        - button "View" [ref=f1e70] [cursor=pointer]
+                        - button "Edit" [ref=f1e71] [cursor=pointer]
+                      - generic [ref=f1e72]: 9 mins
+                - generic [ref=f1e74]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e75]':
+                    - generic [ref=f1e77]: Thumbnail
+                  - generic [ref=f1e78]:
+                    - paragraph [ref=f1e79]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e80]:
+                      - generic [ref=f1e81]:
+                        - button "View" [ref=f1e82] [cursor=pointer]
+                        - button "Edit" [ref=f1e83] [cursor=pointer]
+                      - generic [ref=f1e84]: 9 mins
+                - generic [ref=f1e86]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e87]':
+                    - generic [ref=f1e89]: Thumbnail
+                  - generic [ref=f1e90]:
+                    - paragraph [ref=f1e91]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e92]:
+                      - generic [ref=f1e93]:
+                        - button "View" [ref=f1e94] [cursor=pointer]
+                        - button "Edit" [ref=f1e95] [cursor=pointer]
+                      - generic [ref=f1e96]: 9 mins
+                - generic [ref=f1e98]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e99]':
+                    - generic [ref=f1e101]: Thumbnail
+                  - generic [ref=f1e102]:
+                    - paragraph [ref=f1e103]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e104]:
+                      - generic [ref=f1e105]:
+                        - button "View" [ref=f1e106] [cursor=pointer]
+                        - button "Edit" [ref=f1e107] [cursor=pointer]
+                      - generic [ref=f1e108]: 9 mins
+                - generic [ref=f1e110]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e111]':
+                    - generic [ref=f1e113]: Thumbnail
+                  - generic [ref=f1e114]:
+                    - paragraph [ref=f1e115]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e116]:
+                      - generic [ref=f1e117]:
+                        - button "View" [ref=f1e118] [cursor=pointer]
+                        - button "Edit" [ref=f1e119] [cursor=pointer]
+                      - generic [ref=f1e120]: 9 mins
+                - generic [ref=f1e122]:
+                  - 'img "Placeholder: Thumbnail" [ref=f1e123]':
+                    - generic [ref=f1e125]: Thumbnail
+                  - generic [ref=f1e126]:
+                    - paragraph [ref=f1e127]: This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.
+                    - generic [ref=f1e128]:
+                      - generic [ref=f1e129]:
+                        - button "View" [ref=f1e130] [cursor=pointer]
+                        - button "Edit" [ref=f1e131] [cursor=pointer]
+                      - generic [ref=f1e132]: 9 mins
+            - contentinfo [ref=f1e133]:
+              - generic [ref=f1e134]:
+                - paragraph [ref=f1e135]:
+                  - link "Back to top" [ref=f1e136] [cursor=pointer]:
+                    - /url: "#"
+                - paragraph [ref=f1e137]: Album example is © Bootstrap, but please download and customize it for yourself!
+                - paragraph [ref=f1e138]:
+                  - text: New to Bootstrap?
+                  - link "Visit the homepage" [ref=f1e139] [cursor=pointer]:
+                    - /url: /
+                  - text: or read our
+                  - link "getting started guide" [ref=f1e140] [cursor=pointer]:
+                    - /url: ../getting-started/introduction/
+                  - text: .
+        - button "Requirements:" [ref=e47] [cursor=pointer]:
+          - img [ref=e48]
+          - text: "Requirements:"
+  - generic [ref=e50]:
+    - link "Contact" [ref=e51] [cursor=pointer]:
+      - /url: /contact/
+    - link "What's new" [ref=e52] [cursor=pointer]:
+      - /url: /whats_new/
+  - contentinfo [ref=e53]:
+    - generic [ref=e54]:
+      - text: "© 2026 Copyright:"
+      - link "www.qa-practice.com" [ref=e55] [cursor=pointer]:
+        - /url: https://www.qa-practice.com/
+```

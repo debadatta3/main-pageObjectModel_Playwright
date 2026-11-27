@@ -1,0 +1,2192 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+      - generic [ref=e8]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: vacuum
+          - textbox "Search for trending items" [ref=e12]
+        - generic: .
+      - generic [ref=e14]:
+        - generic [ref=e16] [cursor=pointer]:
+          - generic [ref=e17]: Ship to
+          - generic [ref=e18]:
+            - img [ref=e19]
+            - generic [ref=e20]: / EN
+            - generic [ref=e21]: / USD
+        - text: 
+      - link "Hello, Sign in Account & Order" [ref=e24] [cursor=pointer]:
+        - /url: https://www.geekbuying.com/login?position=headcommon
+        - generic [ref=e25]: Hello, Sign in
+        - generic [ref=e26]: Account & Order
+      - generic [ref=e27] [cursor=pointer]:
+        - link [ref=e28]:
+          - /url: https://www.geekbuying.com/shoppingcart
+        - generic:
+          - generic:
+            - generic:
+              - list
+    - generic [ref=e30]:
+      - generic [ref=e33] [cursor=pointer]: Categories
+      - generic [ref=e34]:
+        - link "New" [ref=e36] [cursor=pointer]:
+          - /url: /newarrival
+        - link "Best Sellers" [ref=e38] [cursor=pointer]:
+          - /url: /bestselling
+        - link "Brand" [ref=e40] [cursor=pointer]:
+          - /url: /brand
+        - link "Deals" [ref=e42] [cursor=pointer]:
+          - /url: /deals
+        - link "Coupon" [ref=e44] [cursor=pointer]:
+          - /url: /coupon
+        - link "App Only" [ref=e46] [cursor=pointer]:
+          - /url: /apponly
+        - generic [ref=e48] [cursor=pointer]:
+          - text: Guides & Blogs
+          - img [ref=e49]
+        - link "Refurbished" [ref=e52] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/refurbished
+        - link "Affiliate Picks" [ref=e54] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/curatedpicks.html
+  - generic [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - link "Sports Outdoors" [ref=e60] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/E-Bikes-Scooters-Wheels-1794
+          - img "Sports Outdoors" [ref=e61]
+        - link "3D Printers" [ref=e63] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/3D-Printers-Accessories-1544
+          - img "3D Printers" [ref=e64]
+      - generic [ref=e65]:
+        - list [ref=e69]:
+          - listitem [ref=e70]:
+            - link "Creality Falcon T1 Laser Engraver" [ref=e71] [cursor=pointer]:
+              - /url: https://promotion.geekbuying.com/promotion/creality_falcon_t1_laser_engraver_sale
+              - img "Creality Falcon T1 Laser Engraver" [ref=e72]
+        - link "Smart Home" [ref=e81] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/Smart-Home-1708
+          - img "Smart Home" [ref=e82]
+      - generic [ref=e83]:
+        - link "Portable Power" [ref=e85] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/Outdoor-Generators-Portable-Power-1279
+          - img "Portable Power" [ref=e86]
+        - link "Brand" [ref=e88] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/brand
+          - img "Brand" [ref=e89]
+        - link "Outlet" [ref=e91] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/topic/outlet-deals-17266
+          - img "Outlet" [ref=e92]
+    - generic [ref=e93]:
+      - heading "Millions Trust Us" [level=2] [ref=e94]:
+        - generic [ref=e95]: Millions
+        - text: Trust Us
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100]: 5M+
+          - paragraph [ref=e101]: Trusted by 5M+ Users
+        - generic [ref=e102]:
+          - generic [ref=e103]: 1000+
+          - paragraph [ref=e104]: Curated Brands
+        - generic [ref=e105]:
+          - generic [ref=e106]: Trustpilot
+          - paragraph [ref=e107]: Verified Store
+        - generic [ref=e108]:
+          - generic [ref=e109]: Local Warehouses
+          - paragraph [ref=e110]: 24-Hour Dispatch
+        - generic [ref=e111]:
+          - generic [ref=e112]: Customer Support
+          - paragraph [ref=e113]: 24/7 Live Chat
+        - generic [ref=e114]:
+          - generic [ref=e115]: 1-2 Year Warranty
+          - paragraph [ref=e116]: EU-Based Warranty Support
+        - generic [ref=e117]:
+          - generic [ref=e118]: 5M+
+          - paragraph [ref=e119]: Trusted by 5M+ Users
+        - generic [ref=e120]:
+          - generic [ref=e121]: 1000+
+          - paragraph [ref=e122]: Curated Brands
+        - generic [ref=e123]:
+          - generic [ref=e124]: Trustpilot
+          - paragraph [ref=e125]: Verified Store
+        - generic [ref=e126]:
+          - generic [ref=e127]: Local Warehouses
+          - paragraph [ref=e128]: 24-Hour Dispatch
+        - generic [ref=e129]:
+          - generic [ref=e130]: Customer Support
+          - paragraph [ref=e131]: 24/7 Live Chat
+        - generic [ref=e132]:
+          - generic [ref=e133]: 1-2 Year Warranty
+          - paragraph [ref=e134]: EU-Based Warranty Support
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - heading "Deal of the Day" [level=2] [ref=e137]
+        - generic [ref=e138]:
+          - generic [ref=e139]: "13"
+          - emphasis [ref=e140]: ":"
+          - generic [ref=e141]: "39:"
+          - emphasis [ref=e142]: ":"
+          - generic [ref=e143]: "32"
+        - link "See More" [ref=e144] [cursor=pointer]:
+          - /url: /deals
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e147] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html
+            - img "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e148]
+          - generic [ref=e149]: 8% OFF
+          - generic [ref=e150]:
+            - text: $550.49
+            - deletion [ref=e151]: $599.99
+          - generic [ref=e155]: 99 Left
+        - generic [ref=e156]:
+          - 'link "Mecpow H44: Laser Bed 440×440×22mm" [ref=e157] [cursor=pointer]':
+            - /url: https://www.geekbuying.com/item/Mecpow-H44-440-440-22mm-Laser-Bed-520777.html
+            - 'img "Mecpow H44: Laser Bed 440×440×22mm" [ref=e158]'
+          - generic [ref=e159]: 34% OFF
+          - generic [ref=e160]:
+            - text: $39.39
+            - deletion [ref=e161]: $59.99
+          - generic [ref=e165]: 200 Left
+        - generic [ref=e166]:
+          - link "Tronsmart Mirtune C3 Plus Portable Outdoor Speaker, 50W Stereo Sound, Bluetooth 6.0, IPX7 Waterproof, Auracast™ Multi-Speaker Sync, Up to 12H Playtime, USB-C Charging - Black" [ref=e167] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Mirtune-C3-Plus-Portable-Outdoor-Speaker-Black-531714.html
+            - img "Tronsmart Mirtune C3 Plus Portable Outdoor Speaker, 50W Stereo Sound, Bluetooth 6.0, IPX7 Waterproof, Auracast™ Multi-Speaker Sync, Up to 12H Playtime, USB-C Charging - Black" [ref=e168]
+          - generic [ref=e169]: 44% OFF
+          - generic [ref=e170]:
+            - text: $56.28
+            - deletion [ref=e171]: $99.99
+          - generic [ref=e175]: 118 Left
+        - generic [ref=e176]:
+          - link "Bending Tube For JIMMY H11 Pro / H8 Flex / H10 Flex / H10 Pro / H9 Flex / H9 Pro / JV85 Pro / JV85" [ref=e177] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIMMY-Bending-Tube-530996.html
+            - img "Bending Tube For JIMMY H11 Pro / H8 Flex / H10 Flex / H10 Pro / H9 Flex / H9 Pro / JV85 Pro / JV85" [ref=e178]
+          - generic [ref=e179]: 1% OFF
+          - generic [ref=e180]:
+            - text: $49.52
+            - deletion [ref=e181]: $49.99
+          - generic [ref=e185]: 3 Left
+        - generic [ref=e186]:
+          - link "BOYUEDA Q7 Pro Max Electric Scooter, 1600W*2 Motor, 52V 28AH Battery, 10-inch Tire, 70km/h Max Speed, 110km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, LCD Display" [ref=e187] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-Q7-Pro-Max-1600W-2-52V-28AH-Electric-Scooter-526249.html
+            - img "BOYUEDA Q7 Pro Max Electric Scooter, 1600W*2 Motor, 52V 28AH Battery, 10-inch Tire, 70km/h Max Speed, 110km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, LCD Display" [ref=e188]
+          - generic [ref=e189]: 12% OFF
+          - generic [ref=e190]:
+            - text: $876.96
+            - deletion [ref=e191]: $997.99
+          - generic [ref=e195]: 77 Left
+        - generic [ref=e196]:
+          - link "FOSSiBOT F2400 Portable Power Station, 2048Wh LiFePO4 Battery 2400W Output Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, Input Power Adjustment Knob, Bidirectional Inverter - Green" [ref=e197] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F2400-2048Wh-Portable-Power-Station-Green-518992.html
+            - img "FOSSiBOT F2400 Portable Power Station, 2048Wh LiFePO4 Battery 2400W Output Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, Input Power Adjustment Knob, Bidirectional Inverter - Green" [ref=e198]
+          - generic [ref=e199]: 56% OFF
+          - generic [ref=e200]:
+            - text: $843.18
+            - deletion [ref=e201]: $1,899.99
+          - generic [ref=e205]: 188 Left
+        - generic [ref=e206]:
+          - link "NECESPOW S2400 Portable Power Station, 2400W Output, 2048Wh LiFePO₄ Battery, 13 Ports, 1.5H Fast Charging, 20ms UPS Backup, App Control, for Outdoor/RV/Home Use" [ref=e207] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/NECESPOW-S2400-2400W-2048Wh-Portable-Power-Station-530982.html
+            - img "NECESPOW S2400 Portable Power Station, 2400W Output, 2048Wh LiFePO₄ Battery, 13 Ports, 1.5H Fast Charging, 20ms UPS Backup, App Control, for Outdoor/RV/Home Use" [ref=e208]
+          - generic [ref=e209]: 25% OFF
+          - generic [ref=e210]:
+            - text: $674.32
+            - deletion [ref=e211]: $899.99
+          - generic [ref=e215]: 189 Left
+        - generic [ref=e216]:
+          - 'link "Mecpow R1: 1064nm 1.2W IR Laser Module for X3 Series/M1 Series/X4 Series/X5 Series/Creality Falcon A1" [ref=e217] [cursor=pointer]':
+            - /url: https://www.geekbuying.com/item/Mecpow-R1-1064nm-1-2W-Infrared-Laser-Module-530259.html
+            - 'img "Mecpow R1: 1064nm 1.2W IR Laser Module for X3 Series/M1 Series/X4 Series/X5 Series/Creality Falcon A1" [ref=e218]'
+          - generic [ref=e219]: 3% OFF
+          - generic [ref=e220]:
+            - text: $212.77
+            - deletion [ref=e221]: $220.00
+          - generic [ref=e225]: 23 Left
+    - generic [ref=e226]:
+      - heading "Trending Categories" [level=2] [ref=e228]
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - link " Adventure On Every Ride" [ref=e231] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Sports-Outdoors-1241
+            - text: 
+            - img "Adventure On Every Ride" [ref=e232]
+          - heading "Adventure On Every Ride" [level=3] [ref=e233]
+          - paragraph [ref=e234]: Explore scenic routes and daily commutes with electric rides built for comfort and performance.
+          - link [ref=e235] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Sports-Outdoors-1241
+        - generic [ref=e236]:
+          - link " Craft Ideas Into Reality" [ref=e237] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Laser-Engravers-Cutters-2188
+            - text: 
+            - img "Craft Ideas Into Reality" [ref=e238]
+          - heading "Craft Ideas Into Reality" [level=3] [ref=e239]
+          - paragraph [ref=e240]: Bring every creative idea to life with professional engraving performance and incredible savings.
+          - link [ref=e241] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Laser-Engravers-Cutters-2188
+        - generic [ref=e242]:
+          - link " Better Living Starts Here" [ref=e243] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Smart-Home-Garden-174
+            - text: 
+            - img "Better Living Starts Here" [ref=e244]
+          - heading "Better Living Starts Here" [level=3] [ref=e245]
+          - paragraph [ref=e246]: Discover smarter products for cleaning, cooking, exercising, and relaxing comfortably at home.
+          - link [ref=e247] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/category/Smart-Home-Garden-174
+    - generic [ref=e248]:
+      - generic [ref=e249]:
+        - heading "New For You" [level=2] [ref=e250]:
+          - link "New For You" [ref=e251] [cursor=pointer]:
+            - /url: /newarrival
+        - link "See More" [ref=e252] [cursor=pointer]:
+          - /url: /newarrival
+      - generic [ref=e253]:
+        - link "" [ref=e255] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Fiber-Laser-Engraver-531573.html
+          - text: 
+          - img [ref=e256]
+        - list [ref=e258]:
+          - listitem [ref=e259]:
+            - link "Creality K1 Max AI Speedy 3D Printer with Unicorn Quick Swap Nozzle" [ref=e260] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-K1-Max-3D-Printer-520610.html
+              - img [ref=e261]
+            - link "Creality K1 Max AI Speedy 3D Printer with Unicorn Quick Swap Nozzle" [ref=e262] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-K1-Max-3D-Printer-520610.html
+            - generic [ref=e263]: $539.23
+          - listitem [ref=e264]:
+            - link "SCULPFUN E1 12W Enclosed Laser Engraver, 400×320mm Working Area, 600mm/s CoreXY, HD Camera, Class 1 Safety, Air Assist" [ref=e265] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SCULPFUN-E1-12W-Enclosed-Laser-Engraver-531644.html
+              - img [ref=e266]
+            - link "SCULPFUN E1 12W Enclosed Laser Engraver, 400×320mm Working Area, 600mm/s CoreXY, HD Camera, Class 1 Safety, Air Assist" [ref=e267] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SCULPFUN-E1-12W-Enclosed-Laser-Engraver-531644.html
+            - generic [ref=e268]: $527.98
+          - listitem [ref=e269]:
+            - link "KuKirin G2 Master Electric Scooter, 10\" Off-road Tubeless Tires 1000W*2 Dual Motor 52V 20.8Ah Battery 70km Max Range 60km/h Max Speed, Front & Rear Disc Brake + Hydraulic Shock Absorber" [ref=e270] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html
+              - img [ref=e271]
+            - link "KuKirin G2 Master Electric Scooter, 10\" Off-road Tubeless Tires 1000W*2 Dual Motor 52V 20.8Ah Battery 70km Max Range 60km/h Max Speed, Front & Rear Disc Brake + Hydraulic Shock Absorber" [ref=e272] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html
+            - generic [ref=e273]: $944.50
+          - listitem [ref=e274]:
+            - link "Mecpow X3S 12W Laser Engraver and Cutter, WiFi Control, 0.06×0.08mm Precision, 10000mm/min Speed, 360×360mm Work Area" [ref=e275] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-and-Cutter-531494.html
+              - img [ref=e276]
+            - link "Mecpow X3S 12W Laser Engraver and Cutter, WiFi Control, 0.06×0.08mm Precision, 10000mm/min Speed, 360×360mm Work Area" [ref=e277] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-and-Cutter-531494.html
+            - generic [ref=e278]: $247.65
+          - listitem [ref=e279]:
+            - link "ETOE Dolphin 2 Projector, RGB Laser 1080P FHD, Google TV, 800 ANSI Lumens, 110% BT.2020 Color Gamut, Auto Keystone & Focus, 2H Battery Life, Dolby Audio, WiFi Bluetooth, HDMI 2.1 USB-C, 40–120 Inch Projection" [ref=e280] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/ETOE-Dolphin-2-Projector-531507.html
+              - img [ref=e281]
+            - link "ETOE Dolphin 2 Projector, RGB Laser 1080P FHD, Google TV, 800 ANSI Lumens, 110% BT.2020 Color Gamut, Auto Keystone & Focus, 2H Battery Life, Dolby Audio, WiFi Bluetooth, HDMI 2.1 USB-C, 40–120 Inch Projection" [ref=e282] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/ETOE-Dolphin-2-Projector-531507.html
+            - generic [ref=e283]: $899.47
+          - listitem [ref=e284]:
+            - link "Creality Falcon T1 20W Fiber Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e285] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Fiber-Laser-Engraver-531573.html
+              - img [ref=e286]
+            - link "Creality Falcon T1 20W Fiber Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e287] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Fiber-Laser-Engraver-531573.html
+            - generic [ref=e288]: $2,464.26
+          - listitem [ref=e289]:
+            - link "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e290] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html
+              - img [ref=e291]
+            - link "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e292] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html
+            - generic [ref=e293]: $325.34
+          - listitem [ref=e294]:
+            - link "Mecpow M1 FDA Class 1 5W Laser Engraver, 0.01 mm Accuracy, 10000 mm/min, 100 x 100 mm Engraving Area, WIFI & USB & TF Card Connections - White and Green" [ref=e295] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-M1-FDA-Class-1-5W-Laser-Engraver-530064.html
+              - img [ref=e296]
+            - link "Mecpow M1 FDA Class 1 5W Laser Engraver, 0.01 mm Accuracy, 10000 mm/min, 100 x 100 mm Engraving Area, WIFI & USB & TF Card Connections - White and Green" [ref=e297] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-M1-FDA-Class-1-5W-Laser-Engraver-530064.html
+            - generic [ref=e298]: $167.74
+          - listitem [ref=e299]:
+            - link "FOSSiBOT F7200 Portable Power Station + FB5222 5222Wh Expansion Battery Pack" [ref=e300] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FOSSiBOT-F7200-Portable-Power-Station-with-Expansion-Battery-Pack-530635.html
+              - img [ref=e301]
+            - link "FOSSiBOT F7200 Portable Power Station + FB5222 5222Wh Expansion Battery Pack" [ref=e302] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FOSSiBOT-F7200-Portable-Power-Station-with-Expansion-Battery-Pack-530635.html
+            - generic [ref=e303]: $5,019.70
+          - listitem [ref=e304]:
+            - link "FOSSiBOT FBP1200 Portable Power Station, 1958Wh LiFePO4 (Expandable to 9790Wh), 1200W Off-Grid Output, AI HEMS with Smart Scheduling & Peak Shaving, Silent Fan-Free Cooling, IP65" [ref=e305] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FOSSiBOT-FBP1200-1958Wh-Portable-Power-Station-530929.html
+              - img [ref=e306]
+            - link "FOSSiBOT FBP1200 Portable Power Station, 1958Wh LiFePO4 (Expandable to 9790Wh), 1200W Off-Grid Output, AI HEMS with Smart Scheduling & Peak Shaving, Silent Fan-Free Cooling, IP65" [ref=e307] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FOSSiBOT-FBP1200-1958Wh-Portable-Power-Station-530929.html
+            - generic [ref=e308]: $674.32
+          - listitem [ref=e309]:
+            - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e310] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html
+              - img [ref=e311]
+            - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e312] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html
+            - generic [ref=e313]: $550.49
+          - listitem [ref=e314]:
+            - link "Creality Falcon T1 40W Diode Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e315] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-40W-Diode-Laser-Engraver-531572.html
+              - img [ref=e316]
+            - link "Creality Falcon T1 40W Diode Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e317] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-40W-Diode-Laser-Engraver-531572.html
+            - generic [ref=e318]: $2,734.44
+          - listitem [ref=e319]:
+            - 'link "Mecpow H66: Laser Bed 650×650×22mm" [ref=e320] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-H66-650-650-22mm-Laser-Bed-520648.html
+              - img [ref=e321]
+            - 'link "Mecpow H66: Laser Bed 650×650×22mm" [ref=e322] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-H66-650-650-22mm-Laser-Bed-520648.html
+            - generic [ref=e323]: $86.67
+          - listitem [ref=e324]:
+            - link "Mecpow P150 150W Smoke Purifier with 3-Stage Filtration" [ref=e325] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-P150-150W-Smoke-Purifier-527905.html
+              - img [ref=e326]
+            - link "Mecpow P150 150W Smoke Purifier with 3-Stage Filtration" [ref=e327] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-P150-150W-Smoke-Purifier-527905.html
+            - generic [ref=e328]: $224.02
+          - listitem [ref=e329]:
+            - link "Flashforge AD5X 3D Printer, Smart 4-Color Printing, 600mm/s Max, 220*220*220mm" [ref=e330] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Flashforge-AD5X-3D-Printer-528510.html
+              - img [ref=e331]
+            - link "Flashforge AD5X 3D Printer, Smart 4-Color Printing, 600mm/s Max, 220*220*220mm" [ref=e332] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Flashforge-AD5X-3D-Printer-528510.html
+            - generic [ref=e333]: $325.34
+          - listitem [ref=e334]:
+            - link "Ultenic Pooleco 10s Robotic Pool Cleaner, APP/Remote Control, 90min Runtime, 5200mAh, 3X Motors, for Inground/Above-Ground Pools up to 850 Sq.ft" [ref=e335] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Ultenic-Pooleco-10s-Robotic-Pool-Cleaner-529123.html
+              - img [ref=e336]
+            - link "Ultenic Pooleco 10s Robotic Pool Cleaner, APP/Remote Control, 90min Runtime, 5200mAh, 3X Motors, for Inground/Above-Ground Pools up to 850 Sq.ft" [ref=e337] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Ultenic-Pooleco-10s-Robotic-Pool-Cleaner-529123.html
+            - generic [ref=e338]: $191.37
+          - listitem [ref=e339]:
+            - link "JIMMY H11 Pro Cordless Vacuum Cleaner, 700W/260AW Suction, 90 mins Runtime, Flexible Mental Tube, 7 Cleaning Tools, LED Display, for Carpets/Hard Floors - Dark Gray" [ref=e340] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/JIMMY-H11-Pro-Cordless-Vacuum-Cleaner-Dark-Gray-529342.html
+              - img [ref=e341]
+            - link "JIMMY H11 Pro Cordless Vacuum Cleaner, 700W/260AW Suction, 90 mins Runtime, Flexible Mental Tube, 7 Cleaning Tools, LED Display, for Carpets/Hard Floors - Dark Gray" [ref=e342] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/JIMMY-H11-Pro-Cordless-Vacuum-Cleaner-Dark-Gray-529342.html
+            - generic [ref=e343]: $449.17
+          - listitem [ref=e344]:
+            - link "TWO TREES TTC6050 CNC Router Machine, 500W Spindle Motor, 4-Axis, 5000mm/min Speed, 600x500x100mm" [ref=e345] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-TTC6050-500W-CNC-Router-Machine-529617.html
+              - img [ref=e346]
+            - link "TWO TREES TTC6050 CNC Router Machine, 500W Spindle Motor, 4-Axis, 5000mm/min Speed, 600x500x100mm" [ref=e347] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-TTC6050-500W-CNC-Router-Machine-529617.html
+            - generic [ref=e348]: $1,401.55
+          - listitem [ref=e349]:
+            - link "FENGQS GT9 Electric Scooter, 3500W*2 Motor, 60V 38Ah Battery, 12 inch Tires, 80km/h Max Speed, 96km Range, Disc Brakes, Dual Suspension System, Smart Display" [ref=e350] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FENGQS-GT9-Electric-Scooter-3500W-2-60V-38Ah-529673.html
+              - img [ref=e351]
+            - link "FENGQS GT9 Electric Scooter, 3500W*2 Motor, 60V 38Ah Battery, 12 inch Tires, 80km/h Max Speed, 96km Range, Disc Brakes, Dual Suspension System, Smart Display" [ref=e352] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/FENGQS-GT9-Electric-Scooter-3500W-2-60V-38Ah-529673.html
+            - generic [ref=e353]: $1,529.89
+          - listitem [ref=e354]:
+            - link "Creality Falcon A1 Pro 20W Laser Engraver & Cutter – 600mm/s Speed, AI Camera, 4.3\" Touchscreen, 358x268mm" [ref=e355] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html
+              - img [ref=e356]
+            - link "Creality Falcon A1 Pro 20W Laser Engraver & Cutter – 600mm/s Speed, AI Camera, 4.3\" Touchscreen, 358x268mm" [ref=e357] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html
+            - generic [ref=e358]: $967.02
+          - listitem [ref=e359]:
+            - link "TWO TREES TTC450 Ultra CNC Router Machine, 500W Spindle, Dual CNC & Laser Modes, 0.05mm High Precision, 3.5\" IPS Touch Screen, 460x460x100mm Working Area, Compatible with Metal/Acrylic/Wood" [ref=e360] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-TTC450-Ultra-CNC-Router-Machine-530339.html
+              - img [ref=e361]
+            - link "TWO TREES TTC450 Ultra CNC Router Machine, 500W Spindle, Dual CNC & Laser Modes, 0.05mm High Precision, 3.5\" IPS Touch Screen, 460x460x100mm Working Area, Compatible with Metal/Acrylic/Wood" [ref=e362] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-TTC450-Ultra-CNC-Router-Machine-530339.html
+            - generic [ref=e363]: $775.64
+          - listitem [ref=e364]:
+            - link "GELEIPU Z1 Pro Electric Scooter, 1200W*2 Motor, 52V 20Ah Battery, 10 inch Tires, 65km/h Max Speed, 70km Range, Dual Mechanical Disc Brakes, Four-arm Shock Absorber" [ref=e365] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/GELEIPU-Z1-Pro-Electric-Scooter-Dual-Motor-52V-20Ah-530463.html
+              - img [ref=e366]
+            - link "GELEIPU Z1 Pro Electric Scooter, 1200W*2 Motor, 52V 20Ah Battery, 10 inch Tires, 65km/h Max Speed, 70km Range, Dual Mechanical Disc Brakes, Four-arm Shock Absorber" [ref=e367] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/GELEIPU-Z1-Pro-Electric-Scooter-Dual-Motor-52V-20Ah-530463.html
+            - generic [ref=e368]: $663.06
+          - listitem [ref=e369]:
+            - link "Creality Enclosure for K1 SE/K2 SE Series" [ref=e370] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Enclosure-for-K1-SE-K2-SE-Series-530893.html
+              - img [ref=e371]
+            - link "Creality Enclosure for K1 SE/K2 SE Series" [ref=e372] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Enclosure-for-K1-SE-K2-SE-Series-530893.html
+            - generic [ref=e373]: $66.42
+          - listitem [ref=e374]:
+            - link "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e375] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html
+              - img [ref=e376]
+            - link "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e377] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html
+            - generic [ref=e378]: $449.17
+          - listitem [ref=e379]:
+            - link "PHILIAM ET9 Dual Motor Electric Bike, 1000W*2 (Peak 3000W), 52V 50Ah Dual Battery, 50km/h Max Speed, 320km PAS Range, 7-Speed Shimano, 4-Piston Hydraulic Brakes, 135kg Load, All-Terrain Fat Tire E-Bike for Adults" [ref=e380] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/PHILIAM-ET9-Dual-Motor-Electric-Bike-1000W-2-52V-25Ah-2-531319.html
+              - img [ref=e381]
+            - link "PHILIAM ET9 Dual Motor Electric Bike, 1000W*2 (Peak 3000W), 52V 50Ah Dual Battery, 50km/h Max Speed, 320km PAS Range, 7-Speed Shimano, 4-Piston Hydraulic Brakes, 135kg Load, All-Terrain Fat Tire E-Bike for Adults" [ref=e382] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/PHILIAM-ET9-Dual-Motor-Electric-Bike-1000W-2-52V-25Ah-2-531319.html
+            - generic [ref=e383]: $1,631.21
+          - listitem [ref=e384]:
+            - link "Akluer RJ401 Non-Motorized Treadmill with 5% Incline, 3 Speed Levels, 92x39cm Running Area, 150kg Max Load, 6-Layer Anti-Slip Belt, LED Display & Shock Absorption" [ref=e385] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Akluer-RJ401-Non-Motorized-Treadmill-with-5-Incline-531421.html
+              - img [ref=e386]
+            - link "Akluer RJ401 Non-Motorized Treadmill with 5% Incline, 3 Speed Levels, 92x39cm Running Area, 150kg Max Load, 6-Layer Anti-Slip Belt, LED Display & Shock Absorption" [ref=e387] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Akluer-RJ401-Non-Motorized-Treadmill-with-5-Incline-531421.html
+            - generic [ref=e388]: $146.34
+          - listitem [ref=e389]:
+            - link "Akluer P03-B Brushless Treadmill with 6% Incline, 2.5HP Quiet Motor, 0.97–6.44km/h Speed, 38x88cm Running Area, 150kg Max Load, LED Display & Dual Remote Control" [ref=e390] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Akluer-P03-B-Brushless-Treadmill-with-6-Incline-531422.html
+              - img [ref=e391]
+            - link "Akluer P03-B Brushless Treadmill with 6% Incline, 2.5HP Quiet Motor, 0.97–6.44km/h Speed, 38x88cm Running Area, 150kg Max Load, LED Display & Dual Remote Control" [ref=e392] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Akluer-P03-B-Brushless-Treadmill-with-6-Incline-531422.html
+            - generic [ref=e393]: $145.22
+          - listitem [ref=e394]:
+            - link "NEWTRAL MT-M Standing-Mate Ergonomic Standing Desk Chair, 5-in-1 Adaptive Seating, 167° Flip Backrest, Adjustable Seat Height 46-57cm, Seat Depth 38-44cm, Armless Design, Fully Adjustable Ergonomics, 150kg Load Capacity - Dark Gray" [ref=e395] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/NEWTRAL-MT-M-Standing-Mate-Ergonomic-Standing-Desk-Chair-Dark-Gray-531432.html
+              - img [ref=e396]
+            - link "NEWTRAL MT-M Standing-Mate Ergonomic Standing Desk Chair, 5-in-1 Adaptive Seating, 167° Flip Backrest, Adjustable Seat Height 46-57cm, Seat Depth 38-44cm, Armless Design, Fully Adjustable Ergonomics, 150kg Load Capacity - Dark Gray" [ref=e397] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/NEWTRAL-MT-M-Standing-Mate-Ergonomic-Standing-Desk-Chair-Dark-Gray-531432.html
+            - generic [ref=e398]: $302.83
+          - listitem [ref=e399]:
+            - link "TWO TREES U1 Handheld Ultrasonic Cutter, 40kHz 40W Handheld Precision Cutting Tool, 24V Powered, 1.5m Cable, Auto 5-Min Safety Protection, Replaceable Blade, for 3D Printing, Plastic, Acrylic, Leather & Wood" [ref=e400] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-U1-Handheld-Ultrasonic-Cutter-531437.html
+              - img [ref=e401]
+            - link "TWO TREES U1 Handheld Ultrasonic Cutter, 40kHz 40W Handheld Precision Cutting Tool, 24V Powered, 1.5m Cable, Auto 5-Min Safety Protection, Replaceable Blade, for 3D Printing, Plastic, Acrylic, Leather & Wood" [ref=e402] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-U1-Handheld-Ultrasonic-Cutter-531437.html
+            - generic [ref=e403]: $111.45
+          - listitem [ref=e404]:
+            - link "TWO TREES U2 Handheld Ultrasonic Cutter, 40kHz High Frequency Cutting Tool, 30W High Power Output, 3200mAh Battery, Smart Safety Protection, for Resin, Acrylic, Plastic, Leather & Model Making" [ref=e405] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-U2-Handheld-Ultrasonic-Cutter-531442.html
+              - img [ref=e406]
+            - link "TWO TREES U2 Handheld Ultrasonic Cutter, 40kHz High Frequency Cutting Tool, 30W High Power Output, 3200mAh Battery, Smart Safety Protection, for Resin, Acrylic, Plastic, Leather & Model Making" [ref=e407] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-U2-Handheld-Ultrasonic-Cutter-531442.html
+            - generic [ref=e408]: $99.99
+          - listitem [ref=e409]:
+            - link "AIRROBO CP402 Cordless Robotic Pool Cleaner, Smart Path Planning, 4 Motors & Dual Roller Brushes, 10400mAh Battery, 2H Runtime, 10× Cleaning Efficiency, Floor/Wall/Waterline Cleaning, 90° Wall Climbing, 4L Top-Load Filter, IP68" [ref=e410] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/AIRROBO-CP402-Cordless-Robotic-Pool-Cleaner-531548.html
+              - img [ref=e411]
+            - link "AIRROBO CP402 Cordless Robotic Pool Cleaner, Smart Path Planning, 4 Motors & Dual Roller Brushes, 10400mAh Battery, 2H Runtime, 10× Cleaning Efficiency, Floor/Wall/Waterline Cleaning, 90° Wall Climbing, 4L Top-Load Filter, IP68" [ref=e412] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/AIRROBO-CP402-Cordless-Robotic-Pool-Cleaner-531548.html
+            - generic [ref=e413]: $596.63
+          - listitem [ref=e414]:
+            - link "BMAX B11 Pro Mini PC, Intel Core Ultra 5 115U 8 Cores 10 Threads Max 4.2GHz, 16GB LPDDR5 RAM 512GB PCIe NVMe SSD, Dual Copper Heat Pipes, DP+HDMI+Type-C Triple Display, WiFi 6 Bluetooth 5.2, 2.5G RJ45, 2*USB3.2, 2*USB2.0" [ref=e415] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/BMAX-B11-Pro-Mini-PC-16GB-LPDDR5-RAM-512GB-NVMe-SSD-531549.html
+              - img [ref=e416]
+            - link "BMAX B11 Pro Mini PC, Intel Core Ultra 5 115U 8 Cores 10 Threads Max 4.2GHz, 16GB LPDDR5 RAM 512GB PCIe NVMe SSD, Dual Copper Heat Pipes, DP+HDMI+Type-C Triple Display, WiFi 6 Bluetooth 5.2, 2.5G RJ45, 2*USB3.2, 2*USB2.0" [ref=e417] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/BMAX-B11-Pro-Mini-PC-16GB-LPDDR5-RAM-512GB-NVMe-SSD-531549.html
+            - generic [ref=e418]: $482.94
+          - listitem [ref=e419]:
+            - link "ONECNA GT7 Foldable Electric Scooter, Dual 2800W Motors, 60V 27Ah Battery, 80km/h Top Speed, 89km Range, 11-Inch Off-Road Fat Tires, 45° Climbing Angle, Dual Suspension, Dual Oil Brakes, App Control, 150 kg Max Load" [ref=e420] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/ONECNA-GT7-Electric-Scooter-2800W-2-60V-27Ah-531571.html
+              - img [ref=e421]
+            - link "ONECNA GT7 Foldable Electric Scooter, Dual 2800W Motors, 60V 27Ah Battery, 80km/h Top Speed, 89km Range, 11-Inch Off-Road Fat Tires, 45° Climbing Angle, Dual Suspension, Dual Oil Brakes, App Control, 150 kg Max Load" [ref=e422] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/ONECNA-GT7-Electric-Scooter-2800W-2-60V-27Ah-531571.html
+            - generic [ref=e423]: $1,124.62
+          - listitem [ref=e424]:
+            - link "Creality Falcon T1 20W Diode Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e425] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Diode-Laser-Engraver-531574.html
+              - img [ref=e426]
+            - link "Creality Falcon T1 20W Diode Laser Engraver, 0.001mm Ultra-High Precision, 175×175mm Working Area, 10000mm/s Engraving Speed, Class 1 Safety, Smart Camera, Wi-Fi & USB, Multi-Material Support" [ref=e427] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Diode-Laser-Engraver-531574.html
+            - generic [ref=e428]: $2,362.94
+          - listitem [ref=e429]:
+            - link "KuKirin S1 Max Foldable Electric Scooter, 350W Motor, 36V 10.4Ah Battery, 8-inch Tires, Taillight 39km Range, Spring Shock Absorption, Big Display, 15-degree slope, IP54 Waterproof Safety folding buckle" [ref=e430] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-S1-Max-Foldable-Electric-Scooter-39km-Range-527625.html
+              - img [ref=e431]
+            - link "KuKirin S1 Max Foldable Electric Scooter, 350W Motor, 36V 10.4Ah Battery, 8-inch Tires, Taillight 39km Range, Spring Shock Absorption, Big Display, 15-degree slope, IP54 Waterproof Safety folding buckle" [ref=e432] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-S1-Max-Foldable-Electric-Scooter-39km-Range-527625.html
+            - generic [ref=e433]: $257.80
+          - listitem [ref=e434]:
+            - 'link "Mecpow FE01: Filter Kit (P150)" [ref=e435] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-FE01-Filter-Replacement-Kit-for-Mecpow-P150-Smoke-Purifier-528039.html
+              - img [ref=e436]
+            - 'link "Mecpow FE01: Filter Kit (P150)" [ref=e437] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-FE01-Filter-Replacement-Kit-for-Mecpow-P150-Smoke-Purifier-528039.html
+            - generic [ref=e438]: $59.99
+          - listitem [ref=e439]:
+            - link "TWO TREES CNC Router Vacuum Cleaner for TTC450 /TTC450 Pro /TTC6050" [ref=e440] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-CNC-Router-Vacuum-Cleaner-528275.html
+              - img [ref=e441]
+            - link "TWO TREES CNC Router Vacuum Cleaner for TTC450 /TTC450 Pro /TTC6050" [ref=e442] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/TWO-TREES-CNC-Router-Vacuum-Cleaner-528275.html
+            - generic [ref=e443]: $101.31
+          - listitem [ref=e444]:
+            - link "SOUNARC L1 Party Speaker, 60W Max, Various Lighting Modes, EQ, Stereo Pairing, 12 Hours of Playtime" [ref=e445] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-L1-Party-Speaker-528994.html
+              - img [ref=e446]
+            - link "SOUNARC L1 Party Speaker, 60W Max, Various Lighting Modes, EQ, Stereo Pairing, 12 Hours of Playtime" [ref=e447] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-L1-Party-Speaker-528994.html
+            - generic [ref=e448]: $78.79
+          - listitem [ref=e449]:
+            - link "Mecpow P50 Smoke Purifier, 128 m³/h Air Flow" [ref=e450] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-P50-Smoke-Purifier-530263.html
+              - img [ref=e451]
+            - link "Mecpow P50 Smoke Purifier, 128 m³/h Air Flow" [ref=e452] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-P50-Smoke-Purifier-530263.html
+            - generic [ref=e453]: $95.69
+          - listitem [ref=e454]:
+            - link "Mecpow X3S 7W Laser Engraver and Cutter, WiFi Control, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e455] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html
+              - img [ref=e456]
+            - link "Mecpow X3S 7W Laser Engraver and Cutter, WiFi Control, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e457] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html
+            - generic [ref=e458]: $191.37
+          - listitem [ref=e459]:
+            - link "Creality Space Pi Filament Dryer Box for 3D Printer, PTC 360 Degrees Hot-Air Heating, 48H Timer, LCD Touch Screen" [ref=e460] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Space-Pi-Filament-Dryer-524250.html
+              - img [ref=e461]
+            - link "Creality Space Pi Filament Dryer Box for 3D Printer, PTC 360 Degrees Hot-Air Heating, 48H Timer, LCD Touch Screen" [ref=e462] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/Creality-Space-Pi-Filament-Dryer-524250.html
+            - generic [ref=e463]: $66.42
+          - listitem [ref=e464]:
+            - 'link "Creality Falcon A1: Rotary Kit" [ref=e465] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Rotary-Kit-528274.html
+              - img [ref=e466]
+            - 'link "Creality Falcon A1: Rotary Kit" [ref=e467] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Rotary-Kit-528274.html
+            - generic [ref=e468]: $111.45
+          - listitem [ref=e469]:
+            - link "SOUNARC R1 Portable Bluetooth Speaker 40W Blue" [ref=e470] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-R1-Portable-Bluetooth-Speaker-40W-Blue-531103.html
+              - img [ref=e471]
+            - link "SOUNARC R1 Portable Bluetooth Speaker 40W Blue" [ref=e472] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-R1-Portable-Bluetooth-Speaker-40W-Blue-531103.html
+            - generic [ref=e473]: $45.02
+          - listitem [ref=e474]:
+            - 'link "Mecpow G3 Pro: Rotary Roller with Risers" [ref=e475] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-G3-Pro-Laser-Engraver-Y-axis-Rotary-524382.html
+              - img [ref=e476]
+            - 'link "Mecpow G3 Pro: Rotary Roller with Risers" [ref=e477] [cursor=pointer]':
+              - /url: https://www.geekbuying.com/item/Mecpow-G3-Pro-Laser-Engraver-Y-axis-Rotary-524382.html
+            - generic [ref=e478]: $67.53
+          - listitem [ref=e479]:
+            - link "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e480] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html
+              - img [ref=e481]
+            - link "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e482] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html
+            - generic [ref=e483]: $280.31
+          - listitem [ref=e484]:
+            - link "KuKirin G2 Ultra Folding Electric Scooter, 800W*2 Motor, 48V 18Ah Battery, 10 inch Tires, 50km/h Max Speed, 55km Max Range, Front & Rear Disc Brake, Front & Rear Spring Shock Absorbers" [ref=e485] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html
+              - img [ref=e486]
+            - link "KuKirin G2 Ultra Folding Electric Scooter, 800W*2 Motor, 48V 18Ah Battery, 10 inch Tires, 50km/h Max Speed, 55km Max Range, Front & Rear Disc Brake, Front & Rear Spring Shock Absorbers" [ref=e487] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html
+            - generic [ref=e488]: $753.12
+          - listitem [ref=e489]:
+            - link "SOUNARC XR3 Portable Bluetooth Speaker, 10W Stereo Sound, Bluetooth 5.3, TWS Pairing, RGB LED Lights, 8H Playtime, IPX5 Waterproof, TF Card & AUX" [ref=e490] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-XR3-Portable-Bluetooth-Speaker-531459.html
+              - img [ref=e491]
+            - link "SOUNARC XR3 Portable Bluetooth Speaker, 10W Stereo Sound, Bluetooth 5.3, TWS Pairing, RGB LED Lights, 8H Playtime, IPX5 Waterproof, TF Card & AUX" [ref=e492] [cursor=pointer]:
+              - /url: https://www.geekbuying.com/item/SOUNARC-XR3-Portable-Bluetooth-Speaker-531459.html
+            - generic [ref=e493]: $28.13
+    - generic [ref=e494]:
+      - heading "Influencers Choice" [level=2] [ref=e496]
+      - generic [ref=e499]:
+        - generic [ref=e500]:
+          - img "Creality K2 Pro Combo" [ref=e501]
+          - link [ref=e502] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Pro-Combo-3D-Printer-529949.html
+        - generic [ref=e503]:
+          - img "JIMMY H11 Pro" [ref=e504]
+          - link [ref=e505] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIMMY-H11-Pro-Cordless-Vacuum-Cleaner-Dark-Gray-529342.html
+        - generic [ref=e506]:
+          - img "KuKirin G2 Ultra" [ref=e507]
+          - link [ref=e508] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html
+        - generic [ref=e509]:
+          - img "Elegoo Centauri Carbon 2 Combo" [ref=e510]
+          - link [ref=e511] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Elegoo-Centauri-Carbon-2-Combo-3D-Printer-530695.html
+        - generic [ref=e512]:
+          - img "Narwal Flow" [ref=e513]
+          - link [ref=e514] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/530070.html
+        - generic [ref=e515]:
+          - img "JIGOO V700" [ref=e516]
+          - link [ref=e517] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIGOO-V700-Cordless-Vacuum-Cleaner-Station-527582.html
+        - generic [ref=e518]:
+          - img "Creality Falcon A1 Pro" [ref=e519]
+          - link [ref=e520] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html
+        - generic [ref=e521]:
+          - img "ETOE Seal Pro" [ref=e522]
+          - link [ref=e523] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/525712.html
+    - generic [ref=e526]:
+      - heading "See It in Action" [level=2] [ref=e528]
+      - generic [ref=e531]:
+        - generic [ref=e532]:
+          - generic [ref=e533] [cursor=pointer]:
+            - img [ref=e534]
+            - img [ref=e536]
+          - paragraph [ref=e539]: Creality K2 Combo – Fast Multi-Color 3D Printing for Next-Level Creative Builds
+          - link "Shop Now" [ref=e540] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Combo-3D-Printer-530014.html
+        - generic [ref=e541]:
+          - generic [ref=e542] [cursor=pointer]:
+            - img [ref=e543]
+            - img [ref=e545]
+          - paragraph [ref=e548]: TWO TREES TTC450 Ultra – Powerful CNC Carving for Precision Woodworking & DIY Creations
+          - link "Shop Now" [ref=e549] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TWO-TREES-TTC450-Ultra-CNC-Router-Machine-530339.html
+        - generic [ref=e550]:
+          - generic [ref=e551] [cursor=pointer]:
+            - img [ref=e552]
+            - img [ref=e554]
+          - paragraph [ref=e557]: JIMMY JV9 Pro Aqua - Powerful Cleaning, Sparkling Floors with Every Pass
+          - link "Shop Now" [ref=e558] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html
+        - generic [ref=e559]:
+          - generic [ref=e560] [cursor=pointer]:
+            - img [ref=e561]
+            - img [ref=e563]
+          - paragraph [ref=e566]: Creality Falcon A1 Pro - High-Power Laser Engraving for Creative Precision Projects
+          - link "Shop Now" [ref=e567] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html
+        - generic [ref=e568]:
+          - generic [ref=e569] [cursor=pointer]:
+            - img [ref=e570]
+            - img [ref=e572]
+          - paragraph [ref=e575]: KuKirin G2 Ultra – Off-Road Electric Scooter with Foldable Riding Convenience
+          - link "Shop Now" [ref=e576] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html
+        - generic [ref=e577]:
+          - generic [ref=e578] [cursor=pointer]:
+            - img [ref=e579]
+            - img [ref=e581]
+          - paragraph [ref=e584]: Creality K2 Pro Combo - Smart Multi-Color 3D Printing with Pro-Level Speed & Precision
+          - link "Shop Now" [ref=e585] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Pro-Combo-3D-Printer-529949.html
+        - generic [ref=e586]:
+          - generic [ref=e587] [cursor=pointer]:
+            - img [ref=e588]
+            - img [ref=e590]
+          - paragraph [ref=e593]: Flashforge AD5X – High-Speed Multi-Color 3D Printing for Creative Maker Projects
+          - link "Shop Now" [ref=e594] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-AD5X-3D-Printer-528510.html
+        - generic [ref=e595]:
+          - generic [ref=e596] [cursor=pointer]:
+            - img [ref=e597]
+            - img [ref=e599]
+          - paragraph [ref=e602]: KuKirin G2 Ultra - Powerful Dual Motor Scooter for Urban and Off-Road Adventures
+          - link "Shop Now" [ref=e603] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html
+    - generic [ref=e606]:
+      - heading "Enjoy Life" [level=2] [ref=e608]
+      - generic [ref=e609]:
+        - link "" [ref=e611] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/Consumer-Electronics-177
+          - text: 
+          - img [ref=e612]
+        - generic [ref=e613]:
+          - generic [ref=e614]:
+            - generic "Ride in Style" [ref=e615]
+            - generic [ref=e616]:
+              - generic [ref=e617]:
+                - link "E-Scooters" [ref=e618] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Electric-Scooters-2080
+                  - img [ref=e619]
+                - heading "E-Scooters" [level=3] [ref=e620]:
+                  - link "E-Scooters" [ref=e621] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Electric-Scooters-2080
+              - generic [ref=e622]:
+                - link "E-Bikes" [ref=e623] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Bikes-2082
+                  - img [ref=e624]
+                - heading "E-Bikes" [level=3] [ref=e625]:
+                  - link "E-Bikes" [ref=e626] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Bikes-2082
+          - generic [ref=e627]:
+            - generic "Creative Tools" [ref=e628]
+            - generic [ref=e629]:
+              - generic [ref=e630]:
+                - link "Laser Engravers" [ref=e631] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Laser-Engravers-Cutters-2188
+                  - img [ref=e632]
+                - heading "Laser Engravers" [level=3] [ref=e633]:
+                  - link "Laser Engravers" [ref=e634] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Laser-Engravers-Cutters-2188
+              - generic [ref=e635]:
+                - link "3D Printers" [ref=e636] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/3D-Printers-Accessories-1544
+                  - img [ref=e637]
+                - heading "3D Printers" [level=3] [ref=e638]:
+                  - link "3D Printers" [ref=e639] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/3D-Printers-Accessories-1544
+          - generic [ref=e640]:
+            - generic "Smart Living" [ref=e641]
+            - generic [ref=e642]:
+              - generic [ref=e643]:
+                - link "Home Cleaning" [ref=e644] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Smart-Home-1708
+                  - img [ref=e645]
+                - heading "Home Cleaning" [level=3] [ref=e646]:
+                  - link "Home Cleaning" [ref=e647] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Smart-Home-1708
+              - generic [ref=e648]:
+                - link "Kitchen Appliances" [ref=e649] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Kitchen-Dining-1376
+                  - img [ref=e650]
+                - heading "Kitchen Appliances" [level=3] [ref=e651]:
+                  - link "Kitchen Appliances" [ref=e652] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Kitchen-Dining-1376
+          - generic [ref=e653]:
+            - generic "Play Hub" [ref=e654]
+            - generic [ref=e655]:
+              - generic [ref=e656]:
+                - link "Computers & Accessories" [ref=e657] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/Computers-Tablets-Accessories-971
+                  - img [ref=e658]
+                - heading "Computers & Accessories" [level=3] [ref=e659]:
+                  - link "Computers & Accessories" [ref=e660] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/Computers-Tablets-Accessories-971
+              - generic [ref=e661]:
+                - link "Mini PCs & TV Boxes" [ref=e662] [cursor=pointer]:
+                  - /url: https://www.geekbuying.com/category/TV-Boxes-Mini-PCs-505
+                  - img [ref=e663]
+                - heading "Mini PCs & TV Boxes" [level=3] [ref=e664]:
+                  - link "Mini PCs & TV Boxes" [ref=e665] [cursor=pointer]:
+                    - /url: https://www.geekbuying.com/category/TV-Boxes-Mini-PCs-505
+    - generic [ref=e666]:
+      - generic [ref=e667]:
+        - heading "Best Sellers" [level=2] [ref=e668]:
+          - link "Best Sellers" [ref=e669] [cursor=pointer]:
+            - /url: /bestselling
+        - link "See More" [ref=e670] [cursor=pointer]:
+          - /url: /bestselling
+      - list [ref=e672]:
+        - listitem [ref=e673]:
+          - link [ref=e674] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Splendz-U-Shaped-Aluminum-Alloy-Laptop-Stand-Silver-531885.html
+            - img [ref=e675]
+          - generic [ref=e676]: 25% OFF
+          - link "Splendz U-Shaped Laptop Stand, 4mm Aluminum Alloy, Compatible with 11–17 Inch Laptops, 20kg Load Capacity, 5.9-Inch Ergonomic Riser, Anti-Slip Design - Silver" [ref=e677] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Splendz-U-Shaped-Aluminum-Alloy-Laptop-Stand-Silver-531885.html
+          - generic [ref=e681]: "20"
+          - generic [ref=e682]:
+            - text: $22.50
+            - deletion [ref=e683]: $29.99
+        - listitem [ref=e684]:
+          - link [ref=e685] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-Gosoul-2-Dual-Motor-Electric-Scooter-2200W-48V-13-5Ah-531436.html
+            - img [ref=e686]
+          - generic [ref=e687]: 16% OFF
+          - link "Ausom Gosoul 2 Dual Motor Electric Scooter, 2200W Peak, 50km/h Max Speed, 70km Range, 48V 13.5Ah Battery, Dual Swingarm Suspension, E-ABS + Dual Disc Brakes, 10\" Tubeless Tires, NFC Unlock" [ref=e688] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-Gosoul-2-Dual-Motor-Electric-Scooter-2200W-48V-13-5Ah-531436.html
+          - generic [ref=e692]: "13"
+          - generic [ref=e693]:
+            - text: $674.32
+            - deletion [ref=e694]: $799.00
+        - listitem [ref=e695]:
+          - link [ref=e696] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-OpenFly-2-Pro-Open-Ear-Headphones-White-531907.html
+            - img [ref=e697]
+          - generic [ref=e698]: 28% OFF
+          - link "Tronsmart OpenFly 2 Pro Open Ear Headphones, Hi-Res Audio, 12mm Driver, LDAC, 4 Mic AI Noise Reduction, Up to 40H Playback, App Control - Pearl White" [ref=e699] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-OpenFly-2-Pro-Open-Ear-Headphones-White-531907.html
+          - generic [ref=e703]: "16"
+          - generic [ref=e704]:
+            - text: $36.01
+            - deletion [ref=e705]: $49.99
+        - listitem [ref=e706]:
+          - link [ref=e707] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H27E8-27-inch-Gaming-Monitor-531480.html
+            - img [ref=e708]
+          - generic [ref=e709]: 33% OFF
+          - link "KTC H27E8 Gaming Monitor, 27-inch 2560×1440 Fast IPS Screen, 240Hz Refresh Rate & 275Hz OC, 1ms MPRT Response Time, HDR400, FreeSync & G-Sync Compatible, Low Blue Light & Flicker-Free, Adjustable Stand & 100x100mm VESA Mount Supported" [ref=e710] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H27E8-27-inch-Gaming-Monitor-531480.html
+          - generic [ref=e714]: "10"
+          - generic [ref=e715]:
+            - text: $180.11
+            - deletion [ref=e716]: $269.99
+        - listitem [ref=e717]:
+          - link [ref=e718] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-C27A1H-27-inch-Curved-Gaming-Monitor-530090.html
+            - img [ref=e719]
+          - generic [ref=e720]: 41% OFF
+          - link "TITAN ARMY C27A1H Gaming Monitor, 27 inch 1500R Curved VA Screen, 1920*1080, 300Hz Refresh Rate,1ms GTG Response Time, FreeSync, HDR10, 4000:1 Contrast Ratio, Game+, Dynamic OD, 10 Scenario Modes, PBP & PIP Display, 2*HDMI2.0, 2*DP1.4, 1*Audio" [ref=e721] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-C27A1H-27-inch-Curved-Gaming-Monitor-530090.html
+          - generic [ref=e725]: "5"
+          - generic [ref=e726]:
+            - text: $146.34
+            - deletion [ref=e727]: $249.99
+        - listitem [ref=e728]:
+          - link [ref=e729] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-D07-Adjustable-Laptop-Stand-531893.html
+            - img [ref=e730]
+          - generic [ref=e731]: 6% OFF
+          - link "Tronsmart D07 Adjustable Laptop Stand, 9-Level Height Adjustment, 7–27cm Height, 0–42° Adjustable Angle, Compatible with 10–17\" Laptops, 10kg Load Capacity" [ref=e732] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-D07-Adjustable-Laptop-Stand-531893.html
+          - generic [ref=e734]:
+            - text: $28.13
+            - deletion [ref=e735]: $29.99
+        - listitem [ref=e736]:
+          - link [ref=e737] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Touroll-B1-Electric-City-Bike-90km-Max-Range-524541.html
+            - img [ref=e738]
+          - generic [ref=e739]: 9% OFF
+          - link "Touroll B1 Electric City Bike, 250W Motor, 45Nm Torque, 26\"x1.95\" Tire, 36V 15.6Ah Battery, 90km Max Range, 7-Speed Shimano Gear 5 Assist Levels 6km/h Walk Mode, Mechanical Shock Absorber IPX4 - Grey" [ref=e740] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Touroll-B1-Electric-City-Bike-90km-Max-Range-524541.html
+          - generic [ref=e744]: "58"
+          - generic [ref=e745]:
+            - text: $730.61
+            - deletion [ref=e746]: $799.01
+        - listitem [ref=e747]:
+          - link [ref=e748] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-CA361-Plus-Wireless-CarPlay-and-Android-Auto-Adapter-528441.html
+            - img [ref=e749]
+          - generic [ref=e750]: 63% OFF
+          - link "MINIX CA361 Plus Wireless CarPlay & Android Auto Adapter, Plug and Play HDMI Multimedia" [ref=e751] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-CA361-Plus-Wireless-CarPlay-and-Android-Auto-Adapter-528441.html
+          - generic [ref=e755]: "5"
+          - generic [ref=e756]:
+            - text: $43.89
+            - deletion [ref=e757]: $119.99
+        - listitem [ref=e758]:
+          - link [ref=e759] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-A1-Cordless-Pool-Robot-Vacuum-Black-526368.html
+            - img [ref=e760]
+          - generic [ref=e761]: 38% OFF
+          - link "WYBOT A1 Cordless Pool Robot Vacuum, Double Filters, 120min Runtime, 2.5H Fast Charging, for Above Ground Flat-Bottom Pools, Black" [ref=e762] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-A1-Cordless-Pool-Robot-Vacuum-Black-526368.html
+          - generic [ref=e766]: "15"
+          - generic [ref=e767]:
+            - text: $212.77
+            - deletion [ref=e768]: $342.92
+        - listitem [ref=e769]:
+          - link [ref=e770] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-C2-Cordless-Pool-Robot-Vacuum-Black-Green-527814.html
+            - img [ref=e771]
+          - generic [ref=e772]: 33% OFF
+          - link "WYBOT C2 Cordless Pool Robot 2025 – Battery-Powered Cleaner for In-Ground Pools up to 200 m², Wall & Waterline Cleaning, Dual Filtration - Black/Green" [ref=e773] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-C2-Cordless-Pool-Robot-Vacuum-Black-Green-527814.html
+          - generic [ref=e777]: "41"
+          - generic [ref=e778]:
+            - text: $539.23
+            - deletion [ref=e779]: $800.17
+        - listitem [ref=e780]:
+          - link [ref=e781] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H24F8-23-8-inch-190Hz-Gaming-Monitor-528807.html
+            - img [ref=e782]
+          - generic [ref=e783]: 49% OFF
+          - link "KTC H24F8 Gaming Monitor, 23.8 inch 1920*1080 16:9 Fast IPS Screen, 190Hz Refresh Rate, 1ms Response Time, HDR10, 135% sRGB, Adaptive Sync, Dynamic Action Sync, Game Assist, Low Blue Light & Flicker-free" [ref=e784] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H24F8-23-8-inch-190Hz-Gaming-Monitor-528807.html
+          - generic [ref=e788]: "13"
+          - generic [ref=e789]:
+            - text: $101.31
+            - deletion [ref=e790]: $199.99
+        - listitem [ref=e791]:
+          - link [ref=e792] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L1-Electric-Scooter-800W-48V-15-6Ah-528966.html
+            - img [ref=e793]
+          - generic [ref=e794]: 13% OFF
+          - link "Ausom L1 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 70km Range, Front & Rear Disc Brakes, Dual Swingarm Suspension, NFC & Passcode Lock" [ref=e795] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L1-Electric-Scooter-800W-48V-15-6Ah-528966.html
+          - generic [ref=e799]: "19"
+          - generic [ref=e800]:
+            - text: $494.20
+            - deletion [ref=e801]: $569.00
+        - listitem [ref=e802]:
+          - link [ref=e803] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-MSE01-SSD-Enclosure-528724.html
+            - img [ref=e804]
+          - generic [ref=e805]: 58% OFF
+          - link "MINIX MSE01 SSD Enclosure" [ref=e806] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-MSE01-SSD-Enclosure-528724.html
+          - generic [ref=e808]:
+            - text: $29.26
+            - deletion [ref=e809]: $69.99
+        - listitem [ref=e810]:
+          - link [ref=e811] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-and-Cutter-531494.html
+            - img [ref=e812]
+          - generic [ref=e813]: 17% OFF
+          - link "Mecpow X3S 12W Laser Engraver and Cutter, WiFi Control, 0.06×0.08mm Precision, 10000mm/min Speed, 360×360mm Work Area" [ref=e814] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-and-Cutter-531494.html
+          - generic [ref=e818]: "26"
+          - generic [ref=e819]:
+            - text: $247.65
+            - deletion [ref=e820]: $299.99
+        - listitem [ref=e821]:
+          - link [ref=e822] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-with-IR-Laser-Module-531661.html
+            - img [ref=e823]
+          - generic [ref=e824]: 10% OFF
+          - link "Mecpow X3S 12W Laser Engraver + R1 1.2W IR Laser Module" [ref=e825] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-12W-Laser-Engraver-with-IR-Laser-Module-531661.html
+          - generic [ref=e829]: "26"
+          - generic [ref=e830]:
+            - text: $450.29
+            - deletion [ref=e831]: $499.99
+        - listitem [ref=e832]:
+          - link [ref=e833] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Hytune-S1-Portable-PA-System-531904.html
+            - img [ref=e834]
+          - generic [ref=e835]: 4% OFF
+          - link "Tronsmart Hytune S1 All-In-One Portable PA System, 200W Peak Power, 42Hz Deep Bass, 13,000mAh Battery, 18H Playtime, 3-Channel Mixer, Bluetooth 5.0, TWS, App Control" [ref=e836] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Hytune-S1-Portable-PA-System-531904.html
+          - generic [ref=e838]:
+            - text: $337.71
+            - deletion [ref=e839]: $349.99
+        - listitem [ref=e840]:
+          - link [ref=e841] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIGOO-J200-Integrated-Dual-Cup-Mite-Cleaner-531894.html
+            - img [ref=e842]
+          - generic [ref=e843]: 8% OFF
+          - link "JIGOO J200 Integrated Dual-Cup Mite Cleaner, 500W Motor, 13000Pa Suction, 253.7nm UV Light, 60°C Hot Air, 12000 Times/min Metal Brushroll, 0.3L Dust Cup, Dust Mite Sensor, LED Display" [ref=e844] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIGOO-J200-Integrated-Dual-Cup-Mite-Cleaner-531894.html
+          - generic [ref=e848]: "8"
+          - generic [ref=e849]:
+            - text: $101.31
+            - deletion [ref=e850]: $109.99
+        - listitem [ref=e851]:
+          - link [ref=e852] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-C1-Cordless-Robotic-Pool-Cleaner-Gray-green-528629.html
+            - img [ref=e853]
+          - generic [ref=e854]: 30% OFF
+          - link "WYBOT C1 Cordless Robotic Pool Cleaner, 150min Runtime, Wall Climbing, Intelligent Route Planning, APP Control, for Pools up to 1,615 Sq.ft, Gray-green" [ref=e855] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/WYBOT-C1-Cordless-Robotic-Pool-Cleaner-Gray-green-528629.html
+          - generic [ref=e859]: "28"
+          - generic [ref=e860]:
+            - text: $437.92
+            - deletion [ref=e861]: $628.70
+        - listitem [ref=e862]:
+          - link [ref=e863] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-MCC01-Magnetic-Cooling-Wireless-Car-Charger-528721.html
+            - img [ref=e864]
+          - generic [ref=e865]: 46% OFF
+          - link "MINIX MCC01 Qi2 Magnetic Cooling Wireless Car Charger" [ref=e866] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-MCC01-Magnetic-Cooling-Wireless-Car-Charger-528721.html
+          - generic [ref=e868]:
+            - text: $27.01
+            - deletion [ref=e869]: $49.99
+        - listitem [ref=e870]:
+          - link [ref=e871] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-T300-Pro-Monitor-Robotic-Arm-531067.html
+            - img [ref=e872]
+          - generic [ref=e873]: 34% OFF
+          - link "TITAN ARMY T300 Pro Ergonomic Monitor Arm for 17\"-38\" Monitors, +90°~-25° Tilt Angle, ±90° Swivel Angle, ±180° Rotation Angle" [ref=e874] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-T300-Pro-Monitor-Robotic-Arm-531067.html
+          - generic [ref=e878]: "1"
+          - generic [ref=e879]:
+            - text: $39.39
+            - deletion [ref=e880]: $59.99
+        - listitem [ref=e881]:
+          - link [ref=e882] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-Creator-5-Pro-3D-Printer-531551.html
+            - img [ref=e883]
+          - generic [ref=e884]: 13% OFF
+          - link "Flashforge Creator 5 Pro 3D Printer, 4 Independent Toolheads, 300mm/s High-Speed, Zero Purge Waste, 65°C Heated Chamber, Enclosed Multi-Color & Multi-Material" [ref=e885] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-Creator-5-Pro-3D-Printer-531551.html
+          - generic [ref=e887]:
+            - text: $1,012.04
+            - deletion [ref=e888]: $1,169.99
+        - listitem [ref=e889]:
+          - link [ref=e890] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-P4K-USB-Wall-Charger-Hub-528525.html
+            - img [ref=e891]
+          - generic [ref=e892]: 66% OFF
+          - link "Minix P4K Wall Charger Hub Power Supply Adapter, 2*USB 3.2, 4K@30Hz UHD Port, PD60W Fast Charging Type-C Port" [ref=e893] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-P4K-USB-Wall-Charger-Hub-528525.html
+          - generic [ref=e895]:
+            - text: $33.76
+            - deletion [ref=e896]: $99.99
+        - listitem [ref=e897]:
+          - link [ref=e898] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-P2418C-23-8-inch-144Hz-Office-Monitor-528746.html
+            - img [ref=e899]
+          - generic [ref=e900]: 40% OFF
+          - link "TITAN ARMY P2418C Office Monitor, 23.8 inch 1920*1080 16:9 CSOT IPS Screen, 144Hz Refresh Rate, 1500:1 Contrast Ratio, 178° Viewing Angle, HDR400, 6 Scenario Modes, Low Blue Light & Flicker-free, Supports VESA Mount" [ref=e901] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TITAN-ARMY-P2418C-23-8-inch-144Hz-Office-Monitor-528746.html
+          - generic [ref=e905]: "12"
+          - generic [ref=e906]:
+            - text: $90.05
+            - deletion [ref=e907]: $149.99
+        - listitem [ref=e908]:
+          - link [ref=e909] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-C1-Plus-USB-C-to-HDMI-Wireless-Dongle-528354.html
+            - img [ref=e910]
+          - generic [ref=e911]: 58% OFF
+          - link "MINIX C1 Plus USB-C to HDMI Wireless Dongle, 165ft/50m Transmission, Plug and Play" [ref=e912] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MINIX-C1-Plus-USB-C-to-HDMI-Wireless-Dongle-528354.html
+          - generic [ref=e916]: "5"
+          - generic [ref=e917]:
+            - text: $41.64
+            - deletion [ref=e918]: $99.99
+        - listitem [ref=e919]:
+          - link [ref=e920] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Eleglide-T1-Electric-Bike-250W-36V-13Ah-531892.html
+            - img [ref=e921]
+          - generic [ref=e922]: 4% OFF
+          - link "Eleglide T1 Electric Bike, 250W Motor, 36V 13Ah Removable Battery, 100km Range, 25km/h Max Speed, Shimano 7-Speed, 27.5\"×2.1\" Tires, Front Suspension Fork with Lockout, Dual Disc Brakes" [ref=e923] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Eleglide-T1-Electric-Bike-250W-36V-13Ah-531892.html
+          - generic [ref=e925]:
+            - text: $865.70
+            - deletion [ref=e926]: $899.03
+        - listitem [ref=e927]:
+          - link [ref=e928] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html
+            - img [ref=e929]
+          - generic [ref=e930]: 9% OFF
+          - link "Mecpow X3S 7W Laser Engraver, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e931] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html
+          - generic [ref=e933]:
+            - text: $191.37
+            - deletion [ref=e934]: $209.99
+        - listitem [ref=e935]:
+          - link [ref=e936] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-20W-Laser-Engraver-Cutter-520995.html
+            - img [ref=e937]
+          - generic [ref=e938]: 54% OFF
+          - link "LONGER Laser B1 20W Laser Engraver Cutter, 4-core Laser Head, 22-24W Output Power, 450 x 440mm Engraving Area" [ref=e939] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-20W-Laser-Engraver-Cutter-520995.html
+          - generic [ref=e943]: "86"
+          - generic [ref=e944]:
+            - text: $505.46
+            - deletion [ref=e945]: $1,099.99
+        - listitem [ref=e946]:
+          - link [ref=e947] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-30W-Laser-Engraver-Cutter-520997.html
+            - img [ref=e948]
+          - generic [ref=e949]: 61% OFF
+          - link "LONGER Laser B1 30W Laser Engraver Cutter, 6-core Laser Head, 33-36W Power Output, 450 x 440mm Engraving Area" [ref=e950] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-30W-Laser-Engraver-Cutter-520997.html
+          - generic [ref=e954]: "110"
+          - generic [ref=e955]:
+            - text: $551.60
+            - deletion [ref=e956]: $1,399.99
+        - listitem [ref=e957]:
+          - link [ref=e958] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-40W-Laser-Engraver-Cutter-522357.html
+            - img [ref=e959]
+          - generic [ref=e960]: 54% OFF
+          - link "LONGER Laser B1 44W-48W Laser Engraver Cutter, 36000mm/min, Cut 40mm Basswood / 50mm Acrylic, Air-Assist Kit, 8 Safety Protections, 450x440mm (17.72\"x17.32\")" [ref=e961] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/LONGER-Laser-B1-40W-Laser-Engraver-Cutter-522357.html
+          - generic [ref=e965]: "42"
+          - generic [ref=e966]:
+            - text: $730.61
+            - deletion [ref=e967]: $1,599.99
+        - listitem [ref=e968]:
+          - link [ref=e969] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-Creator-5-3D-Printer-531550.html
+            - img [ref=e970]
+          - generic [ref=e971]: 12% OFF
+          - link "Flashforge Creator 5 3D Printer, 4 Independent Toolheads, 300mm/s High-Speed, Zero Purge Waste, Multi-Color & Multi-Material, 256×256×256mm" [ref=e972] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-Creator-5-3D-Printer-531550.html
+          - generic [ref=e974]:
+            - text: $843.18
+            - deletion [ref=e975]: $959.99
+        - listitem [ref=e976]:
+          - link [ref=e977] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Teendow-C5-Carpet-Cleaner-Vacuum-527962.html
+            - img [ref=e978]
+          - generic [ref=e979]: 39% OFF
+          - link "Teendow C5 Carpet Cleaner Vacuum, 450W Powerful Suction, 11kPa Deep Cleaning, 1500ml Water Tank, Low Noise ≤80dB, for Carpet, Sofa & Upholstery" [ref=e980] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Teendow-C5-Carpet-Cleaner-Vacuum-527962.html
+          - generic [ref=e984]: "30"
+          - generic [ref=e985]:
+            - text: $77.68
+            - deletion [ref=e986]: $126.99
+        - listitem [ref=e987]:
+          - link [ref=e988] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Teendow-C6-MAX-3-In-1-Upholstery-and-Carpet-Cleaner-529777.html
+            - img [ref=e989]
+          - generic [ref=e990]: 35% OFF
+          - link "Teendow C6 MAX 3-in-1 Carpet Cleaner - 12000Pa Suction, 1250ML Water Tank, 950ML Sewage Tank, Pet-Friendly for Upholstery & Carpet Cleaning" [ref=e991] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Teendow-C6-MAX-3-In-1-Upholstery-and-Carpet-Cleaner-529777.html
+          - generic [ref=e995]: "49"
+          - generic [ref=e996]:
+            - text: $100.19
+            - deletion [ref=e997]: $154.63
+        - listitem [ref=e998]:
+          - link [ref=e999] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MAMNV-C3-Portable-Fabric-Cleaner-530983.html
+            - img [ref=e1000]
+          - generic [ref=e1001]: 39% OFF
+          - link "MAMNV C3 Portable Fabric Cleaner, 13,000Pa Suction, 500W Brush Motor, 1.5m Flexible Hose, 1000ml Clean & 500ml Waste Tanks, for Sofa/Carpet/Mattress/Car" [ref=e1002] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MAMNV-C3-Portable-Fabric-Cleaner-530983.html
+          - generic [ref=e1006]: "1"
+          - generic [ref=e1007]:
+            - text: $67.53
+            - deletion [ref=e1008]: $109.99
+        - listitem [ref=e1009]:
+          - link [ref=e1010] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-480L-A-Walking-Pad-with-Incline-528667.html
+            - img [ref=e1011]
+          - generic [ref=e1012]: 30% OFF
+          - link "Akluer 480L-A Walking Pad with Incline, 2.5HP Quiet Motor, Remote Control & LED Display, 150kg Max Capacity, Shock-Absorbing Belt" [ref=e1013] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-480L-A-Walking-Pad-with-Incline-528667.html
+          - generic [ref=e1017]: "84"
+          - generic [ref=e1018]:
+            - text: $156.48
+            - deletion [ref=e1019]: $224.78
+        - listitem [ref=e1020]:
+          - link [ref=e1021] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-480L-A-Walking-Pad-with-Incline-531219.html
+            - img [ref=e1022]
+          - generic [ref=e1023]: 29% OFF
+          - link "[Greece Delivery] Akluer 480L-A Walking Pad with Incline, 2.5HP Quiet Motor, Remote Control & LED Display, 150kg Max Capacity, Shock-Absorbing Belt" [ref=e1024] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-480L-A-Walking-Pad-with-Incline-531219.html
+          - generic [ref=e1028]: "84"
+          - generic [ref=e1029]:
+            - text: $236.40
+            - deletion [ref=e1030]: $333.03
+        - listitem [ref=e1031]:
+          - link [ref=e1032] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-520A-A-Dual-Sided-Under-Desk-Treadmill-with-Arm-Trainer-531640.html
+            - img [ref=e1033]
+          - generic [ref=e1034]: 15% OFF
+          - link "Akluer 520A-A Dual-Sided Walking Pad + Multi-Functional Arm Trainer (RL-2000A)" [ref=e1035] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-520A-A-Dual-Sided-Under-Desk-Treadmill-with-Arm-Trainer-531640.html
+          - generic [ref=e1039]: "11"
+          - generic [ref=e1040]:
+            - text: $298.31
+            - deletion [ref=e1041]: $349.99
+        - listitem [ref=e1042]:
+          - link [ref=e1043] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-P03-B-Brushless-Treadmill-with-6-Incline-531422.html
+            - img [ref=e1044]
+          - generic [ref=e1045]: 34% OFF
+          - link "Akluer P03-B Brushless Treadmill with 6% Incline, 2.5HP Quiet Motor, 0.97–6.44km/h Speed, 38x88cm Running Area, 150kg Max Load, LED Display & Dual Remote Control" [ref=e1046] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Akluer-P03-B-Brushless-Treadmill-with-6-Incline-531422.html
+          - generic [ref=e1050]: "1"
+          - generic [ref=e1051]:
+            - text: $145.22
+            - deletion [ref=e1052]: $219.99
+    - generic [ref=e1053]:
+      - heading "Popular Brands" [level=2] [ref=e1055]
+      - generic [ref=e1056]:
+        - generic [ref=e1057]:
+          - link "" [ref=e1058] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/Creality-198.html
+            - text: 
+            - img [ref=e1059]
+          - generic [ref=e1060]:
+            - generic [ref=e1061]:
+              - link "39% OFF" [ref=e1062] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-Otter-3D-Scanner-524174.html
+                - img [ref=e1063]
+                - generic [ref=e1064]: 39% OFF
+              - link "Creality CR Scan Otter 3D Scanner, 8 Infrared Lights, 20fps Scan Speed, 0.02mm Accuracy, 4-lens Stereo Vision, 24-bit Full-Color Scanning" [ref=e1065] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-Otter-3D-Scanner-524174.html
+              - generic [ref=e1066]:
+                - text: $727.23
+                - deletion [ref=e1067]: $1,198.89
+            - generic [ref=e1068]:
+              - link "40% OFF" [ref=e1069] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-Falcon2-Pro-40W-Laser-Cutter-150W-Fume-Extractor-528228.html
+                - img [ref=e1070]
+                - generic [ref=e1071]: 40% OFF
+              - link "Creality Falcon2 Pro 40W Laser Engraver + Mecpow P150 150W Fume Extractor" [ref=e1072] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-Falcon2-Pro-40W-Laser-Cutter-150W-Fume-Extractor-528228.html
+              - generic [ref=e1073]:
+                - text: $1,518.63
+                - deletion [ref=e1074]: $2,548.99
+            - generic [ref=e1075]:
+              - link "46% OFF" [ref=e1076] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html
+                - img [ref=e1077]
+                - generic [ref=e1078]: 46% OFF
+              - link "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e1079] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html
+              - generic [ref=e1080]:
+                - text: $325.34
+                - deletion [ref=e1081]: $598.97
+            - generic [ref=e1082]:
+              - link "36% OFF" [ref=e1083] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html
+                - img [ref=e1084]
+                - generic [ref=e1085]: 36% OFF
+              - link "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e1086] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html
+              - generic [ref=e1087]:
+                - text: $449.17
+                - deletion [ref=e1088]: $699.99
+        - generic [ref=e1089]:
+          - link "" [ref=e1090] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/FOSSiBOT-1471.html
+            - text: 
+            - img [ref=e1091]
+          - generic [ref=e1092]:
+            - generic [ref=e1093]:
+              - link "56% OFF" [ref=e1094] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F2400-2048Wh-Portable-Power-Station-Green-518992.html
+                - img [ref=e1095]
+                - generic [ref=e1096]: 56% OFF
+              - link "FOSSiBOT F2400 Portable Power Station, 2048Wh LiFePO4 Battery 2400W Output Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, Input Power Adjustment Knob, Bidirectional Inverter - Green" [ref=e1097] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F2400-2048Wh-Portable-Power-Station-Green-518992.html
+              - generic [ref=e1098]:
+                - text: $843.18
+                - deletion [ref=e1099]: $1,899.99
+            - generic [ref=e1100]:
+              - link "26% OFF" [ref=e1101] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195.html
+                - img [ref=e1102]
+                - generic [ref=e1103]: 26% OFF
+              - link "FOSSiBOT F1800 Portable Power Station, 1024Wh LiFePO4, 1800W AC Output, Ultra-Fast 1200W AC & 500W Solar Charging, Multi-Port USB/Type-C/Car Output, App-Controlled, Quiet <10ms UPS" [ref=e1104] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195.html
+              - generic [ref=e1105]:
+                - text: $516.72
+                - deletion [ref=e1106]: $699.99
+            - generic [ref=e1107]:
+              - link "53% OFF" [ref=e1108] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-SP200-200W-Foldable-Solar-Panel-Green-527482.html
+                - img [ref=e1109]
+                - generic [ref=e1110]: 53% OFF
+              - link "FOSSiBOT SP200 200W Foldable Solar Panel, 23.4% High Cell Efficiency, ETFE Coating, Adjustable Kickstands for Home, RV, Camping, Blackout - Green" [ref=e1111] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-SP200-200W-Foldable-Solar-Panel-Green-527482.html
+              - generic [ref=e1112]:
+                - text: $246.54
+                - deletion [ref=e1113]: $520.99
+            - generic [ref=e1114]:
+              - link [ref=e1115] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F114-Rugged-Smartphone-4GB-128GB-529837.html
+                - img [ref=e1116]
+              - link "FOSSiBOT F114 Rugged Smartphone, 6.67-inch, 4GB +128GB, Android 15, 50MP Camera, 5000mAh Battery, IP68/IP69K, NFC/Face ID/GPS, Black" [ref=e1117] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/FOSSiBOT-F114-Rugged-Smartphone-4GB-128GB-529837.html
+              - generic [ref=e1118]: $161.99
+        - generic [ref=e1119]:
+          - link "" [ref=e1120] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/KuKirin-1557.html
+            - text: 
+            - img [ref=e1121]
+          - generic [ref=e1122]:
+            - generic [ref=e1123]:
+              - link "14% OFF" [ref=e1124] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html
+                - img [ref=e1125]
+                - generic [ref=e1126]: 14% OFF
+              - link "KuKirin G2 Master Electric Scooter, 10\" Off-road Tubeless Tires 1000W*2 Dual Motor 52V 20.8Ah Battery 70km Max Range 60km/h Max Speed, Front & Rear Disc Brake + Hydraulic Shock Absorber" [ref=e1127] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html
+              - generic [ref=e1128]:
+                - text: $944.50
+                - deletion [ref=e1129]: $1,099.99
+            - generic [ref=e1130]:
+              - link "8% OFF" [ref=e1131] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html
+                - img [ref=e1132]
+                - generic [ref=e1133]: 8% OFF
+              - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e1134] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html
+              - generic [ref=e1135]:
+                - text: $550.49
+                - deletion [ref=e1136]: $599.99
+            - generic [ref=e1137]:
+              - link "3% OFF" [ref=e1138] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G4-2026-Version-Electric-Scooter-2000W-60V-20Ah-531227.html
+                - img [ref=e1139]
+                - generic [ref=e1140]: 3% OFF
+              - link "KuKirin G4 (2026 Version) Electric Scooter, 2000W Motor, 60V 20Ah Battery, 11 inch Tires, 70km/h Max Speed, 75km Range, Front & Rear Disc Brakes, Four-arm Shock Absorber" [ref=e1141] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G4-2026-Version-Electric-Scooter-2000W-60V-20Ah-531227.html
+              - generic [ref=e1142]:
+                - text: $967.02
+                - deletion [ref=e1143]: $999.99
+            - generic [ref=e1144]:
+              - link "7% OFF" [ref=e1145] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-Electric-Scooter-9-Inch-48V-15Ah-45Km-h-600W-Motor-517054.html
+                - img [ref=e1146]
+                - generic [ref=e1147]: 7% OFF
+              - link "KuKirin G2 Pro Folding Electric Scooter 9.0x3.0 Inch Tubeless Vacuum Tire 600W Motor 48V 15.6Ah Battery 58km Max Range, HD LCD Display Dual Disc Brake Led Light Spring Shock Absorber, Detachable Seat Turn signal light" [ref=e1148] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-Electric-Scooter-9-Inch-48V-15Ah-45Km-h-600W-Motor-517054.html
+              - generic [ref=e1149]:
+                - text: $550.49
+                - deletion [ref=e1150]: $590.99
+        - generic [ref=e1151]:
+          - link "" [ref=e1152] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/JIMMY-834.html
+            - text: 
+            - img [ref=e1153]
+          - generic [ref=e1154]:
+            - generic [ref=e1155]:
+              - link "6% OFF" [ref=e1156] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-R9-Pro-Countertop-Smart-RO-Water-Purifier-530878.html
+                - img [ref=e1157]
+                - generic [ref=e1158]: 6% OFF
+              - link "JIMMY R9 Pro Countertop Smart RO Water Purifier, 7-Stage Filtration, UV Sterilization, 5.5L Tank & Dual 1L Pitchers, Instant Hot & Cold, LED Touch Screen" [ref=e1159] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-R9-Pro-Countertop-Smart-RO-Water-Purifier-530878.html
+              - generic [ref=e1160]:
+                - text: $561.75
+                - deletion [ref=e1161]: $599.99
+            - generic [ref=e1162]:
+              - link "10% OFF" [ref=e1163] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-R9-Countertop-Reverse-Osmosis-Water-Purifier-Gray-529546.html
+                - img [ref=e1164]
+                - generic [ref=e1165]: 10% OFF
+              - link "JIMMY R9 Countertop Reverse Osmosis Water Purifier, 3s Instant Heat, 7 Temps, 7 Stage Purification with Remineralization & UV, 3:1 Pure to Drain, for Kitchen, Office" [ref=e1166] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-R9-Countertop-Reverse-Osmosis-Water-Purifier-Gray-529546.html
+              - generic [ref=e1167]:
+                - text: $449.17
+                - deletion [ref=e1168]: $499.00
+            - generic [ref=e1169]:
+              - link "39% OFF" [ref=e1170] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html
+                - img [ref=e1171]
+                - generic [ref=e1172]: 39% OFF
+              - link "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e1173] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html
+              - generic [ref=e1174]:
+                - text: $280.31
+                - deletion [ref=e1175]: $459.00
+            - generic [ref=e1176]:
+              - link "18% OFF" [ref=e1177] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-H11-Pro-Cordless-Vacuum-Cleaner-Dark-Gray-529342.html
+                - img [ref=e1178]
+                - generic [ref=e1179]: 18% OFF
+              - link "JIMMY H11 Pro Cordless Vacuum Cleaner, 700W/260AW Suction, 90 mins Runtime, Flexible Mental Tube, 7 Cleaning Tools, LED Display, for Carpets/Hard Floors - Dark Gray" [ref=e1180] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/JIMMY-H11-Pro-Cordless-Vacuum-Cleaner-Dark-Gray-529342.html
+              - generic [ref=e1181]:
+                - text: $449.17
+                - deletion [ref=e1182]: $549.00
+        - generic [ref=e1183]:
+          - link "" [ref=e1184] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/KTC-1458.html
+            - text: 
+            - img [ref=e1185]
+          - generic [ref=e1186]:
+            - generic [ref=e1187]:
+              - link "45% OFF" [ref=e1188] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H32S17F-32-Curved-Gaming-Monitor-240Hz-1500R-1920x1080-FHD-525561.html
+                - img [ref=e1189]
+                - generic [ref=e1190]: 45% OFF
+              - link "KTC H32S17F 32'' Curved Gaming Monitor, 1920*1080 HVA Panel, 240Hz Refresh Rate, 125% sRGB, 3500:1 Contrast Ratio, Adaptive Sync, HDR10, 3ms Response Time, 2*HDMI2.0 1*DP1.4 1*USB2.0 1*Audio, VESA Mount, Adjustable Tilt, Low Blue Light" [ref=e1191] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H32S17F-32-Curved-Gaming-Monitor-240Hz-1500R-1920x1080-FHD-525561.html
+              - generic [ref=e1192]:
+                - text: $191.37
+                - deletion [ref=e1193]: $349.99
+            - generic [ref=e1194]:
+              - link "33% OFF" [ref=e1195] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H27E8-27-inch-Gaming-Monitor-531480.html
+                - img [ref=e1196]
+                - generic [ref=e1197]: 33% OFF
+              - link "KTC H27E8 Gaming Monitor, 27-inch 2560×1440 Fast IPS Screen, 240Hz Refresh Rate & 275Hz OC, 1ms MPRT Response Time, HDR400, FreeSync & G-Sync Compatible, Low Blue Light & Flicker-Free, Adjustable Stand & 100x100mm VESA Mount Supported" [ref=e1198] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H27E8-27-inch-Gaming-Monitor-531480.html
+              - generic [ref=e1199]:
+                - text: $180.11
+                - deletion [ref=e1200]: $269.99
+            - generic [ref=e1201]:
+              - link "51% OFF" [ref=e1202] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H27S17-Curved-Gaming-Monitor-27-inch-2560x1440-QHD-180Hz-517385.html
+                - img [ref=e1203]
+                - generic [ref=e1204]: 51% OFF
+              - link "KTC H27S17 27-inch 1500R Curved Gaming Monitor QHD 2560x1440 16:9 ELED 180Hz 120% sRGB 4000:1 Contrast Ratio 1ms MPRT Response Time Low Motion Blur Compatible with FreeSync G-Sync USB 2xHDMI2.0 2xDP1.4 Audio Out VESA Mount" [ref=e1205] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H27S17-Curved-Gaming-Monitor-27-inch-2560x1440-QHD-180Hz-517385.html
+              - generic [ref=e1206]:
+                - text: $168.85
+                - deletion [ref=e1207]: $347.62
+            - generic [ref=e1208]:
+              - link "49% OFF" [ref=e1209] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H24F8-23-8-inch-190Hz-Gaming-Monitor-528807.html
+                - img [ref=e1210]
+                - generic [ref=e1211]: 49% OFF
+              - link "KTC H24F8 Gaming Monitor, 23.8 inch 1920*1080 16:9 Fast IPS Screen, 190Hz Refresh Rate, 1ms Response Time, HDR10, 135% sRGB, Adaptive Sync, Dynamic Action Sync, Game Assist, Low Blue Light & Flicker-free" [ref=e1212] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/KTC-H24F8-23-8-inch-190Hz-Gaming-Monitor-528807.html
+              - generic [ref=e1213]:
+                - text: $101.31
+                - deletion [ref=e1214]: $199.99
+        - generic [ref=e1215]:
+          - link "" [ref=e1216] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/brand/OUKITEL-19.html
+            - text: 
+            - img [ref=e1217]
+          - generic [ref=e1218]:
+            - generic [ref=e1219]:
+              - link "49% OFF" [ref=e1220] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P800-Portable-Power-Station-512Wh-800W-529811.html
+                - img [ref=e1221]
+                - generic [ref=e1222]: 49% OFF
+              - link "OUKITEL P800 Portable Power Station, 512Wh 800W Backup Battery with AC+DC Fast Charging, Solar Generator for Outdoor Camping Emergency" [ref=e1223] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P800-Portable-Power-Station-512Wh-800W-529811.html
+              - generic [ref=e1224]:
+                - text: $302.83
+                - deletion [ref=e1225]: $596.99
+            - generic [ref=e1226]:
+              - link "44% OFF" [ref=e1227] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P5000-Pro-Portable-Power-Station-523585.html
+                - img [ref=e1228]
+                - generic [ref=e1229]: 44% OFF
+              - link "OUKITEL P5000 Pro Portable Power Station, 5120Wh LiFePO4 Battery, 4000W AC Output, Smart Temperature Control, Dual 100W USB-C, Seamless UPS Battery Backup, 15 Outputs, App Control, with Wheels" [ref=e1230] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P5000-Pro-Portable-Power-Station-523585.html
+              - generic [ref=e1231]:
+                - text: $2,250.37
+                - deletion [ref=e1232]: $3,999.00
+            - generic [ref=e1233]:
+              - link "25% OFF" [ref=e1234] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P1500-Plus-Portable-Power-Station-1800W-1536Wh-528772.html
+                - img [ref=e1235]
+                - generic [ref=e1236]: 25% OFF
+              - link "OUKITEL P1500 Plus Portable Power Station, 1800W 1536Wh Outdoor Generator, 4000 Cycles LiFePO4, APP Control" [ref=e1237] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-P1500-Plus-Portable-Power-Station-1800W-1536Wh-528772.html
+              - generic [ref=e1238]:
+                - text: $674.32
+                - deletion [ref=e1239]: $899.99
+            - generic [ref=e1240]:
+              - link "5% OFF" [ref=e1241] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-C01-1350A-Car-Jump-Starter-531138.html
+                - img [ref=e1242]
+                - generic [ref=e1243]: 5% OFF
+              - link "OUKITEL C01 Car Jump Starter, 1350A Peak, 27500mAh Sodium-Ion Battery, 60W PD Fast Charging, 12V Auto Battery Booster for Gas 8.0L Diesel 5.0L Engines, LED Emergency Light" [ref=e1244] [cursor=pointer]:
+                - /url: https://www.geekbuying.com/item/OUKITEL-C01-1350A-Car-Jump-Starter-531138.html
+              - generic [ref=e1245]:
+                - text: $190.25
+                - deletion [ref=e1246]: $199.99
+    - generic [ref=e1248]:
+      - heading "Recommended For You" [level=2] [ref=e1250]
+      - generic [ref=e1252]:
+        - generic [ref=e1253]:
+          - link "KuKirin G2 Max Electric Scooter 10 Inch Off-road Tires 1000W Motor 55Km/h Max Speed 48V 20.8Ah Battery 70km Range 120KG Max Load Detachable Seat Adjustable Height" [ref=e1254] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KUKIRIN-G2-MAX-Electric-Scooter-10-Inch-48V-20-8AH-55KM-H-1000W-Motor-517363.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 Max Electric Scooter 10 Inch Off-road Tires 1000W Motor 55Km/h Max Speed 48V 20.8Ah Battery 70km Range 120KG Max Load Detachable Seat Adjustable Height" [ref=e1255]
+          - link "KuKirin G2 Max Electric Scooter 10 Inch Off-road Tires 1000W Motor 55Km/h Max Speed 48V 20.8Ah Battery 70km Range 120KG Max Load Detachable Seat Adjustable Height" [ref=e1256] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KUKIRIN-G2-MAX-Electric-Scooter-10-Inch-48V-20-8AH-55KM-H-1000W-Motor-517363.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1257]:
+            - text: $729.13
+            - deletion [ref=e1258]: $851.97
+        - generic [ref=e1259]:
+          - link "KuKirin G2 Pro ABE Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 9-Inch Vacuum Tires, 20km/h Max Speed, 65km Range, Dual Disc Brakes, 19° Climbing Angle, IP54 Waterproof, 120kg Load" [ref=e1260] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-ABE-Electric-Scooter-500W-48V-15-6Ah-531194.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 Pro ABE Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 9-Inch Vacuum Tires, 20km/h Max Speed, 65km Range, Dual Disc Brakes, 19° Climbing Angle, IP54 Waterproof, 120kg Load" [ref=e1261]
+          - link "KuKirin G2 Pro ABE Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 9-Inch Vacuum Tires, 20km/h Max Speed, 65km Range, Dual Disc Brakes, 19° Climbing Angle, IP54 Waterproof, 120kg Load" [ref=e1262] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-ABE-Electric-Scooter-500W-48V-15-6Ah-531194.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1263]:
+            - text: $560.61
+            - deletion [ref=e1264]: $599.98
+        - generic [ref=e1265]:
+          - link "MAMNV C3 Portable Fabric Cleaner, 13,000Pa Suction, 500W Brush Motor, 1.5m Flexible Hose, 1000ml Clean & 500ml Waste Tanks, for Sofa/Carpet/Mattress/Car" [ref=e1266] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MAMNV-C3-Portable-Fabric-Cleaner-530983.html?pmrm=ems-home-similar-emshp
+            - img "MAMNV C3 Portable Fabric Cleaner, 13,000Pa Suction, 500W Brush Motor, 1.5m Flexible Hose, 1000ml Clean & 500ml Waste Tanks, for Sofa/Carpet/Mattress/Car" [ref=e1267]
+          - link "MAMNV C3 Portable Fabric Cleaner, 13,000Pa Suction, 500W Brush Motor, 1.5m Flexible Hose, 1000ml Clean & 500ml Waste Tanks, for Sofa/Carpet/Mattress/Car" [ref=e1268] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/MAMNV-C3-Portable-Fabric-Cleaner-530983.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1269]:
+            - text: $67.40
+            - deletion [ref=e1270]: $109.99
+        - generic [ref=e1271]:
+          - link "Ausom Gosoul 2 Dual Motor Electric Scooter, 2200W Peak, 50km/h Max Speed, 70km Range, 48V 13.5Ah Battery, Dual Swingarm Suspension, E-ABS + Dual Disc Brakes, 10" [ref=e1272] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-Gosoul-2-Dual-Motor-Electric-Scooter-2200W-48V-13-5Ah-531436.html?pmrm=ems-home-similar-emshp
+            - img "Ausom Gosoul 2 Dual Motor Electric Scooter, 2200W Peak, 50km/h Max Speed, 70km Range, 48V 13.5Ah Battery, Dual Swingarm Suspension, E-ABS + Dual Disc Brakes, 10" [ref=e1273]
+          - link "Ausom Gosoul 2 Dual Motor Electric Scooter, 2200W Peak, 50km/h Max Speed, 70km Range, 48V 13.5Ah Battery, Dual Swingarm Suspension, E-ABS + Dual Disc Brakes, 10\" Tubeless Tires, NFC Unlock" [ref=e1274] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-Gosoul-2-Dual-Motor-Electric-Scooter-2200W-48V-13-5Ah-531436.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1275]:
+            - text: $672.96
+            - deletion [ref=e1276]: $799.00
+        - generic [ref=e1277]:
+          - link "TWOFISH TF03 Electric Scooter with Removable Seat, 350W Motor, 48V 15Ah Battery, Front 12 inch & Rear 10 inch Tires, 28km/h Max Speed, 30km Range, Disc Brakes, Front Spring Suspension - Blue" [ref=e1278] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TWOFISH-TF03-Electric-Scooter-with-Seat-350W-48V-15Ah-Blue-530196.html?pmrm=ems-home-similar-emshp
+            - img "TWOFISH TF03 Electric Scooter with Removable Seat, 350W Motor, 48V 15Ah Battery, Front 12 inch & Rear 10 inch Tires, 28km/h Max Speed, 30km Range, Disc Brakes, Front Spring Suspension - Blue" [ref=e1279]
+          - link "TWOFISH TF03 Electric Scooter with Removable Seat, 350W Motor, 48V 15Ah Battery, Front 12 inch & Rear 10 inch Tires, 28km/h Max Speed, 30km Range, Disc Brakes, Front Spring Suspension - Blue" [ref=e1280] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TWOFISH-TF03-Electric-Scooter-with-Seat-350W-48V-15Ah-Blue-530196.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1281]:
+            - text: $560.61
+            - deletion [ref=e1282]: $655.99
+        - generic [ref=e1283]:
+          - link "Creality Falcon2 Pro 40W Laser Engraver Cutter, FDA Class1 Safety Certification, Smoke Exhaust, Integrated Air Assist, Built-in Camera, Fence Type Protection Strip, Fire / Airflow / Lens Monitoring, 400*415mm" [ref=e1284] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon2-Pro-40W-Laser-Cutter-523270.html?pmrm=ems-home-similar-emshp
+            - img "Creality Falcon2 Pro 40W Laser Engraver Cutter, FDA Class1 Safety Certification, Smoke Exhaust, Integrated Air Assist, Built-in Camera, Fence Type Protection Strip, Fire / Airflow / Lens Monitoring, 400*415mm" [ref=e1285]
+          - link "Creality Falcon2 Pro 40W Laser Engraver Cutter, FDA Class1 Safety Certification, Smoke Exhaust, Integrated Air Assist, Built-in Camera, Fence Type Protection Strip, Fire / Airflow / Lens Monitoring, 400*415mm" [ref=e1286] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon2-Pro-40W-Laser-Cutter-523270.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1287]:
+            - text: $1,347.04
+            - deletion [ref=e1288]: $2,299.00
+        - generic [ref=e1289]:
+          - link "ETOE Starfish Plus Projector, Built-in Google TV, 140° Rotation, Native 1080p, 300 ANSI, 4K Decoding, WideVine L1, Touch Night Light, Automatic Keystone Correction & Auto Focus" [ref=e1290] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ETOE-Starfish-Plus-Projector-300-ANSI-529991.html?pmrm=ems-home-similar-emshp
+            - img "ETOE Starfish Plus Projector, Built-in Google TV, 140° Rotation, Native 1080p, 300 ANSI, 4K Decoding, WideVine L1, Touch Night Light, Automatic Keystone Correction & Auto Focus" [ref=e1291]
+          - link "ETOE Starfish Plus Projector, Built-in Google TV, 140° Rotation, Native 1080p, 300 ANSI, 4K Decoding, WideVine L1, Touch Night Light, Automatic Keystone Correction & Auto Focus" [ref=e1292] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ETOE-Starfish-Plus-Projector-300-ANSI-529991.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1293]:
+            - text: $201.10
+            - deletion [ref=e1294]: $299.00
+        - generic [ref=e1295]:
+          - link "Creality K2 Pro Combo 3D Printer, CFS System, Up to 16-Color Printing, 300×300×300mm" [ref=e1296] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Pro-Combo-3D-Printer-529949.html?pmrm=ems-home-similar-emshp
+            - img "Creality K2 Pro Combo 3D Printer, CFS System, Up to 16-Color Printing, 300×300×300mm" [ref=e1297]
+          - link "Creality K2 Pro Combo 3D Printer, CFS System, Up to 16-Color Printing, 300×300×300mm" [ref=e1298] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Pro-Combo-3D-Printer-529949.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1299]:
+            - text: $796.54
+            - deletion [ref=e1300]: $1,299.98
+        - generic [ref=e1301]:
+          - link "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e1302] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html?pmrm=ems-home-similar-emshp
+            - img "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e1303]
+          - link "JIMMY JV9 Pro Aqua Cordless Vacuum & Mop, 160AW Strong Suction, 65min Runtime, LED Display, Powerful Electric Brush for Wood & Tile" [ref=e1304] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1305]:
+            - text: $257.27
+            - deletion [ref=e1306]: $459.00
+        - generic [ref=e1307]:
+          - link "KuKirin G2 (VMP) Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 25km/h Max Speed, 65km Range, 10-inch Tubeless Tires, Dual Disc Brakes, 20° Climbing, IPX4 Waterproof, 120kg Max Load" [ref=e1308] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Electric-Scooter-500W-48V-15-6Ah-531378.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 (VMP) Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 25km/h Max Speed, 65km Range, 10-inch Tubeless Tires, Dual Disc Brakes, 20° Climbing, IPX4 Waterproof, 120kg Max Load" [ref=e1309]
+          - link "KuKirin G2 (VMP) Electric Scooter, 500W Motor, 48V 15.6Ah Battery, 25km/h Max Speed, 65km Range, 10-inch Tubeless Tires, Dual Disc Brakes, 20° Climbing, IPX4 Waterproof, 120kg Max Load" [ref=e1310] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Electric-Scooter-500W-48V-15-6Ah-531378.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1311]:
+            - text: $549.38
+            - deletion [ref=e1312]: $699.00
+        - generic [ref=e1313]:
+          - link "ZONVEER M20 Electric Bike, 1500W Peak (750W Rated) Geared Hub Motor, 48V 18.2Ah Battery, 55km/h Max Speed, 100km Range, Full Suspension, 20" [ref=e1314] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ZONVEER-M20-Electric-Bike-1500W-48V-18-2Ah-531338.html?pmrm=ems-home-similar-emshp
+            - img "ZONVEER M20 Electric Bike, 1500W Peak (750W Rated) Geared Hub Motor, 48V 18.2Ah Battery, 55km/h Max Speed, 100km Range, Full Suspension, 20" [ref=e1315]
+          - link "ZONVEER M20 Electric Bike, 1500W Peak (750W Rated) Geared Hub Motor, 48V 18.2Ah Battery, 55km/h Max Speed, 100km Range, Full Suspension, 20\" × 4.0\" Puncture-Resistant Fat Tires, Shimano 7-Speed" [ref=e1316] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ZONVEER-M20-Electric-Bike-1500W-48V-18-2Ah-531338.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1317]:
+            - text: $1,122.35
+            - deletion [ref=e1318]: $1,399.99
+        - generic [ref=e1319]:
+          - link "FOSSiBOT F1800 Portable Power Station, 1024Wh LiFePO4, 1800W AC Output, Ultra-Fast 1200W AC & 500W Solar Charging, Multi-Port USB/Type-C/Car Output, App-Controlled, Quiet <10ms UPS" [ref=e1320] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195.html?pmrm=ems-home-similar-emshp
+            - img "FOSSiBOT F1800 Portable Power Station, 1024Wh LiFePO4, 1800W AC Output, Ultra-Fast 1200W AC & 500W Solar Charging, Multi-Port USB/Type-C/Car Output, App-Controlled, Quiet <10ms UPS" [ref=e1321]
+          - link "FOSSiBOT F1800 Portable Power Station, 1024Wh LiFePO4, 1800W AC Output, Ultra-Fast 1200W AC & 500W Solar Charging, Multi-Port USB/Type-C/Car Output, App-Controlled, Quiet <10ms UPS" [ref=e1322] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1323]:
+            - text: $515.67
+            - deletion [ref=e1324]: $699.99
+        - generic [ref=e1325]:
+          - link "KuKirin T3 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 58km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1326] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-T3-Electric-Scooter-800W-48V-15-6Ah-45km-h-530355.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin T3 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 58km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1327]
+          - link "KuKirin T3 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 58km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1328] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-T3-Electric-Scooter-800W-48V-15-6Ah-45km-h-530355.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1329]:
+            - text: $549.38
+            - deletion [ref=e1330]: $659.00
+        - generic [ref=e1331]:
+          - link "KuKirin G2 Ultra Folding Electric Scooter, 800W*2 Motor, 48V 18Ah Battery, 10 inch Tires, 50km/h Max Speed, 55km Max Range, Front & Rear Disc Brake, Front & Rear Spring Shock Absorbers" [ref=e1332] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 Ultra Folding Electric Scooter, 800W*2 Motor, 48V 18Ah Battery, 10 inch Tires, 50km/h Max Speed, 55km Max Range, Front & Rear Disc Brake, Front & Rear Spring Shock Absorbers" [ref=e1333]
+          - link "KuKirin G2 Ultra Folding Electric Scooter, 800W*2 Motor, 48V 18Ah Battery, 10 inch Tires, 50km/h Max Speed, 55km Max Range, Front & Rear Disc Brake, Front & Rear Spring Shock Absorbers" [ref=e1334] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Ultra-Folding-Electric-Scooter-800W-2-48V-18Ah-529995.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1335]:
+            - text: $751.60
+            - deletion [ref=e1336]: $839.99
+        - generic [ref=e1337]:
+          - link "ACGAM CG-4746 Gaming Office Chair, Ergonomic Foam Backrest, 360° Swivel, Height Adjustable, Small Version" [ref=e1338] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ACGAM-CG-4746-Gaming-Office-Chair-Small-Version-529234.html?pmrm=ems-home-similar-emshp
+            - img "ACGAM CG-4746 Gaming Office Chair, Ergonomic Foam Backrest, 360° Swivel, Height Adjustable, Small Version" [ref=e1339]
+          - link "ACGAM CG-4746 Gaming Office Chair, Ergonomic Foam Backrest, 360° Swivel, Height Adjustable, Small Version" [ref=e1340] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ACGAM-CG-4746-Gaming-Office-Chair-Small-Version-529234.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1341]:
+            - text: $99.99
+            - deletion [ref=e1342]: $109.00
+        - generic [ref=e1343]:
+          - link "BOYUEDA G2 Electric Scooter, 1600W Motor, 55km/h Max Speed, 52V 19Ah Battery, 60–70km Range, 10-Inch Off-Road Tires, Front & Rear Hydraulic Disc Brakes, Dual Suspension, NFC Unlock, LCD Display, 150kg Load Capacity" [ref=e1344] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-G2-Electric-Off-Road-Scooter-1600W-52V-19Ah-531770.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA G2 Electric Scooter, 1600W Motor, 55km/h Max Speed, 52V 19Ah Battery, 60–70km Range, 10-Inch Off-Road Tires, Front & Rear Hydraulic Disc Brakes, Dual Suspension, NFC Unlock, LCD Display, 150kg Load Capacity" [ref=e1345]
+          - link "BOYUEDA G2 Electric Scooter, 1600W Motor, 55km/h Max Speed, 52V 19Ah Battery, 60–70km Range, 10-Inch Off-Road Tires, Front & Rear Hydraulic Disc Brakes, Dual Suspension, NFC Unlock, LCD Display, 150kg Load Capacity" [ref=e1346] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-G2-Electric-Off-Road-Scooter-1600W-52V-19Ah-531770.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1347]:
+            - text: $672.96
+            - deletion [ref=e1348]: $1,099.99
+        - generic [ref=e1349]:
+          - link "Y-VOLT SURGE V Electric Dirt Bike, 35kW Peak Motor, 97V 45Ah Samsung 50S Battery, 110km/h Top Speed, Up to 120km Range, 300mm Ground Clearance, 19" [ref=e1350] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Y-VOLT-SURGE-V-Electric-Dirt-Bike-Pearl-White-531650.html?pmrm=ems-home-similar-emshp
+            - img "Y-VOLT SURGE V Electric Dirt Bike, 35kW Peak Motor, 97V 45Ah Samsung 50S Battery, 110km/h Top Speed, Up to 120km Range, 300mm Ground Clearance, 19" [ref=e1351]
+          - link "Y-VOLT SURGE V Electric Dirt Bike, 35kW Peak Motor, 97V 45Ah Samsung 50S Battery, 110km/h Top Speed, Up to 120km Range, 300mm Ground Clearance, 19\"/18\" Off-Road Tires, 4-Piston Hydraulic Brakes, IP67 Waterproof - Pearl White" [ref=e1352] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Y-VOLT-SURGE-V-Electric-Dirt-Bike-Pearl-White-531650.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1353]:
+            - text: $6,739.69
+            - deletion [ref=e1354]: $7,599.99
+        - generic [ref=e1355]:
+          - link "Mecpow X3S 7W Laser Engraver and Cutter, WiFi Control, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e1356] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html?pmrm=ems-home-similar-emshp
+            - img "Mecpow X3S 7W Laser Engraver and Cutter, WiFi Control, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e1357]
+          - link "Mecpow X3S 7W Laser Engraver and Cutter, WiFi Control, 0.05x0.07mm Laser Spot, 10000mm/min High Speed, 360×360mm Workspace" [ref=e1358] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-X3S-7W-Laser-Engraver-531588.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1359]:
+            - text: $179.74
+            - deletion [ref=e1360]: $209.99
+        - generic [ref=e1361]:
+          - link "BOYUEDA Q7 Pro Electric Scooter, 2*1600W Motor, 52V 19AH Battery, 10-inch Tire, 70km/h Max Speed, 70km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, APP Control" [ref=e1362] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-Q7-Pro-2-1600W-52V-19AH-Electric-Scooter-526250.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA Q7 Pro Electric Scooter, 2*1600W Motor, 52V 19AH Battery, 10-inch Tire, 70km/h Max Speed, 70km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, APP Control" [ref=e1363]
+          - link "BOYUEDA Q7 Pro Electric Scooter, 2*1600W Motor, 52V 19AH Battery, 10-inch Tire, 70km/h Max Speed, 70km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, APP Control" [ref=e1364] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-Q7-Pro-2-1600W-52V-19AH-Electric-Scooter-526250.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1365]:
+            - text: $796.54
+            - deletion [ref=e1366]: $893.99
+        - generic [ref=e1367]:
+          - link "HIKNIGHT H2 PRO Electric Bike, 3000W Peak Dual Motors, 61km/h Max Speed, 145km Range, 52V 20Ah Removable Battery, 35° Climbing Ability, 26" [ref=e1368] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/HIKNIGHT-H2-PRO-3000W-Electric-Bike-Blue-531663.html?pmrm=ems-home-similar-emshp
+            - img "HIKNIGHT H2 PRO Electric Bike, 3000W Peak Dual Motors, 61km/h Max Speed, 145km Range, 52V 20Ah Removable Battery, 35° Climbing Ability, 26" [ref=e1369]
+          - link "HIKNIGHT H2 PRO Electric Bike, 3000W Peak Dual Motors, 61km/h Max Speed, 145km Range, 52V 20Ah Removable Battery, 35° Climbing Ability, 26\"×4.0\" Fat Tires, Dual Hydraulic Disc Brakes, Full Suspension, Shimano 7-Speed, 150kg Load Capacity - Blue" [ref=e1370] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/HIKNIGHT-H2-PRO-3000W-Electric-Bike-Blue-531663.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1371]:
+            - text: $1,684.08
+            - deletion [ref=e1372]: $1,899.99
+        - generic [ref=e1373]:
+          - link "Creality K2 Combo 3D Printer, CFS System, Up to 16-Color Printing, 260×260×260mm" [ref=e1374] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Combo-3D-Printer-530014.html?pmrm=ems-home-similar-emshp
+            - img "Creality K2 Combo 3D Printer, CFS System, Up to 16-Color Printing, 260×260×260mm" [ref=e1375]
+          - link "Creality K2 Combo 3D Printer, CFS System, Up to 16-Color Printing, 260×260×260mm" [ref=e1376] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-Combo-3D-Printer-530014.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1377]:
+            - text: $538.14
+            - deletion [ref=e1378]: $799.98
+        - generic [ref=e1379]:
+          - link "BOYUEDA M2 Electric Scooter, 10000W Dual Motor, 95km/h Speed, 72V 40Ah 2880Wh Lithium Battery, 150km Max Range, 45° Climbing, 12" [ref=e1380] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-M2-Electric-Scooter-5000W-2-72V-40AH-531748.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA M2 Electric Scooter, 10000W Dual Motor, 95km/h Speed, 72V 40Ah 2880Wh Lithium Battery, 150km Max Range, 45° Climbing, 12" [ref=e1381]
+          - link "BOYUEDA M2 Electric Scooter, 10000W Dual Motor, 95km/h Speed, 72V 40Ah 2880Wh Lithium Battery, 150km Max Range, 45° Climbing, 12\" Off-Road Tires, Hydraulic Disc Brakes, Dual Suspension, NFC Unlock, 200kg Load" [ref=e1382] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-M2-Electric-Scooter-5000W-2-72V-40AH-531748.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1383]:
+            - text: $1,964.95
+            - deletion [ref=e1384]: $2,369.99
+        - generic [ref=e1385]:
+          - link "FENGQS GT9 Electric Scooter, 3500W*2 Motor, 60V 38Ah Battery, 12 inch Tires, 80km/h Max Speed, 96km Range, Disc Brakes, Dual Suspension System, Smart Display" [ref=e1386] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FENGQS-GT9-Electric-Scooter-3500W-2-60V-38Ah-529673.html?pmrm=ems-home-similar-emshp
+            - img "FENGQS GT9 Electric Scooter, 3500W*2 Motor, 60V 38Ah Battery, 12 inch Tires, 80km/h Max Speed, 96km Range, Disc Brakes, Dual Suspension System, Smart Display" [ref=e1387]
+          - link "FENGQS GT9 Electric Scooter, 3500W*2 Motor, 60V 38Ah Battery, 12 inch Tires, 80km/h Max Speed, 96km Range, Disc Brakes, Dual Suspension System, Smart Display" [ref=e1388] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FENGQS-GT9-Electric-Scooter-3500W-2-60V-38Ah-529673.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1389]:
+            - text: $1,526.80
+            - deletion [ref=e1390]: $1,840.48
+        - generic [ref=e1391]:
+          - link "Narwal Flow 2 Robot Vacuum & Mop, 31,000Pa Suction, Dual 1080P AI Vision, Hidden LiDAR Navigation, 60°C Hot-Water Mop Cleaning, 7000mAh Battery, Zero-Tangle System, 2.4L Auto Dust Collection, 120-Day Maintenance-Free Base Station" [ref=e1392] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Narwal-Flow-2-Robot-Vacuum-Mop-531612.html?pmrm=ems-home-similar-emshp
+            - img "Narwal Flow 2 Robot Vacuum & Mop, 31,000Pa Suction, Dual 1080P AI Vision, Hidden LiDAR Navigation, 60°C Hot-Water Mop Cleaning, 7000mAh Battery, Zero-Tangle System, 2.4L Auto Dust Collection, 120-Day Maintenance-Free Base Station" [ref=e1393]
+          - link "Narwal Flow 2 Robot Vacuum & Mop, 31,000Pa Suction, Dual 1080P AI Vision, Hidden LiDAR Navigation, 60°C Hot-Water Mop Cleaning, 7000mAh Battery, Zero-Tangle System, 2.4L Auto Dust Collection, 120-Day Maintenance-Free Base Station" [ref=e1394] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Narwal-Flow-2-Robot-Vacuum-Mop-531612.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1395]:
+            - text: $1,122.35
+            - deletion [ref=e1396]: $1,599.99
+        - generic [ref=e1397]:
+          - link "BOYUEDA Q7 Pro Max Electric Scooter, 1600W*2 Motor, 52V 28AH Battery, 10-inch Tire, 70km/h Max Speed, 110km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, LCD Display" [ref=e1398] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-Q7-Pro-Max-1600W-2-52V-28AH-Electric-Scooter-526249.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA Q7 Pro Max Electric Scooter, 1600W*2 Motor, 52V 28AH Battery, 10-inch Tire, 70km/h Max Speed, 110km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, LCD Display" [ref=e1399]
+          - link "BOYUEDA Q7 Pro Max Electric Scooter, 1600W*2 Motor, 52V 28AH Battery, 10-inch Tire, 70km/h Max Speed, 110km Range, Dual Hydraulic Disc Brakes, Front Hydraulic Shock Absorber & Rear Spring Shock Absorber, LCD Display" [ref=e1400] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-Q7-Pro-Max-1600W-2-52V-28AH-Electric-Scooter-526249.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1401]:
+            - text: $875.18
+            - deletion [ref=e1402]: $997.99
+        - generic [ref=e1403]:
+          - link "Mecpow High Speed PETG Filament, 1kg - Blue-White-Orange" [ref=e1404] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-High-Speed-PETG-Filament-530273.html?pmrm=ems-home-similar-emshp
+            - img "Mecpow High Speed PETG Filament, 1kg - Blue-White-Orange" [ref=e1405]
+          - link "Mecpow High Speed PETG Filament, 1kg - Blue-White-Orange" [ref=e1406] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Mecpow-High-Speed-PETG-Filament-530273.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1407]: $23.99
+        - generic [ref=e1408]:
+          - link "FOSSiBOT F1200 Portable Power Station, 1024Wh Capacity, 1200W Rated Power, 3 LED Light Modes, 7 Output Ports, BMS Protection, <10ms Switchover, 5 Gears Input Regulator, EV-Grade LiFePO4 Battery, 4000+ Cycle Times" [ref=e1409] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F1200-1024Wh-1200W-Portable-Power-Station-524608.html?pmrm=ems-home-similar-emshp
+            - img "FOSSiBOT F1200 Portable Power Station, 1024Wh Capacity, 1200W Rated Power, 3 LED Light Modes, 7 Output Ports, BMS Protection, <10ms Switchover, 5 Gears Input Regulator, EV-Grade LiFePO4 Battery, 4000+ Cycle Times" [ref=e1410]
+          - link "FOSSiBOT F1200 Portable Power Station, 1024Wh Capacity, 1200W Rated Power, 3 LED Light Modes, 7 Output Ports, BMS Protection, <10ms Switchover, 5 Gears Input Regulator, EV-Grade LiFePO4 Battery, 4000+ Cycle Times" [ref=e1411] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F1200-1024Wh-1200W-Portable-Power-Station-524608.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1412]:
+            - text: $481.97
+            - deletion [ref=e1413]: $699.99
+        - generic [ref=e1414]:
+          - link "Elegoo Centauri Carbon 2 Combo 3D Printer, 4 Colors Printing CoreXY 500mm/s High-Speed, 350°C Nozzle, Carbon Fiber/PLA/ABS Compatible, LED Strip, 256*256*256mm" [ref=e1415] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Elegoo-Centauri-Carbon-2-Combo-3D-Printer-530695.html?pmrm=ems-home-similar-emshp
+            - img "Elegoo Centauri Carbon 2 Combo 3D Printer, 4 Colors Printing CoreXY 500mm/s High-Speed, 350°C Nozzle, Carbon Fiber/PLA/ABS Compatible, LED Strip, 256*256*256mm" [ref=e1416]
+          - link "Elegoo Centauri Carbon 2 Combo 3D Printer, 4 Colors Printing CoreXY 500mm/s High-Speed, 350°C Nozzle, Carbon Fiber/PLA/ABS Compatible, LED Strip, 256*256*256mm" [ref=e1417] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Elegoo-Centauri-Carbon-2-Combo-3D-Printer-530695.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1418]:
+            - text: $426.92
+            - deletion [ref=e1419]: $599.05
+        - generic [ref=e1420]:
+          - link "KuKirin G2 Master Electric Scooter, 10" [ref=e1421] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 Master Electric Scooter, 10" [ref=e1422]
+          - link "KuKirin G2 Master Electric Scooter, 10\" Off-road Tubeless Tires 1000W*2 Dual Motor 52V 20.8Ah Battery 70km Max Range 60km/h Max Speed, Front & Rear Disc Brake + Hydraulic Shock Absorber" [ref=e1423] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1424]:
+            - text: $942.59
+            - deletion [ref=e1425]: $1,099.99
+        - generic [ref=e1426]:
+          - link "BOYUEDA G6 Foldable Electric Scooter, Dual 1600W Motors, 3600W Peak Power, 70km/h Max Speed, 52V 28Ah Battery, 120km Range, 10-Inch All-Terrain Tires, Type C Suspension, Hydraulic Disc Brakes" [ref=e1427] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-G6-Foldable-Electric-Scooter-531883.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA G6 Foldable Electric Scooter, Dual 1600W Motors, 3600W Peak Power, 70km/h Max Speed, 52V 28Ah Battery, 120km Range, 10-Inch All-Terrain Tires, Type C Suspension, Hydraulic Disc Brakes" [ref=e1428]
+          - link "BOYUEDA G6 Foldable Electric Scooter, Dual 1600W Motors, 3600W Peak Power, 70km/h Max Speed, 52V 28Ah Battery, 120km Range, 10-Inch All-Terrain Tires, Type C Suspension, Hydraulic Disc Brakes" [ref=e1429] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-G6-Foldable-Electric-Scooter-531883.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1430]:
+            - text: $1,010.00
+            - deletion [ref=e1431]: $1,479.99
+        - generic [ref=e1432]:
+          - link "Proscenic P2O OnePass Cordless Vacuum Cleaner, 70000Pa Suction, 70-Min Runtime, 680W Brushless Motor, 180° Bendable Tube, Wet & Dry Cleaning with Extra Water Tank" [ref=e1433] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Proscenic-P20-OnePass-Cordless-Vacuum-Cleaner-530711.html?pmrm=ems-home-similar-emshp
+            - img "Proscenic P2O OnePass Cordless Vacuum Cleaner, 70000Pa Suction, 70-Min Runtime, 680W Brushless Motor, 180° Bendable Tube, Wet & Dry Cleaning with Extra Water Tank" [ref=e1434]
+          - link "Proscenic P2O OnePass Cordless Vacuum Cleaner, 70000Pa Suction, 70-Min Runtime, 680W Brushless Motor, 180° Bendable Tube, Wet & Dry Cleaning with Extra Water Tank" [ref=e1435] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Proscenic-P20-OnePass-Cordless-Vacuum-Cleaner-530711.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1436]:
+            - text: $157.27
+            - deletion [ref=e1437]: $219.99
+        - generic [ref=e1438]:
+          - link "GELEIPU Z1 Electric Scooter, 1200W Motor, 48V 20Ah Battery, 10 inch Tires, 60km/h Max Speed, 60km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1439] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/GELEIPU-Z1-Electric-Scooter-1200W-48V-20Ah-60km-h-530462.html?pmrm=ems-home-similar-emshp
+            - img "GELEIPU Z1 Electric Scooter, 1200W Motor, 48V 20Ah Battery, 10 inch Tires, 60km/h Max Speed, 60km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1440]
+          - link "GELEIPU Z1 Electric Scooter, 1200W Motor, 48V 20Ah Battery, 10 inch Tires, 60km/h Max Speed, 60km Range, Front & Rear Disc Brake, Four-arm Shock Absorber" [ref=e1441] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/GELEIPU-Z1-Electric-Scooter-1200W-48V-20Ah-60km-h-530462.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1442]:
+            - text: $470.73
+            - deletion [ref=e1443]: $679.99
+        - generic [ref=e1444]:
+          - link "Creality K1 Max AI Speedy 3D Printer with Unicorn Quick Swap Nozzle" [ref=e1445] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K1-Max-3D-Printer-520610.html?pmrm=ems-home-similar-emshp
+            - img "Creality K1 Max AI Speedy 3D Printer with Unicorn Quick Swap Nozzle" [ref=e1446]
+          - link "Creality K1 Max AI Speedy 3D Printer with Unicorn Quick Swap Nozzle" [ref=e1447] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K1-Max-3D-Printer-520610.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1448]:
+            - text: $560.61
+            - deletion [ref=e1449]: $1,156.05
+        - generic [ref=e1450]:
+          - link "KuKirin G4 (2026 Version) Electric Scooter, 2000W Motor, 60V 20Ah Battery, 11 inch Tires, 70km/h Max Speed, 75km Range, Front & Rear Disc Brakes, Four-arm Shock Absorber" [ref=e1451] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G4-2026-Version-Electric-Scooter-2000W-60V-20Ah-531227.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G4 (2026 Version) Electric Scooter, 2000W Motor, 60V 20Ah Battery, 11 inch Tires, 70km/h Max Speed, 75km Range, Front & Rear Disc Brakes, Four-arm Shock Absorber" [ref=e1452]
+          - link "KuKirin G4 (2026 Version) Electric Scooter, 2000W Motor, 60V 20Ah Battery, 11 inch Tires, 70km/h Max Speed, 75km Range, Front & Rear Disc Brakes, Four-arm Shock Absorber" [ref=e1453] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G4-2026-Version-Electric-Scooter-2000W-60V-20Ah-531227.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1454]:
+            - text: $965.06
+            - deletion [ref=e1455]: $999.99
+        - generic [ref=e1456]:
+          - 'link "Mecpow X3 Pro: Lens Set (4pcs)" [ref=e1457] [cursor=pointer]':
+            - /url: https://www.geekbuying.com/item/Mecpow-X3-Pro-Original-Lens-524324.html?pmrm=ems-home-similar-emshp
+            - 'img "Mecpow X3 Pro: Lens Set (4pcs)" [ref=e1458]'
+          - 'link "Mecpow X3 Pro: Lens Set (4pcs)" [ref=e1459] [cursor=pointer]':
+            - /url: https://www.geekbuying.com/item/Mecpow-X3-Pro-Original-Lens-524324.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1460]: $26.99
+        - generic [ref=e1461]:
+          - link "Flashforge AD5X 3D Printer, Smart 4-Color Printing, 600mm/s Max, 220*220*220mm" [ref=e1462] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-AD5X-3D-Printer-528510.html?pmrm=ems-home-similar-emshp
+            - img "Flashforge AD5X 3D Printer, Smart 4-Color Printing, 600mm/s Max, 220*220*220mm" [ref=e1463]
+          - link "Flashforge AD5X 3D Printer, Smart 4-Color Printing, 600mm/s Max, 220*220*220mm" [ref=e1464] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Flashforge-AD5X-3D-Printer-528510.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1465]:
+            - text: $324.68
+            - deletion [ref=e1466]: $499.00
+        - generic [ref=e1467]:
+          - link "Ausom L2 Max Dual Motor Controller" [ref=e1468] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L2-Max-Dual-Motor-Controller-531861.html?pmrm=ems-home-similar-emshp
+            - img "Ausom L2 Max Dual Motor Controller" [ref=e1469]
+          - link "Ausom L2 Max Dual Motor Controller" [ref=e1470] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L2-Max-Dual-Motor-Controller-531861.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1471]: $34.00
+        - generic [ref=e1472]:
+          - link "Kukirin X1 Electric Motorcycle, 1000W Motor, 48V 20.8Ah Battery, 14 inch Front & 12 inch Rear Tires, 50km/h Max Speed, 40km Range, Front & Rear Hydraulic Brakes, Hydraulic Shock Absorption" [ref=e1473] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Kukirin-X1-Electric-Motorcycle-1000W-48V-20-8Ah-50km-h-530372.html?pmrm=ems-home-similar-emshp
+            - img "Kukirin X1 Electric Motorcycle, 1000W Motor, 48V 20.8Ah Battery, 14 inch Front & 12 inch Rear Tires, 50km/h Max Speed, 40km Range, Front & Rear Hydraulic Brakes, Hydraulic Shock Absorption" [ref=e1474]
+          - link "Kukirin X1 Electric Motorcycle, 1000W Motor, 48V 20.8Ah Battery, 14 inch Front & 12 inch Rear Tires, 50km/h Max Speed, 40km Range, Front & Rear Hydraulic Brakes, Hydraulic Shock Absorption" [ref=e1475] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Kukirin-X1-Electric-Motorcycle-1000W-48V-20-8Ah-50km-h-530372.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1476]:
+            - text: $1,391.98
+            - deletion [ref=e1477]: $3,000.00
+        - generic [ref=e1478]:
+          - link "KTC H32S17F 32'' Curved Gaming Monitor, 1920*1080 HVA Panel, 240Hz Refresh Rate, 125% sRGB, 3500:1 Contrast Ratio, Adaptive Sync, HDR10, 3ms Response Time, 2*HDMI2.0 1*DP1.4 1*USB2.0 1*Audio, VESA Mount, Adjustable Tilt, Low Blue Light" [ref=e1479] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H32S17F-32-Curved-Gaming-Monitor-240Hz-1500R-1920x1080-FHD-525561.html?pmrm=ems-home-similar-emshp
+            - img "KTC H32S17F 32'' Curved Gaming Monitor, 1920*1080 HVA Panel, 240Hz Refresh Rate, 125% sRGB, 3500:1 Contrast Ratio, Adaptive Sync, HDR10, 3ms Response Time, 2*HDMI2.0 1*DP1.4 1*USB2.0 1*Audio, VESA Mount, Adjustable Tilt, Low Blue Light" [ref=e1480]
+          - link "KTC H32S17F 32'' Curved Gaming Monitor, 1920*1080 HVA Panel, 240Hz Refresh Rate, 125% sRGB, 3500:1 Contrast Ratio, Adaptive Sync, HDR10, 3ms Response Time, 2*HDMI2.0 1*DP1.4 1*USB2.0 1*Audio, VESA Mount, Adjustable Tilt, Low Blue Light" [ref=e1481] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KTC-H32S17F-32-Curved-Gaming-Monitor-240Hz-1500R-1920x1080-FHD-525561.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1482]:
+            - text: $190.98
+            - deletion [ref=e1483]: $349.99
+        - generic [ref=e1484]:
+          - link "Ausom L1 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 70km Range, Front & Rear Disc Brakes, Dual Swingarm Suspension, NFC & Passcode Lock" [ref=e1485] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L1-Electric-Scooter-800W-48V-15-6Ah-528966.html?pmrm=ems-home-similar-emshp
+            - img "Ausom L1 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 70km Range, Front & Rear Disc Brakes, Dual Swingarm Suspension, NFC & Passcode Lock" [ref=e1486]
+          - link "Ausom L1 Electric Scooter, 800W Motor, 48V 15.6Ah Battery, 10 inch Tires, 45km/h Max Speed, 70km Range, Front & Rear Disc Brakes, Dual Swingarm Suspension, NFC & Passcode Lock" [ref=e1487] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Ausom-L1-Electric-Scooter-800W-48V-15-6Ah-528966.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1488]:
+            - text: $538.14
+            - deletion [ref=e1489]: $569.00
+        - generic [ref=e1490]:
+          - link "Center-mounted display for Ausom L1, L1 Max, L2 Series" [ref=e1491] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Center-mounted-display-for-Ausom-L1-L1-Max-L2-Series-531862.html?pmrm=ems-home-similar-emshp
+            - img "Center-mounted display for Ausom L1, L1 Max, L2 Series" [ref=e1492]
+          - link "Center-mounted display for Ausom L1, L1 Max, L2 Series" [ref=e1493] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Center-mounted-display-for-Ausom-L1-L1-Max-L2-Series-531862.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1494]: $49.66
+        - generic [ref=e1495]:
+          - link "FOSSiBOT F2400 Portable Power Station, 2048Wh/640000mAh LiFePO4 Battery, 2400W(4600W Peak) Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, MPPT Charge Controller BMS - Black" [ref=e1496] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F2400-2048Wh-Portable-Power-Station-Black-EU-Plug-518993.html?pmrm=ems-home-similar-emshp
+            - img "FOSSiBOT F2400 Portable Power Station, 2048Wh/640000mAh LiFePO4 Battery, 2400W(4600W Peak) Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, MPPT Charge Controller BMS - Black" [ref=e1497]
+          - link "FOSSiBOT F2400 Portable Power Station, 2048Wh/640000mAh LiFePO4 Battery, 2400W(4600W Peak) Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging, MPPT Charge Controller BMS - Black" [ref=e1498] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/FOSSiBOT-F2400-2048Wh-Portable-Power-Station-Black-EU-Plug-518993.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1499]:
+            - text: $841.48
+            - deletion [ref=e1500]: $1,899.99
+        - generic [ref=e1501]:
+          - link "TALLPOWER TP400 400W Portable Solar Panel" [ref=e1502] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TALLPOWER-TP400-400W-Portable-Solar-Panel-526950.html?pmrm=ems-home-similar-emshp
+            - img "TALLPOWER TP400 400W Portable Solar Panel" [ref=e1503]
+          - link "TALLPOWER TP400 400W Portable Solar Panel" [ref=e1504] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/TALLPOWER-TP400-400W-Portable-Solar-Panel-526950.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1505]:
+            - text: $335.92
+            - deletion [ref=e1506]: $499.99
+        - generic [ref=e1507]:
+          - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e1508] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html?pmrm=ems-home-similar-emshp
+            - img "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e1509]
+          - link "Kukirin G2 Foldable Electric Scooter 2026 Upgrade 800W Motor 48V 15.6Ah Battery 10-inch Tire 45km/h Max Speed 55km Range Touchscreen Display Disc Brake 7 Light System" [ref=e1510] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Kukirin-G2-Foldable-Electric-Scooter-2026-Upgrade-800W-531228.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1511]:
+            - text: $549.38
+            - deletion [ref=e1512]: $599.99
+        - generic [ref=e1513]:
+          - link "BOYUEDA S3-11 Electric Scooter, 3000W*2 Motor 85km/h Max Speed, 60V 38Ah Battery up to 120km Range, 11-inch Sawtooth Vaccum Off-road Tire, Dual Hydraulic Disc Brakes, Hydraulic damping, 45° Climbing LCD Display All-round Lighting and turn signal" [ref=e1514] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-S3-11-2-3000W-60V-38AH-Electric-Scooter-526252.html?pmrm=ems-home-similar-emshp
+            - img "BOYUEDA S3-11 Electric Scooter, 3000W*2 Motor 85km/h Max Speed, 60V 38Ah Battery up to 120km Range, 11-inch Sawtooth Vaccum Off-road Tire, Dual Hydraulic Disc Brakes, Hydraulic damping, 45° Climbing LCD Display All-round Lighting and turn signal" [ref=e1515]
+          - link "BOYUEDA S3-11 Electric Scooter, 3000W*2 Motor 85km/h Max Speed, 60V 38Ah Battery up to 120km Range, 11-inch Sawtooth Vaccum Off-road Tire, Dual Hydraulic Disc Brakes, Hydraulic damping, 45° Climbing LCD Display All-round Lighting and turn signal" [ref=e1516] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/BOYUEDA-S3-11-2-3000W-60V-38AH-Electric-Scooter-526252.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1517]:
+            - text: $1,234.69
+            - deletion [ref=e1518]: $1,599.00
+        - generic [ref=e1519]:
+          - link "Joyor S10-S-Z Electric Scooter 10 Inch Off-road Tires 60V 18Ah Battery 1000W*2 Dual Motor 70-85KM Range 120KG Load Double Hydraulic Disc Brakes Shock absorber Turn signal Smart LED Display update from S10-S - Black" [ref=e1520] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JOYOR-S10-S-Z-Electric-Scooter-10in-60V-18Ah-2-1000W-Motor-Black-518045.html?pmrm=ems-home-similar-emshp
+            - img "Joyor S10-S-Z Electric Scooter 10 Inch Off-road Tires 60V 18Ah Battery 1000W*2 Dual Motor 70-85KM Range 120KG Load Double Hydraulic Disc Brakes Shock absorber Turn signal Smart LED Display update from S10-S - Black" [ref=e1521]
+          - link "Joyor S10-S-Z Electric Scooter 10 Inch Off-road Tires 60V 18Ah Battery 1000W*2 Dual Motor 70-85KM Range 120KG Load Double Hydraulic Disc Brakes Shock absorber Turn signal Smart LED Display update from S10-S - Black" [ref=e1522] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/JOYOR-S10-S-Z-Electric-Scooter-10in-60V-18Ah-2-1000W-Motor-Black-518045.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1523]:
+            - text: $740.37
+            - deletion [ref=e1524]: $999.99
+        - generic [ref=e1525]:
+          - link "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e1526] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html?pmrm=ems-home-similar-emshp
+            - img "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e1527]
+          - link "Creality K2 SE Combo 3D Printer, 500mm/s Speed, 0.1mm Precision, 220×215×245mm Build Volume, Auto Leveling, 300°C Nozzle for Multi-Material Printing" [ref=e1528] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-K2-SE-Combo-3D-Printer-530895.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1529]:
+            - text: $448.26
+            - deletion [ref=e1530]: $699.99
+        - generic [ref=e1531]:
+          - link "KuKirin G2 Pro Folding Electric Scooter 9.0x3.0 Inch Tubeless Vacuum Tire 600W Motor 48V 15.6Ah Battery 58km Max Range, HD LCD Display Dual Disc Brake Led Light Spring Shock Absorber, Detachable Seat Turn signal light" [ref=e1532] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-Electric-Scooter-9-Inch-48V-15Ah-45Km-h-600W-Motor-517054.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin G2 Pro Folding Electric Scooter 9.0x3.0 Inch Tubeless Vacuum Tire 600W Motor 48V 15.6Ah Battery 58km Max Range, HD LCD Display Dual Disc Brake Led Light Spring Shock Absorber, Detachable Seat Turn signal light" [ref=e1533]
+          - link "KuKirin G2 Pro Folding Electric Scooter 9.0x3.0 Inch Tubeless Vacuum Tire 600W Motor 48V 15.6Ah Battery 58km Max Range, HD LCD Display Dual Disc Brake Led Light Spring Shock Absorber, Detachable Seat Turn signal light" [ref=e1534] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-G2-Pro-Electric-Scooter-9-Inch-48V-15Ah-45Km-h-600W-Motor-517054.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1535]:
+            - text: $549.38
+            - deletion [ref=e1536]: $590.99
+        - generic [ref=e1537]:
+          - link "HUMILABS 12L Dehumidifier, 2L Water Tank, 24H Timer, 3 Modes, Auto/Manual Drainage, LED Touch Screen, Low Noise" [ref=e1538] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/HUMILABS-12L-Dehumidifier-with-24H-Timer-530365.html?pmrm=ems-home-similar-emshp
+            - img "HUMILABS 12L Dehumidifier, 2L Water Tank, 24H Timer, 3 Modes, Auto/Manual Drainage, LED Touch Screen, Low Noise" [ref=e1539]
+          - link "HUMILABS 12L Dehumidifier, 2L Water Tank, 24H Timer, 3 Modes, Auto/Manual Drainage, LED Touch Screen, Low Noise" [ref=e1540] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/HUMILABS-12L-Dehumidifier-with-24H-Timer-530365.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1541]:
+            - text: $111.22
+            - deletion [ref=e1542]: $139.99
+        - generic [ref=e1543]:
+          - link "Halo Knight H02 Electric Bike, 750W Brushless Motor, 48V 16Ah Battery, 29*2.1-inch Tires, 50km/h Max Speed, 60km Max Range, Shimano 21 Speed, Mechanical Disc Brake - Black" [ref=e1544] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Halo-Knight-H02-Electric-Bike-Black-523814.html?pmrm=ems-home-similar-emshp
+            - img "Halo Knight H02 Electric Bike, 750W Brushless Motor, 48V 16Ah Battery, 29*2.1-inch Tires, 50km/h Max Speed, 60km Max Range, Shimano 21 Speed, Mechanical Disc Brake - Black" [ref=e1545]
+          - link "Halo Knight H02 Electric Bike, 750W Brushless Motor, 48V 16Ah Battery, 29*2.1-inch Tires, 50km/h Max Speed, 60km Max Range, Shimano 21 Speed, Mechanical Disc Brake - Black" [ref=e1546] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Halo-Knight-H02-Electric-Bike-Black-523814.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1547]:
+            - text: $1,066.17
+            - deletion [ref=e1548]: $1,136.99
+        - generic [ref=e1549]:
+          - link "ANBERNIC RG Slide Game Console, 4.7 inch 1280*960 120Hz Touchscreen, 8GB LPDDR4X + 128GB UFS2.2, Al Assistant, Android 13, Capacitive Joystick - White" [ref=e1550] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ANBERNIC-RG-Slide-Game-Console-White-529307.html?pmrm=ems-home-similar-emshp
+            - img "ANBERNIC RG Slide Game Console, 4.7 inch 1280*960 120Hz Touchscreen, 8GB LPDDR4X + 128GB UFS2.2, Al Assistant, Android 13, Capacitive Joystick - White" [ref=e1551]
+          - link "ANBERNIC RG Slide Game Console, 4.7 inch 1280*960 120Hz Touchscreen, 8GB LPDDR4X + 128GB UFS2.2, Al Assistant, Android 13, Capacitive Joystick - White" [ref=e1552] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/ANBERNIC-RG-Slide-Game-Console-White-529307.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1553]:
+            - text: $156.16
+            - deletion [ref=e1554]: $269.99
+        - generic [ref=e1555]:
+          - link "KuKirin M4 Max Electric Scooter, 800W Motor, 48V 18.2Ah Battery, 10 inches Tires, 45km/h Max Speed, 64km Range, Front & Rear Disc Brakes, Spring Shock Absorption" [ref=e1556] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-M4-Max-Electric-Scooter-800W-48V-18-2Ah-529178.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin M4 Max Electric Scooter, 800W Motor, 48V 18.2Ah Battery, 10 inches Tires, 45km/h Max Speed, 64km Range, Front & Rear Disc Brakes, Spring Shock Absorption" [ref=e1557]
+          - link "KuKirin M4 Max Electric Scooter, 800W Motor, 48V 18.2Ah Battery, 10 inches Tires, 45km/h Max Speed, 64km Range, Front & Rear Disc Brakes, Spring Shock Absorption" [ref=e1558] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-M4-Max-Electric-Scooter-800W-48V-18-2Ah-529178.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1559]:
+            - text: $504.44
+            - deletion [ref=e1560]: $689.00
+        - generic [ref=e1561]:
+          - link "SCULPFUN S30 Pro 10W Laser Engraver Cutter, Automatic Air-assist, 0.06*0.08mm Laser Focus, 32-bit Motherboard, Replaceable Lens, Engraving Size 410*400mm, Expandable to 935*905mm" [ref=e1562] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/SCULPFUN-S30-Pro-10W-Laser-Engraver-Cutter-517374.html?pmrm=ems-home-similar-emshp
+            - img "SCULPFUN S30 Pro 10W Laser Engraver Cutter, Automatic Air-assist, 0.06*0.08mm Laser Focus, 32-bit Motherboard, Replaceable Lens, Engraving Size 410*400mm, Expandable to 935*905mm" [ref=e1563]
+          - link "SCULPFUN S30 Pro 10W Laser Engraver Cutter, Automatic Air-assist, 0.06*0.08mm Laser Focus, 32-bit Motherboard, Replaceable Lens, Engraving Size 410*400mm, Expandable to 935*905mm" [ref=e1564] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/SCULPFUN-S30-Pro-10W-Laser-Engraver-Cutter-517374.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1565]:
+            - text: $303.33
+            - deletion [ref=e1566]: $529.00
+        - generic [ref=e1567]:
+          - link "Tronsmart Mirtune C3 Plus Portable Outdoor Speaker, 50W Stereo Sound, Bluetooth 6.0, IPX7 Waterproof, Auracast™ Multi-Speaker Sync, Up to 12H Playtime, USB-C Charging - Black" [ref=e1568] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Mirtune-C3-Plus-Portable-Outdoor-Speaker-Black-531714.html?pmrm=ems-home-similar-emshp
+            - img "Tronsmart Mirtune C3 Plus Portable Outdoor Speaker, 50W Stereo Sound, Bluetooth 6.0, IPX7 Waterproof, Auracast™ Multi-Speaker Sync, Up to 12H Playtime, USB-C Charging - Black" [ref=e1569]
+          - link "Tronsmart Mirtune C3 Plus Portable Outdoor Speaker, 50W Stereo Sound, Bluetooth 6.0, IPX7 Waterproof, Auracast™ Multi-Speaker Sync, Up to 12H Playtime, USB-C Charging - Black" [ref=e1570] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Mirtune-C3-Plus-Portable-Outdoor-Speaker-Black-531714.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1571]:
+            - text: $56.16
+            - deletion [ref=e1572]: $99.99
+        - generic [ref=e1573]:
+          - link "Creality Raptor 3D Scanner, Hybrid Blue Laser NIR, 60fps Scanning Speed, Objects Between 5-2000mm, 24-bit Full-Color Scan, 0.02mm Accuracy, Anti-shaking" [ref=e1574] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Raptor-3D-Scanner-525043.html?pmrm=ems-home-similar-emshp
+            - img "Creality Raptor 3D Scanner, Hybrid Blue Laser NIR, 60fps Scanning Speed, Objects Between 5-2000mm, 24-bit Full-Color Scan, 0.02mm Accuracy, Anti-shaking" [ref=e1575]
+          - link "Creality Raptor 3D Scanner, Hybrid Blue Laser NIR, 60fps Scanning Speed, Objects Between 5-2000mm, 24-bit Full-Color Scan, 0.02mm Accuracy, Anti-shaking" [ref=e1576] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Raptor-3D-Scanner-525043.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1577]:
+            - text: $976.30
+            - deletion [ref=e1578]: $1,998.98
+        - generic [ref=e1579]:
+          - link "SCULPFUN E1 12W Enclosed Laser Engraver, 400×320mm Working Area, 600mm/s CoreXY, HD Camera, Class 1 Safety, Air Assist" [ref=e1580] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/SCULPFUN-E1-12W-Enclosed-Laser-Engraver-531644.html?pmrm=ems-home-similar-emshp
+            - img "SCULPFUN E1 12W Enclosed Laser Engraver, 400×320mm Working Area, 600mm/s CoreXY, HD Camera, Class 1 Safety, Air Assist" [ref=e1581]
+          - link "SCULPFUN E1 12W Enclosed Laser Engraver, 400×320mm Working Area, 600mm/s CoreXY, HD Camera, Class 1 Safety, Air Assist" [ref=e1582] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/SCULPFUN-E1-12W-Enclosed-Laser-Engraver-531644.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1583]:
+            - text: $526.91
+            - deletion [ref=e1584]: $699.99
+        - generic [ref=e1585]:
+          - link "Tronsmart Halo 200 Karaoke Party Speaker 120W with 2 Wireless Microphones - Black" [ref=e1586] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Halo-200-Karaoke-Speaker-120W-with-2-Mic-520941.html?pmrm=ems-home-similar-emshp
+            - img "Tronsmart Halo 200 Karaoke Party Speaker 120W with 2 Wireless Microphones - Black" [ref=e1587]
+          - link "Tronsmart Halo 200 Karaoke Party Speaker 120W with 2 Wireless Microphones - Black" [ref=e1588] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-Halo-200-Karaoke-Speaker-120W-with-2-Mic-520941.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1589]:
+            - text: $224.68
+            - deletion [ref=e1590]: $229.99
+        - generic [ref=e1591]:
+          - link "KUGOO M3 PRO Electric Scooter, 600W Motor, 48V 13Ah Battery, 10 inch Tires, 46km/h Max Speed, 64km Range, Dual Disc Brakes, Dual Suspensions, NFC Unlock" [ref=e1592] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KUGOO-M3-PRO-Electric-Scooter-600W-48V13Ah-46km-h-530876.html?pmrm=ems-home-similar-emshp
+            - img "KUGOO M3 PRO Electric Scooter, 600W Motor, 48V 13Ah Battery, 10 inch Tires, 46km/h Max Speed, 64km Range, Dual Disc Brakes, Dual Suspensions, NFC Unlock" [ref=e1593]
+          - link "KUGOO M3 PRO Electric Scooter, 600W Motor, 48V 13Ah Battery, 10 inch Tires, 46km/h Max Speed, 64km Range, Dual Disc Brakes, Dual Suspensions, NFC Unlock" [ref=e1594] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KUGOO-M3-PRO-Electric-Scooter-600W-48V13Ah-46km-h-530876.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1595]:
+            - text: $334.79
+            - deletion [ref=e1596]: $499.00
+        - generic [ref=e1597]:
+          - link "Creality Falcon T1 5-in-1 Laser Engraver, 20W Diode Module, 10,000mm/s High Speed, 0.001mm Ultra Precision, Smart Camera, Class 1 Safety" [ref=e1598] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Diode-Laser-Engraver-531574.html?pmrm=ems-home-similar-emshp
+            - img "Creality Falcon T1 5-in-1 Laser Engraver, 20W Diode Module, 10,000mm/s High Speed, 0.001mm Ultra Precision, Smart Camera, Class 1 Safety" [ref=e1599]
+          - link "Creality Falcon T1 5-in-1 Laser Engraver, 20W Diode Module, 10,000mm/s High Speed, 0.001mm Ultra Precision, Smart Camera, Class 1 Safety" [ref=e1600] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-T1-20W-Diode-Laser-Engraver-531574.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1601]:
+            - text: $2,358.16
+            - deletion [ref=e1602]: $3,599.99
+        - generic [ref=e1603]:
+          - link "RANDRIDE YG90B Electric Bike 1000W Motor 45km/h Max Speed 48V 17Ah Removable battery 80-90KM Max Range 27.5*2.4'' CST Tires 120kg Load Shimano 21 Gears Hydraulic brake - Black & Red" [ref=e1604] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/RANDRIDE-YG90B-27-5-Inch-E-Bike-1000W-Motor-48V-17Ah-45km-h-Speed-519847.html?pmrm=ems-home-similar-emshp
+            - img "RANDRIDE YG90B Electric Bike 1000W Motor 45km/h Max Speed 48V 17Ah Removable battery 80-90KM Max Range 27.5*2.4'' CST Tires 120kg Load Shimano 21 Gears Hydraulic brake - Black & Red" [ref=e1605]
+          - link "RANDRIDE YG90B Electric Bike 1000W Motor 45km/h Max Speed 48V 17Ah Removable battery 80-90KM Max Range 27.5*2.4'' CST Tires 120kg Load Shimano 21 Gears Hydraulic brake - Black & Red" [ref=e1606] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/RANDRIDE-YG90B-27-5-Inch-E-Bike-1000W-Motor-48V-17Ah-45km-h-Speed-519847.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1607]:
+            - text: $1,234.69
+            - deletion [ref=e1608]: $1,469.99
+        - generic [ref=e1609]:
+          - link "KuKirin S1 Max Foldable Electric Scooter, 350W Motor, 36V 10.4Ah Battery, 8-inch Tires, Taillight 39km Range, Spring Shock Absorption, Big Display, 15-degree slope, IP54 Waterproof Safety folding buckle" [ref=e1610] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-S1-Max-Foldable-Electric-Scooter-39km-Range-527625.html?pmrm=ems-home-similar-emshp
+            - img "KuKirin S1 Max Foldable Electric Scooter, 350W Motor, 36V 10.4Ah Battery, 8-inch Tires, Taillight 39km Range, Spring Shock Absorption, Big Display, 15-degree slope, IP54 Waterproof Safety folding buckle" [ref=e1611]
+          - link "KuKirin S1 Max Foldable Electric Scooter, 350W Motor, 36V 10.4Ah Battery, 8-inch Tires, Taillight 39km Range, Spring Shock Absorption, Big Display, 15-degree slope, IP54 Waterproof Safety folding buckle" [ref=e1612] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/KuKirin-S1-Max-Foldable-Electric-Scooter-39km-Range-527625.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1613]:
+            - text: $257.27
+            - deletion [ref=e1614]: $359.00
+        - generic [ref=e1615]:
+          - link "Tronsmart T8 Portable Outdoor Speaker, 40W Power, 18 Hours Playtime - Black" [ref=e1616] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-T8-Portable-Outdoor-Speaker-Black-530328.html?pmrm=ems-home-similar-emshp
+            - img "Tronsmart T8 Portable Outdoor Speaker, 40W Power, 18 Hours Playtime - Black" [ref=e1617]
+          - link "Tronsmart T8 Portable Outdoor Speaker, 40W Power, 18 Hours Playtime - Black" [ref=e1618] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Tronsmart-T8-Portable-Outdoor-Speaker-Black-530328.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1619]:
+            - text: $67.40
+            - deletion [ref=e1620]: $69.99
+        - generic [ref=e1621]:
+          - link "Creality Space Pi Filament Dryer Box for 3D Printer, PTC 360 Degrees Hot-Air Heating, 48H Timer, LCD Touch Screen" [ref=e1622] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Space-Pi-Filament-Dryer-524250.html?pmrm=ems-home-similar-emshp
+            - img "Creality Space Pi Filament Dryer Box for 3D Printer, PTC 360 Degrees Hot-Air Heating, 48H Timer, LCD Touch Screen" [ref=e1623]
+          - link "Creality Space Pi Filament Dryer Box for 3D Printer, PTC 360 Degrees Hot-Air Heating, 48H Timer, LCD Touch Screen" [ref=e1624] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Space-Pi-Filament-Dryer-524250.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1625]:
+            - text: $49.43
+            - deletion [ref=e1626]: $79.99
+        - generic [ref=e1627]:
+          - link "Creality Falcon A1 Pro 20W Laser Engraver & Cutter – 600mm/s Speed, AI Camera, 4.3" [ref=e1628] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html?pmrm=ems-home-similar-emshp
+            - img "Creality Falcon A1 Pro 20W Laser Engraver & Cutter – 600mm/s Speed, AI Camera, 4.3" [ref=e1629]
+          - link "Creality Falcon A1 Pro 20W Laser Engraver & Cutter – 600mm/s Speed, AI Camera, 4.3\" Touchscreen, 358x268mm" [ref=e1630] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-Pro-20W-Laser-Engraver-Cutter-Gray-529795.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1631]:
+            - text: $841.48
+            - deletion [ref=e1632]: $1,400.00
+        - generic [ref=e1633]:
+          - link "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e1634] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html?pmrm=ems-home-similar-emshp
+            - img "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e1635]
+          - link "Creality CR-Scan Ferret Pro 3D Scanner, Infrared Light Source, Up to 30 fps Scan Speed, 0.1mm Accuracy, 150-700mm Working Distance, 560x820mm Single Capture Range, 150x150mm Minimum Scanning, Wireless Connection" [ref=e1636] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/item/Creality-CR-Scan-Ferret-Pro-3D-Scanner-520038.html?pmrm=ems-home-similar-emshp
+          - generic [ref=e1637]:
+            - text: $324.68
+            - deletion [ref=e1638]: $598.97
+        - text: .
+      - generic [ref=e1639] [cursor=pointer]: See More
+  - generic [ref=e1640]:
+    - generic [ref=e1642]: Why buy from Geekbuying? +
+    - generic [ref=e1645]:
+      - textbox [disabled] [ref=e1646]
+      - textbox [disabled] [ref=e1647]
+      - textbox "Enter email to get $60.00 off (coupons * 5) and 3 G-coins worth $3.00" [ref=e1648]:
+        - /placeholder: "Enter email to get  $60.00  off (coupons * 5) and 3 G-coins worth $3.00   "
+      - button "Subscribe" [ref=e1649] [cursor=pointer]
+    - generic [ref=e1650]:
+      - generic [ref=e1651]:
+        - generic [ref=e1652]:
+          - strong [ref=e1653]: Help
+          - link "How to order" [ref=e1655] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/how_to_order
+          - link "How to track" [ref=e1657] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/customer_service/track_my_order
+          - link "About us" [ref=e1659] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/about/geekbuying
+          - link "Contact us" [ref=e1661] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/contactus
+          - link "Warranty" [ref=e1663] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/about/guarantee
+          - link "FAQs" [ref=e1665] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/customer_service/faq
+          - link "Order status" [ref=e1667] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/trackorder
+          - link "Sitemap" [ref=e1668] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/sitemap.html
+        - generic [ref=e1669]:
+          - strong [ref=e1670]: Support
+          - link "Shipping guide" [ref=e1672] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/shippingguide
+          - link "Payment information" [ref=e1674] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/payment_and_shipping/methods
+          - link "Wholesale" [ref=e1676] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/other_business/wholesale
+          - link "Drop shipping" [ref=e1678] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/DropShopping
+          - link "Affiliates" [ref=e1680] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/other_business/affiliate_program
+          - link "Blog" [ref=e1681] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/geekgiz/
+        - generic [ref=e1682]:
+          - strong [ref=e1683]: Policies
+          - link "Terms & conditions" [ref=e1685] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/about/terms_of_use
+          - link "Return policy" [ref=e1687] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/customer_service/return_policy
+          - link "Privacy" [ref=e1689] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/about/privacy_policy
+          - link "Declaration" [ref=e1691] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/customer_service/declaration_and_tracking
+          - link "Customs" [ref=e1693] [cursor=pointer]:
+            - /url: https://www.geekbuying.com/help/payment_and_shipping/taxes_customs_and_duties
+          - link "Manage Your Cookies Settings" [ref=e1695] [cursor=pointer]:
+            - /url: javaScript:viod(0)
+      - generic [ref=e1696]:
+        - generic [ref=e1697]:
+          - strong [ref=e1698]: Download The App
+          - img [ref=e1700]
+          - generic [ref=e1701]:
+            - generic [ref=e1702]:
+              - link [ref=e1703] [cursor=pointer]:
+                - /url: https://apps.apple.com/app/id1454494905
+                - img [ref=e1704]
+              - link [ref=e1705] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.geekbuy.geekbuying
+                - img [ref=e1706]
+              - link [ref=e1707] [cursor=pointer]:
+                - /url: https://appgallery.huawei.com/app/C105563881
+                - img [ref=e1708]
+            - generic [ref=e1709]:
+              - link "service@geekbuying.com" [ref=e1710] [cursor=pointer]:
+                - /url: mailto:service@geekbuying.com
+                - text: service@geekbuying.com
+              - generic [ref=e1712] [cursor=pointer]: Ticket
+              - link "Live Chat" [ref=e1714] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - text: Live Chat
+        - generic [ref=e1716]:
+          - strong [ref=e1717]: Connect with us
+          - link [ref=e1718] [cursor=pointer]:
+            - /url: https://www.facebook.com/Geekbuyingfans
+            - img [ref=e1719]
+          - link [ref=e1720] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/geekbuying
+            - img [ref=e1721]
+          - link [ref=e1722] [cursor=pointer]:
+            - /url: https://t.me/GeekbuyingOfficialOnlineStore
+            - img [ref=e1723]
+          - link [ref=e1724] [cursor=pointer]:
+            - /url: https://www.instagram.com/geek.buying/
+            - img [ref=e1725]
+          - link [ref=e1726] [cursor=pointer]:
+            - /url: https://twitter.com/geekbuying
+            - img [ref=e1727]
+    - generic [ref=e1728]:
+      - strong [ref=e1729]: Popular Searches
+      - generic [ref=e1730]:
+        - link "PHILIAM ET9 Dual Motor" [ref=e1731] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/PHILIAM-ET9-Dual-Motor-Electric-Bike-1000W-2-52V-25Ah-2-531319.html?pmrm=search-suggest
+        - link "Kukirin G2 Master" [ref=e1732] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/KuKirin-G2-Master-1000W-2-Dual-Motor-52V-20-8Ah-Electric-Scooter-523201.html?pmrm=search-suggest
+        - link "Hydrofast" [ref=e1733] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/hydrofast?pmrm=search-suggest
+        - link "JIMMY" [ref=e1734] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/jimmy?pmrm=search-suggest
+        - link "ROBORE" [ref=e1735] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/robore?pmrm=search-suggest
+        - link "Akluer" [ref=e1736] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/akluer?pmrm=search-suggest
+        - link "Foride" [ref=e1737] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/foride?pmrm=search-suggest
+        - link "BMAX B11 Pro" [ref=e1738] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/BMAX-B11-Pro-Mini-PC-16GB-LPDDR5-RAM-512GB-NVMe-SSD-531549.html?pmrm=search-suggest
+        - link "Creality Falcon A1" [ref=e1739] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/Creality-Falcon-A1-10W-Laser-527682.html?pmrm=search-suggest
+        - link "Workspace Solution" [ref=e1740] [cursor=pointer]:
+          - /url: https://promotion.geekbuying.com/promotion/transform_your_workspace_with_acgam_newtral?pmrm=search-suggest
+        - link "JIMMY JV9 Pro Aqua" [ref=e1741] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/JIMMY-JV9-Pro-Aqua-Cordless-Vacuum-Cleaner-Gray-528963.html?pmrm=search-suggest
+        - link "ETOE Starfish Plus" [ref=e1742] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/ETOE-Starfish-Plus-Projector-300-ANSI-529991.html?pmrm=search-suggest
+        - link "Tronsmart" [ref=e1743] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/brand/Tronsmart-79.html?pmrm=search-suggest
+        - link "TITAN ARMY" [ref=e1744] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/titan-army?pmrm=search-suggest
+        - link "Geekbuying Coupon" [ref=e1745] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/coupon?pmrm=search-suggest
+        - link "Mecpow X3 Pro" [ref=e1746] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/Mecpow-X3-Pro-10W-Laser-Engraver-With-Air-Assist-Kit-521192.html?pmrm=search-suggest
+        - link "Sculpfun" [ref=e1747] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/Brand/SCULPFUN-1281.html?pmrm=search-suggest
+        - link "Laser Cutters" [ref=e1748] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/Diode-Laser-Engravers-1771?pmrm=search-suggest
+        - link "FOSSiBOT F3600 Pro" [ref=e1749] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/item/FOSSiBOT-F3600-Pro-Portable-Power-Station-524672.html?pmrm=search-suggest
+        - link "Ninkear Laptop" [ref=e1750] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/search/ninkear-laptop?pmrm=search-suggest
+        - link "TV Boxes" [ref=e1751] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/TV-Boxes-1547?pmrm=search-suggest
+        - link "E-Scooter" [ref=e1752] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/category/Electric-Scooters-2080?pmrm=search-suggest
+        - link "JIGOO Mite Cleaner" [ref=e1753] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/buy/jigoo-mite-cleaner.html?pmrm=search-suggest
+        - link "KuKirin E-scooter" [ref=e1754] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/Buy/kukirin.html?pmrm=search-suggest
+        - link "OUKITEL" [ref=e1755] [cursor=pointer]:
+          - /url: https://www.geekbuying.com/Brand/Oukitel-19.html?pmrm=search-suggest
+    - generic [ref=e1756]:
+      - img [ref=e1757]
+      - link [ref=e1758] [cursor=pointer]:
+        - /url: https://www.resellerratings.com/store/geekbuying/?utm_source=GKBBO&utm_medium=BO&utm_campaign=GKB_BO1604_geekbuying
+        - img [ref=e1759]
+      - img [ref=e1760]
+    - generic [ref=e1761]: Copyright © 2012-2026 Geekbuying.com. All rights reserved.
+  - generic [ref=e1762]:
+    - generic [ref=e1765] [cursor=pointer]:    
+    - link [ref=e1768] [cursor=pointer]:
+      - /url: https://promotion.geekbuying.com/promotion/geekbuying_app
+  - generic [ref=e1770]:
+    - generic [ref=e1771]:
+      - text: We use cookies and similar technologies on our website to deliver the services you request and to provide you with the best possible browsing experience. You can choose to "Reject All", "Accept All", or manage your preferences at any time. By selecting "Accept All", you consent to the use of optional cookies, which help us analyze site traffic, enhance functionality, and personalize content and advertising to enrich your shopping experience with Geekbuying. By selecting "Reject All", only strictly necessary cookies; those required for the website to function properly, will remain active. You may disable these essential cookies through your browser settings, although this may affect site performance. To learn more about the cookies we use, and to manage your preferences, please select "Manage Cookies." For details on how we process your personal data, please review our
+      - link "Privacy Policy" [ref=e1772] [cursor=pointer]:
+        - /url: /help/about/privacy_policy#AboutCookies
+      - text: .
+    - generic [ref=e1773]:
+      - generic [ref=e1774] [cursor=pointer]: Manage Cookies
+      - generic [ref=e1775]:
+        - generic [ref=e1776] [cursor=pointer]: Accept all
+        - generic [ref=e1777] [cursor=pointer]: Reject all
+  - textbox [ref=e1778]
+  - generic:
+    - generic:
+      - generic:
+        - img
+  - generic "Save extra" [ref=e1782] [cursor=pointer]
+```

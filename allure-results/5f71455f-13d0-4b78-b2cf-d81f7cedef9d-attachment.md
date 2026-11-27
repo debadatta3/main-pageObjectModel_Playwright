@@ -1,0 +1,1219 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - iframe [ref=e5]:
+    - link [ref=f17e2] [cursor=pointer]:
+      - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstT7NoYa6Rg6a6F6pzveAp8uRkQaDY9HoyFZNLgrt66RZJPpMLlYd0OgPOm7_ST0m-m_0pHnt9efE1g21wxftgRrgiFRn7yH0JDEbMBBRpSO4TLpN16ATQaIjFw0Lk5d57YO9pGMsVoysGUTmvLqIYEiWLcQpRtIoPC8RY0aP5tPe0uXe9zASAHups5TEDBxHDefFHYVbR6iK6z4OmNXQ4dZXqJGPCRtS3l0Y3SWZ_9BFZeUb3nKgYRhtVRD2a5At3P0NhyJL3yzZWbRStZTm5FauZWoi-e6PGs8RHeF8Yh-WTB0ROAyjIGy20yZWwB1Iu7JfRtxHtSr9RTibK92qb0RsWYXHsA4MzBXstJi7IOpuVodyUREit4WK26G5_7v1OzJ07mbnv1jKIaHsiZ3PFeQvMvKXZiZZ8ADkwa5bD8UkYlaZFbjVSeOo5r0pJi_f-L&sai=AMfl-YTwEIZgnw_EazPtPovKNjcu8zehAgClQbLZ2WDjLXEn1crlMSap1mTWHrb4WEwesmFG1XmVldvg1AJ7jWVwoq-larmYjioQ4O8PS4H1tKLd7_sQI2qHC1JWMMII2aRYTd87MfdGPnDkaBh1UuyRCo91nZ-ocC_YgZ9Rd4SyZFISHRu3EIorOEKIcMesddPPhVakcTF843-ErcAkHFv6qoGqg6oaMDKnpb3tr3AvchYFFVurNOtaObk_x7A9l3zs-08YJVgKPPp5YPp9WXX3--EhpF6eJ0iP8vNlQaMX3bf3NyzYL22GT8w1VNGejxt2DRStk_w_-pfoiEfvZAx155dC0oTUBnZ7KPPJWECpt5Q6baIOnQYMRHGSYfhXODGuarn0M1SUUnC50oDBzCDRpK0eERkrmTRD0DQOHXQ6Sa3V0-CI05PNttn-CKoGFPPgcZjydOo7sX54DZ----7k1xUMbYXZdy7G29AMJNg9rTCQhCDBajWCjBi2R4k8v0R3Ig&sig=Cg0ArKJSzIp9xZRa_QtG&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://servedby.flashtalking.com/click/7/329755%3B11132572%3B50126%3B211%3B0/%3Fft_width%3D1%26ft_height%3D1%26gdpr%3D0%26gdpr_consent%3D%26url%3D45829926
+  - iframe [ref=e8]:
+    
+  - generic [ref=e10]:
+    - generic:
+      - list
+    - generic [ref=e11]:
+      - link "Gadgets360 Youtube Share" [ref=e13] [cursor=pointer]:
+        - /url: https://www.youtube.com/channel/UCx5e1u7BX0aKwEj3sdYXdXg?sub_confirmation=1
+        - img "Gadgets360 Youtube Share" [ref=e14]
+      - link "Gadgets360 Instagram" [ref=e16] [cursor=pointer]:
+        - /url: https://www.instagram.com/gadgets.360/?hl=en
+        - img "Gadgets360 Instagram" [ref=e17]
+      - link "Gadgets360 Whatsapp" [ref=e19] [cursor=pointer]:
+        - /url: https://whatsapp.com/channel/0029VaB3o5hHltY9SJbXg335
+        - img "Gadgets360 Whatsapp" [ref=e20]
+      - link "Gadgets360 Google News" [ref=e22] [cursor=pointer]:
+        - /url: https://news.google.com/publications/CAAqBwgKMILm3AowtoHPAQ
+        - img "Gadgets360 Google News" [ref=e23]
+      - link "RSS" [ref=e25] [cursor=pointer]:
+        - /url: https://www.gadgets360.com/rss
+  - generic [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - link "Technology News" [ref=e32] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/
+          - img "Technology News" [ref=e33]
+        - generic [ref=e34] [cursor=pointer]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: English
+            - generic [ref=e37]: Edition
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "हिंदी" [ref=e40]:
+                - /url: https://hindi.gadgets360.com/
+            - listitem [ref=e41]:
+              - link "বাংলা" [ref=e42]:
+                - /url: https://bengali.gadgets360.com/
+            - listitem [ref=e43]:
+              - link "தமிழ்" [ref=e44]:
+                - /url: https://tamil.gadgets360.com/
+            - listitem [ref=e45]:
+              - link "తెలుగు" [ref=e46]:
+                - /url: https://telugu.gadgets360.com/news
+            - listitem [ref=e47]:
+              - link "മലയാളം" [ref=e48]:
+                - /url: https://malayalam.gadgets360.com/news
+            - listitem [ref=e49]:
+              - link "ગુજરાતી" [ref=e50]:
+                - /url: https://gujarati.gadgets360.com/news
+            - listitem [ref=e51]:
+              - link "मराठी" [ref=e52]:
+                - /url: https://marathi.gadgets360.com/news
+            - listitem [ref=e53]:
+              - link "Deutsch" [ref=e54]:
+                - /url: https://www.gadgets360.de/news
+            - listitem [ref=e55]:
+              - link "Française" [ref=e56]:
+                - /url: https://www.gadgets360.fr/news
+      - iframe [ref=e59]:
+        - link [ref=f25e3] [cursor=pointer]:
+          - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsvqByqhYaXzvM6OAWjAt3Qe64Qp8rHCHlbNbo3I4ICdeIfhu2QT8bdCmN__-Ve1LDV-PeVG8c2KvNV6KKmEOU39-WmkdocP_ayH08dM2yi6r3OqMlE_ZdqnUVd4PMGbg9lGQadHk_-4r5r5JrFJymSsmTWp6z0GaUWH6Zgs1ny5fMRWXqFUL9SaVkqbrIv98INJ_pd4vuNy_WVdYvpnigq32cmhwh4mw-rpMhJA5M3XkjotICc0t4Xc3Dlj6jX3prqwc1fS4OmtjY7GjUAQ4azM-D1tTrDC2ZAzpGFpLoaBABztEXs6_7zP7LzJXk0bY5yiGzhetf_1nFPp9raJtfOkz0LEYvvEgiG7c2hdreja1c0R6H4Es-lxQ3YxxzSI5uud2BWDy3Is_9eThAGd2t6wwbf93VTjzRtlRWB5-ged3cZcRHGWubFT46w&sai=AMfl-YSFBpEZ8oLePiNJNWs3-g4DWkwSmSvYzKMQtHj4nW9sBoCFYMp752XUrujLzUhCaDxX_cA6eEc3sRpw_epK6u4NN5N8K5GSShaa-VUokZNWicJZz3n0Qhu--DfQoyayTWGyibHAdW1w3K1IaiwRpuhmIiEN7BYac79g1QMMQ75w_odsbvSg1_nnqfVF12X27BPAXbjAp1bvdEmbTczSDnOv-o15wJ3vJ1pAXbJnQXMAYisczM4eKs-xFYfyAHppeqOg0PQlR0CeWgUQpC6eZTbTlHUVcDb0exfa_lsYF2sedrd2O3GwEHb3PJ2sF8RFX6Nu9qJQuZefSOE_2u5FfnGk6SDjLUG2aS87lJePfrkzE4QbTxsFFgjwXlOu046q2D-Znhpb3goUbOXQVkR1Ytn5GheOtmn3DXmsLMIl39ILyZg&sig=Cg0ArKJSzApW12BXBQQr&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://servedby.flashtalking.com/click/7/329755%3B11132572%3B50126%3B211%3B0/%3Fft_width%3D1%26ft_height%3D1%26gdpr%3D0%26gdpr_consent%3D%26url%3D45829926
+    - list [ref=e62]:
+      - listitem [ref=e63] [cursor=pointer]:
+        - link "Home" [ref=e64]:
+          - /url: https://www.gadgets360.com/#pfrom=topnav_desk
+      - listitem [ref=e65] [cursor=pointer]:
+        - link "Volt Forum" [ref=e66]:
+          - /url: https://volt.gadgets360.com/#pfrom=topnav_desk
+          - img [ref=e67]
+          - generic:
+            - generic: Volt
+            - superscript [ref=e76]: Forum
+      - listitem [ref=e77] [cursor=pointer]:
+        - link "AI" [ref=e78]:
+          - /url: https://www.gadgets360.com/artificial-intelligence#pfrom=topnav_desk
+      - listitem [ref=e79] [cursor=pointer]:
+        - link "Quick Read" [ref=e80]:
+          - /url: https://turbo.gadgets360.com/#pfrom=topnav_desk
+          - superscript [ref=e82]: Quick Read
+      - listitem [ref=e83] [cursor=pointer]:
+        - link "Auto" [ref=e84]:
+          - /url: https://www.gadgets360.com/auto#pfrom=topnav_desk
+      - listitem [ref=e85] [cursor=pointer]:
+        - link "News" [ref=e86]:
+          - /url: https://www.gadgets360.com/news#pfrom=topnav_desk
+      - listitem [ref=e87] [cursor=pointer]:
+        - link "Reviews" [ref=e88]:
+          - /url: https://www.gadgets360.com/reviews#pfrom=topnav_desk
+      - listitem [ref=e89] [cursor=pointer]:
+        - link "Features" [ref=e90]:
+          - /url: https://www.gadgets360.com/features#pfrom=topnav_desk
+      - listitem [ref=e91] [cursor=pointer]:
+        - link "Guide" [ref=e92]:
+          - /url: https://www.gadgets360.com/guide#pfrom=topnav_desk
+      - listitem [ref=e93] [cursor=pointer]:
+        - link "Product Finder" [ref=e94]:
+          - /url: https://www.gadgets360.com/mobiles/phone-finder
+        - list:
+          - listitem [ref=e95]:
+            - link "Mobiles" [ref=e96]:
+              - /url: https://www.gadgets360.com/mobiles/phone-finder#pfrom=topnav_desk
+          - listitem [ref=e97]:
+            - link "Laptops" [ref=e98]:
+              - /url: https://www.gadgets360.com/laptops/laptop-finder#pfrom=topnav_desk
+          - listitem [ref=e99]:
+            - link "TV" [ref=e100]:
+              - /url: https://www.gadgets360.com/tv/tv-finder#pfrom=topnav_desk
+          - listitem [ref=e101]:
+            - link "Tablets" [ref=e102]:
+              - /url: https://www.gadgets360.com/tablets/tablet-finder#pfrom=topnav_desk
+          - listitem [ref=e103]:
+            - link "Smart Watches" [ref=e104]:
+              - /url: https://www.gadgets360.com/wearables/smartwatch-finder#pfrom=topnav_desk
+          - listitem [ref=e105]:
+            - link "Headphones" [ref=e106]:
+              - /url: https://www.gadgets360.com/audio/headphones-headset-finder#pfrom=topnav_desk
+          - listitem [ref=e107]:
+            - link "Cameras" [ref=e108]:
+              - /url: https://www.gadgets360.com/cameras/camera-finder#pfrom=topnav_desk
+          - listitem [ref=e109]:
+            - link "Gaming Consoles" [ref=e110]:
+              - /url: https://www.gadgets360.com/games/gaming-console-finder#pfrom=topnav_desk
+          - listitem [ref=e111]:
+            - link "Smart Bands" [ref=e112]:
+              - /url: https://www.gadgets360.com/wearables/smart-band-finder#pfrom=topnav_desk
+          - listitem [ref=e113]:
+            - link "Speakers" [ref=e114]:
+              - /url: https://www.gadgets360.com/audio/speaker-finder#pfrom=topnav_desk
+          - listitem [ref=e115]:
+            - link "Smart Speakers" [ref=e116]:
+              - /url: https://www.gadgets360.com/smart-home/smart-speakers-price-list#pfrom=topnav_desk
+          - listitem [ref=e117]:
+            - link "AC" [ref=e118]:
+              - /url: https://www.gadgets360.com/home-appliances/air-conditioners-price-list#pfrom=topnav_desk
+          - listitem [ref=e119]:
+            - link "Games" [ref=e120]:
+              - /url: https://www.gadgets360.com/games/game-finder#pfrom=topnav_desk
+          - listitem [ref=e121]:
+            - link "Refrigerator" [ref=e122]:
+              - /url: https://www.gadgets360.com/home-appliances/refrigerators-price-list#pfrom=topnav_desk
+          - listitem [ref=e123]:
+            - link "Air Cooler" [ref=e124]:
+              - /url: https://www.gadgets360.com/home-appliances/air-coolers-price-list#pfrom=topnav_desk
+          - listitem [ref=e125]:
+            - link "Air Purifier" [ref=e126]:
+              - /url: https://www.gadgets360.com/home-appliances/air-purifiers-price-list#pfrom=topnav_desk
+          - listitem [ref=e127]:
+            - link "Washing Machine" [ref=e128]:
+              - /url: https://www.gadgets360.com/home-appliances/washing-machine-price-list#pfrom=topnav_desk
+          - listitem [ref=e129]:
+            - link "Inverter" [ref=e130]:
+              - /url: https://www.gadgets360.com/home-appliances/inverters-price-list#pfrom=topnav_desk
+          - listitem [ref=e131]:
+            - link "Printer" [ref=e132]:
+              - /url: https://www.gadgets360.com/printers/printer-finder#pfrom=topnav_desk
+          - listitem [ref=e133]:
+            - link "Smart Rings" [ref=e134]:
+              - /url: https://www.gadgets360.com/wearables/smart-ring-finder#pfrom=topnav_desk
+      - listitem [ref=e135] [cursor=pointer]:
+        - link "Compare" [ref=e136]:
+          - /url: https://www.gadgets360.com/mobiles/compare-best-phones
+        - list:
+          - listitem [ref=e137]:
+            - link "Mobiles" [ref=e138]:
+              - /url: https://www.gadgets360.com/mobiles/compare-best-phones#pfrom=topnav_desk
+          - listitem [ref=e139]:
+            - link "Laptops" [ref=e140]:
+              - /url: https://www.gadgets360.com/laptops/compare-best-laptops#pfrom=topnav_desk
+          - listitem [ref=e141]:
+            - link "TV" [ref=e142]:
+              - /url: https://www.gadgets360.com/tv/compare-best-tv#pfrom=topnav_desk
+          - listitem [ref=e143]:
+            - link "Tablets" [ref=e144]:
+              - /url: https://www.gadgets360.com/tablets/compare-best-tablets#pfrom=topnav_desk
+          - listitem [ref=e145]:
+            - link "Smart Watches" [ref=e146]:
+              - /url: https://www.gadgets360.com/wearables/compare-best-smart-watches#pfrom=topnav_desk
+          - listitem [ref=e147]:
+            - link "Headphones" [ref=e148]:
+              - /url: https://www.gadgets360.com/audio/compare-best-headphones-headset#pfrom=topnav_desk
+          - listitem [ref=e149]:
+            - link "Cameras" [ref=e150]:
+              - /url: https://www.gadgets360.com/cameras/compare-best-cameras#pfrom=topnav_desk
+          - listitem [ref=e151]:
+            - link "Gaming Consoles" [ref=e152]:
+              - /url: https://www.gadgets360.com/games/compare-best-gaming-consoles#pfrom=topnav_desk
+          - listitem [ref=e153]:
+            - link "Smart Bands" [ref=e154]:
+              - /url: https://www.gadgets360.com/wearables/compare-best-smart-bands#pfrom=topnav_desk
+          - listitem [ref=e155]:
+            - link "Speakers" [ref=e156]:
+              - /url: https://www.gadgets360.com/audio/compare-best-speakers#pfrom=topnav_desk
+          - listitem [ref=e157]:
+            - link "Smart Speakers" [ref=e158]:
+              - /url: https://www.gadgets360.com/smart-home/compare-best-smart-speakers#pfrom=topnav_desk
+          - listitem [ref=e159]:
+            - link "AC" [ref=e160]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-air-conditioners#pfrom=topnav_desk
+          - listitem [ref=e161]:
+            - link "Games" [ref=e162]:
+              - /url: https://www.gadgets360.com/games/compare-best-games#pfrom=topnav_desk
+          - listitem [ref=e163]:
+            - link "Refrigerator" [ref=e164]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-refrigerators#pfrom=topnav_desk
+          - listitem [ref=e165]:
+            - link "Air Cooler" [ref=e166]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-air-coolers#pfrom=topnav_desk
+          - listitem [ref=e167]:
+            - link "Air Purifier" [ref=e168]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-air-purifiers#pfrom=topnav_desk
+          - listitem [ref=e169]:
+            - link "Washing Machine" [ref=e170]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-washing-machine#pfrom=topnav_desk
+          - listitem [ref=e171]:
+            - link "Inverter" [ref=e172]:
+              - /url: https://www.gadgets360.com/home-appliances/compare-best-inverters#pfrom=topnav_desk
+          - listitem [ref=e173]:
+            - link "Printer" [ref=e174]:
+              - /url: https://www.gadgets360.com/printers/compare-best-printers#pfrom=topnav_desk
+          - listitem [ref=e175]:
+            - link "Smart Rings" [ref=e176]:
+              - /url: https://www.gadgets360.com/wearables/compare-best-smart-rings#pfrom=topnav_desk
+      - listitem [ref=e177] [cursor=pointer]:
+        - link "Recharge" [ref=e178]:
+          - /url: https://www.gadgets360.com/mobile-recharge-plans
+        - list:
+          - listitem [ref=e179]:
+            - link "Broadband Plans" [ref=e180]:
+              - /url: https://www.gadgets360.com/broadband-plans#pfrom=topnav_desk
+          - listitem [ref=e181]:
+            - link "DTH Recharge" [ref=e182]:
+              - /url: https://www.gadgets360.com/dth-recharge-plans#pfrom=topnav_desk
+          - listitem [ref=e183]:
+            - link "Mobile Recharge" [ref=e184]:
+              - /url: https://www.gadgets360.com/mobile-recharge-plans#pfrom=topnav_desk
+      - listitem [ref=e185] [cursor=pointer]:
+        - generic [ref=e186]: More
+        - list:
+          - listitem [ref=e187]:
+            - link "Cryptocurrency Prices" [ref=e188]:
+              - /url: https://www.gadgets360.com/finance/crypto-currency-price-in-india-inr-compare-bitcoin-ether-dogecoin-ripple-litecoin#pfrom=topnav_desk
+          - listitem [ref=e189]:
+            - link "Digital Gold" [ref=e190]:
+              - /url: https://www.gadgets360.com/finance/digital-gold-price-in-india#pfrom=topnav_desk
+          - listitem [ref=e191]:
+            - link "Gold Rate" [ref=e192]:
+              - /url: https://www.gadgets360.com/finance/gold-rate-in-india#pfrom=topnav_desk
+          - listitem [ref=e193]:
+            - link "DEALS" [ref=e194]:
+              - /url: https://www.gadgets360.com/deals#pfrom=topnav_desk
+          - listitem [ref=e195]:
+            - link "Amazon Sale" [ref=e196]:
+              - /url: https://www.gadgets360.com/deals/amazon-sale#pfrom=topnav_desk
+          - listitem [ref=e197]:
+            - link "Flipkart Sale" [ref=e198]:
+              - /url: https://www.gadgets360.com/deals/flipkart-sale#pfrom=topnav_desk
+          - listitem [ref=e199]:
+            - link "Movies" [ref=e200]:
+              - /url: https://www.gadgets360.com/entertainment/new-hindi-movies#pfrom=topnav_desk
+          - listitem [ref=e201]:
+            - link "Web Series" [ref=e202]:
+              - /url: https://www.gadgets360.com/entertainment/new-web-series#pfrom=topnav_desk
+          - listitem [ref=e203]:
+            - link "Service Centers" [ref=e204]:
+              - /url: https://www.gadgets360.com/service-centers#pfrom=topnav_desk
+          - listitem [ref=e205]:
+            - link "Smart Home" [ref=e206]:
+              - /url: https://www.gadgets360.com/smart-home#pfrom=topnav_desk
+          - listitem [ref=e207]:
+            - link "Finance" [ref=e208]:
+              - /url: https://www.gadgets360.com/finance#pfrom=topnav_desk
+          - listitem [ref=e209]:
+            - link "Club360" [ref=e210]:
+              - /url: https://www.gadgets360.com/club360
+          - listitem [ref=e211]:
+            - link "Silver Rate" [ref=e212]:
+              - /url: https://www.gadgets360.com/finance/silver-rate-in-india#pfrom=topnav_desk
+          - listitem [ref=e213]:
+            - link "Opinions" [ref=e214]:
+              - /url: https://www.gadgets360.com/opinion#pfrom=topnav_desk
+          - listitem [ref=e215]:
+            - link "Petrol Price" [ref=e216]:
+              - /url: https://www.gadgets360.com/finance/petrol-price-in-india#pfrom=topnav_desk
+          - listitem [ref=e217]:
+            - link "Online Entertainment" [ref=e218]:
+              - /url: https://www.gadgets360.com/casino#pfrom=topnav_desk
+          - listitem [ref=e219]:
+            - link "Finance Calculator new" [ref=e220]:
+              - /url: https://www.gadgets360.com/finance/calculator#pfrom=topnav_desk
+              - text: Finance Calculator
+              - superscript [ref=e221]: new
+          - listitem [ref=e222]:
+            - link "Diesel Price" [ref=e223]:
+              - /url: https://www.gadgets360.com/finance/diesel-price-in-india#pfrom=topnav_desk
+    - list [ref=e228]:
+      - listitem [ref=e229]:
+        - link "Samsung Ecosystem" [ref=e230] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/galaxyecosystem#pfrom=topnav_desk
+          - generic [ref=e231]: Samsung Ecosystem
+      - listitem [ref=e232]:
+        - link "Mobiles" [ref=e233] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/mobiles#pfrom=topnav_desk
+      - listitem [ref=e234]:
+        - link "Telecom" [ref=e235] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/telecom#pfrom=topnav_desk
+      - listitem [ref=e236]:
+        - link "How To" [ref=e237] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/how-to/features#pfrom=topnav_desk
+      - listitem [ref=e238]:
+        - link "Gaming" [ref=e239] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/games#pfrom=topnav_desk
+      - listitem [ref=e240]:
+        - link "Entertainment" [ref=e241] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/entertainment#pfrom=topnav_desk
+      - listitem [ref=e242]:
+        - link "Crypto" [ref=e243] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/cryptocurrency#pfrom=topnav_desk
+      - listitem [ref=e244]:
+        - link "Audio" [ref=e245] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/audio#pfrom=topnav_desk
+      - listitem [ref=e246]:
+        - link "TV" [ref=e247] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/tv#pfrom=topnav_desk
+      - listitem [ref=e248]:
+        - link "PC/Laptops" [ref=e249] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/laptops#pfrom=topnav_desk
+      - listitem [ref=e250]:
+        - link "Hotdeals360" [ref=e251] [cursor=pointer]:
+          - /url: https://hotdeals360.com#pfrom=topnav_desk
+      - listitem [ref=e252]:
+        - link "Tablets" [ref=e253] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/tablets#pfrom=topnav_desk
+      - listitem [ref=e254]:
+        - link "Science" [ref=e255] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/science#pfrom=topnav_desk
+      - listitem [ref=e256]:
+        - link "Wearables" [ref=e257] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/wearables#pfrom=topnav_desk
+      - listitem [ref=e258]:
+        - link "5G" [ref=e259] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/5g-in-india#pfrom=header_nav
+  - iframe [ref=e263]:
+    - link [ref=f16e2] [cursor=pointer]:
+      - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstBG8t5JGQYfD7HWctzyirBd0-MkxDWc_ofNb21VdxyI1-QJdaYcjRhRWqWBewmN1m30nIiFMKb829tNiTO1B1DwvZPoY9fiFYZLdJAwhyaVMa2Y-aCaRTxmGkBJ9vbZMeDzutTiWHXbU5kZPEOVoaojkSlCyuFWJYv2YXaHos_2KcNe1A6dYXPMXyDjIVekcHUsGIda7eKnwix_kv7m-VnaEZ26jXFJ-oA6GO4QLvhbWATeWYYKs1EnX0ylYmUHxHi-TtHnebVrBUYGsk8JbkmyYbBds1iEZo16Gtdlys7vVHS0qKonDCsqMozSMYsB30TFL3quO5CjAXHkYISJh5lUEsi0EEcflDh88wuzzXWBZ0CZQFji2sCsa2Gh4JVzDmg8r6Crz6ZteDxdENcPDQ3uACIGaKJtgdoXB40pIRS3xQtUj2iITaX_BWA&sai=AMfl-YQCxjhb0yBelCaqoBQ8IECqlDneBfe342yyGtb-Kb-Vj0yE3Y-RccfxvIE4Zc5bhQlaqYSGy93fmQxqkXd38ScIN9mmyAJi2QNeoVm7ak-Wi9d9P_8piJzzjAADFn7fBIS5LRd0ZIVEC3d00t9hAJbnhj9dKPtUCbWSo_h1NywBFDRk20ot5mjJywk_abbcyJPuyM1lLJ5J5Hl8SsP6uvAfJdMWj1w6ujpBylrGn0IC-9VS7nGEijaPtc6ZAxxFPHmM0t1o4wsSlIyqgBQx79NYA-n0p9jY7XrT6zu73RbZtfAloa45IOOdazY8sGs-Y1mqBo0tRPrpnG5wdBIfIAYhCl2cMyMnzW12kC58EsQTJFnXgNNUcEZNOyKyqGOu6snBcpK-gB1sS3ObeZqzI7oUpYyoW6cIekO-dxwQsq9Rha1NpCvgBz5yjV0cghWWRvy_vf0e6ttFA96vn6PRE9ki8gDVl66nl9V-tdBNyRHwr_M-_0DBxZMDOxBMcRA_&sig=Cg0ArKJSzJqABtuwm9KI&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://servedby.flashtalking.com/click/7/329755%3B11132572%3B50126%3B211%3B0/%3Fft_width%3D1%26ft_height%3D1%26gdpr%3D0%26gdpr_consent%3D%26url%3D45829926
+  - generic [ref=e266]:
+    - generic [ref=e267]:
+      - list [ref=e269]:
+        - listitem [ref=e270]:
+          - link "Home" [ref=e271] [cursor=pointer]:
+            - /url: https://www.gadgets360.com
+        - listitem [ref=e272]:
+          - link "Mobiles" [ref=e273] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/mobiles
+        - listitem [ref=e274]:
+          - link "Mobiles News" [ref=e275] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/mobiles/news
+        - listitem [ref=e276]: Vivo X500 Pro Max Design, Colourways Revealed Alongside the New Extender Kit
+      - generic [ref=e277]:
+        - heading "Vivo X500 Pro Max Design, Colourways Revealed Alongside the New Extender Kit" [level=1] [ref=e279]
+        - paragraph [ref=e280]: Vivo X500 Pro Max will go on sale in China in silver and orange colour options.
+        - generic [ref=e281]:
+          - text: Written by
+          - link "Dhruv Raghav" [ref=e282] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/authors/dhruv-raghav-105
+          - text: ", Edited by"
+          - link "Rohan Pal" [ref=e283] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/authors/rohan-pal-103
+          - text: "| Updated: 9 September 2026 14:59 IST"
+          - generic "Wed, 09 Sep 2026 14:59:14 +0530"
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - link "Facebook" [ref=e286] [cursor=pointer]:
+              - /url: https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339&text=Here%E2%80%99s+How+the+Vivo+X500+Pro+Max+Will+Look%3A+See+Expected+Specs
+              - text: Facebook
+            - link "Gadgets360 Twitter Share Tweet" [ref=e288] [cursor=pointer]:
+              - /url: https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339&text=Here%E2%80%99s+How+the+Vivo+X500+Pro+Max+Will+Look%3A+See+Expected+Specs
+              - img "Gadgets360 Twitter Share" [ref=e289]
+              - generic [ref=e290]: Tweet
+            - generic [ref=e291] [cursor=pointer]: Snapchat
+            - link "LinkedIn" [ref=e293] [cursor=pointer]:
+              - /url: https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339&title=Here%E2%80%99s+How+the+Vivo+X500+Pro+Max+Will+Look%3A+See+Expected+Specs
+              - text: LinkedIn
+            - link "Reddit" [ref=e295] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/technology/submit?url=https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339
+              - text: Reddit
+            - link "Email" [ref=e297] [cursor=pointer]:
+              - /url: "mailto:?Subject=Here’s How the Vivo X500 Pro Max Will Look: See Expected Specs&body=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339"
+              - text: Email
+            - generic [ref=e301] [cursor=pointer]: Comment
+            - link "google-news Google News" [ref=e302] [cursor=pointer]:
+              - /url: https://news.google.com/publications/CAAqBwgKMILm3AowtoHPAQ
+              - img "google-news" [ref=e303]
+              - text: Google News
+          - link "Turbo Read" [ref=e304] [cursor=pointer]:
+            - /url: https://turbo.gadgets360.com/en/mobiles/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo
+            - img "Turbo Read" [ref=e305]
+        - generic [ref=e306]:
+          - generic [ref=e307]:
+            - img "Vivo X500 Pro Max Design, Colourways Revealed Alongside the New Extender Kit" [ref=e309]
+            - paragraph [ref=e310]: "Photo Credit: Vivo"
+            - paragraph [ref=e311]: Oppo X500 Pro Max will be powered by a MediaTek SoC
+          - generic [ref=e312]:
+            - link "Click Here to Add Gadgets360 As A Trusted Source As A Preferred Source On Google" [ref=e313] [cursor=pointer]:
+              - /url: https://www.google.com/preferences/source?q=gadgets360.com
+              - generic [ref=e314]: Click Here to Add Gadgets360 As A Trusted Source
+              - img "As A Preferred Source On Google" [ref=e315]
+            - generic [ref=e316]:
+              - generic [ref=e317]:
+                - generic [ref=e319]: Highlights
+                - list [ref=e321]:
+                  - listitem [ref=e322]: Vivo X500 Pro Max will feature a triple rear camera unit
+                  - listitem [ref=e323]: Vivo X500 Pro Max will sport a Zeiss-tuned camera system
+                  - listitem [ref=e324]: Vivo X500 Pro Max will support Vivo’s 400mm telephoto lens
+              - generic [ref=e326]: Advertisement
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - paragraph [ref=e330]: Vivo X500 series is scheduled to launch in China later this month, the smartphone maker recently announced. The upcoming flagship lineup is confirmed to include three models, namely the Vivo X500, Vivo X500 Pro, and Vivo X500 Pro Max, with the Pro Max arriving as this year's top-of-the-line handset. Leading up to their unveiling, the company has been teasing the specifications and features of the phones. Now, a Vivo executive has revealed the design and colour options of the Vivo X500 Pro Max. Moreover, the smartphone is now confirmed to ship with support for Vivo's telephoto extender kit. It might also feature a MediaTek chipset.
+                - heading "Vivo X500 Pro Max Design, Colour Options" [level=2] [ref=e331]
+                - paragraph [ref=e332]:
+                  - text: In a post on Weibo, Vivo executive Huang Tao has
+                  - link "shared" [ref=e333] [cursor=pointer]:
+                    - /url: https://m.weibo.cn/detail/5341193491714540
+                  - text: an image of the
+                  - link "Vivo X500 Pro Max" [ref=e334] [cursor=pointer]:
+                    - /url: https://www.gadgets360.com/vivo-x500-pro-max-price-in-india-137364
+                  - text: ", revealing the design and colourways of the upcoming smartphone. The phone appears in silver and orange colour options. The overall design of the new handset is nearly identical to last year's Vivo X300 series. It will boast a flat rear panel, with a centered round camera module placed at the top."
+                - generic [ref=e338]:
+                  - generic [ref=e340]:
+                    - generic [ref=e341]: Powered By
+                    - link [ref=e342] [cursor=pointer]:
+                      - /url: https://vdo.ai/contact?utm_medium=video&utm_term=gadgets360.com&utm_source=vdoai_logo
+                  - generic [ref=e345]:
+                    - button [ref=e347] [cursor=pointer]:
+                      - img [ref=e348]
+                    - text:   
+                - paragraph [ref=e353]: The Vivo X500 Pro Max is shown to feature a Zeiss-tuned triple rear camera system, with the Zeiss branding placed in the middle. A secondary light sensor will also be placed at the back of the handset. Meanwhile, the LED flashlight appears outside of the camera island, placed in the top-left corner of the dual-tone rear panel. Meanwhile, the vertically aligned Vivo branding will be placed in the bottom-left corner.
+                - generic [ref=e354]:
+                  - generic [ref=e356]: Also See
+                  - list [ref=e357]:
+                    - listitem [ref=e358]:
+                      - link "Apple, Google Could Face UK Rules to Block Explicit Images on Children’s Phones" [ref=e359] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/apple-google-uk-law-to-block-explicit-images-on-childrens-smartphones-tablets-12022018
+                - paragraph [ref=e360]: A USB Type-C port will be placed on the bottom of the Vivo X500 Pro Max, along with the SIM tray and the speaker grille. Another speaker grille appears on top of the smartphone. The flat mid-frame will be made of metal, featuring the power button and volume controls on the right side of the handset.
+                - paragraph [ref=e361]: The Vivo X500 Pro Max will also support Vivo's new telephoto extender kit, with a telephoto lens with a 400mm focal length. The extender kit, finished in silver, will also include a dedicated capture button, along with a toggle to zoom in and out. The kit and lens are shown to feature the Zeiss branding, similar to the extender kit of the Vivo X300 Ultra. More details are expected to be revealed in the coming days.
+                - generic [ref=e362]:
+                  - generic [ref=e364]: Also See
+                  - list [ref=e365]:
+                    - listitem [ref=e366]:
+                      - text: ★
+                      - 'link "Apple Product Roadmap Through 2029: iPhones, Macs, Smart Glasses and More Tipped" [ref=e367] [cursor=pointer]':
+                        - /url: https://www.gadgets360.com/mobiles/news/apple-product-roadmap-2026-2027-launch-imac-m6-macbook-pro-macbook-neo-12021627
+                    - listitem [ref=e368]:
+                      - text: ★
+                      - link "Vivo V80 to Launch in India in October" [ref=e369] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/vivo-v80-india-launch-timeline-camera-specifications-12017540
+                - paragraph [ref=e370]:
+                  - link "We already know that the Vivo X500 Pro Max will be launched in China on September 21 at 7 pm local time (4:30 pm IST)." [ref=e371] [cursor=pointer]:
+                    - /url: https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-series-launch-date-announced-specifications-features-12016196
+                  - text: The flagship phone will be accompanied by the Vivo X500 and Vivo X500 Pro.
+                - img "Play Video" [ref=e375] [cursor=pointer]
+              - generic [ref=e377] [cursor=pointer]:
+                - emphasis
+                - text: Comments
+              - paragraph [ref=e378]:
+                - text: Get your daily dose of
+                - link "tech news," [ref=e379] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/news
+                - link "reviews" [ref=e380] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/reviews
+                - text: ", and insights, in under 80 characters on"
+                - link "Gadgets 360 Turbo" [ref=e381] [cursor=pointer]:
+                  - /url: https://turbo.gadgets360.com/
+                - text: . Connect with fellow tech lovers on our
+                - link "Forum" [ref=e382] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/forum
+                - text: . Follow us on
+                - link "X" [ref=e383] [cursor=pointer]:
+                  - /url: https://twitter.com/gadgets360
+                - text: ","
+                - link "Facebook" [ref=e384] [cursor=pointer]:
+                  - /url: https://facebook.com/gadgets360
+                - text: ","
+                - link "WhatsApp" [ref=e385] [cursor=pointer]:
+                  - /url: https://whatsapp.com/channel/0029VaB3o5hHltY9SJbXg335
+                - text: ","
+                - link "Threads" [ref=e386] [cursor=pointer]:
+                  - /url: https://www.threads.net/@gadgets.360
+                - text: and
+                - link "Google News" [ref=e387] [cursor=pointer]:
+                  - /url: https://news.google.com/publications/CAAqBwgKMILm3AowtoHPAQ?hl=en-IN&gl=IN&ceid=IN%3Aen
+                - text: for instant updates. Catch all the action on our
+                - link "YouTube channel" [ref=e388] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCx5e1u7BX0aKwEj3sdYXdXg?sub_confirmation=1
+                - text: .
+              - generic [ref=e389]:
+                - strong [ref=e390]: "Further reading:"
+                - link "Vivo X500 Pro Max" [ref=e391] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/tags/vivo-x500-pro-max
+                - text: ","
+                - link "Vivo" [ref=e392] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/tags/vivo
+                - text: ","
+                - link "Vivo X500 Pro Max Launch" [ref=e393] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/tags/vivo-x500-pro-max-launch
+                - text: ","
+                - link "Vivo X500 Pro Max Design" [ref=e394] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/tags/vivo-x500-pro-max-design
+                - text: ","
+                - link "Vivo X500 Pro Max Specifications" [ref=e395] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/tags/vivo-x500-pro-max-specifications
+              - generic [ref=e396]:
+                - link "Dhruv Raghav" [ref=e398] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/authors/dhruv-raghav-105
+                  - img "Dhruv Raghav" [ref=e399]
+                - generic [ref=e400]:
+                  - generic [ref=e401]:
+                    - generic [ref=e402]:
+                      - link "Dhruv Raghav" [ref=e403] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/authors/dhruv-raghav-105
+                      - link "twitter" [ref=e404] [cursor=pointer]:
+                        - /url: https://x.com/dhruvraghav06
+                        - img "Gadgets360 Twitter Share" [ref=e405]
+                    - generic [ref=e406] [cursor=pointer]: Email Dhruv Raghav
+                  - generic [ref=e407]:
+                    - text: Dhruv Raghav is currently working as a Senior Sub Editor at Gadgets360. He has previously covered the North American financial markets as a Headline News Correspondent for a major news agency. After taking a sabbati...
+                    - link "More about Dhruv Raghav" [ref=e408] [cursor=pointer]:
+                      - /url: https://www.gadgets360.com/authors/dhruv-raghav-105
+                      - text: more »
+              - generic [ref=e409]:
+                - link "iPhone Duo, iPhone 18 Pro Series Design and Colour Options Appear in Early Case Listings Online" [ref=e411] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/mobiles/news/iphone-duo-18-pro-max-cases-design-changes-specifications-features-12022180
+                  - generic [ref=e414]: iPhone Duo, iPhone 18 Pro Series Design and Colour Options Appear in Early Case Listings Online
+                - link "Motorola Signature 27 Reportedly Teased Ahead of Possible Launch, Swarovski Edition Also Tipped" [ref=e416] [cursor=pointer]:
+                  - /url: https://www.gadgets360.com/mobiles/news/motorola-signature-27-teaser-swarovski-edition-launch-report-12022416
+                  - generic [ref=e418]: Motorola Signature 27 Reportedly Teased Ahead of Possible Launch, Swarovski Edition Also Tipped
+              - generic [ref=e420]:
+                - heading "Related Stories" [level=4] [ref=e421]
+                - article [ref=e422]:
+                  - list [ref=e424]:
+                    - listitem [ref=e425]:
+                      - link "Vivo X500, X500 Pro and X500 Pro Max Designs Revealed in Official Images Ahead of September Launch Vivo X500, X500 Pro and X500 Pro Max Designs Revealed in Official Images Ahead of September Launch 10 September 2026" [ref=e426] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/vivo-x500-x500-pro-x500-pro-max-designs-revealed-launch-12027274#pfrom=relatedStories
+                        - img "Vivo X500, X500 Pro and X500 Pro Max Designs Revealed in Official Images Ahead of September Launch" [ref=e428]
+                        - generic [ref=e430]:
+                          - generic [ref=e431]: Vivo X500, X500 Pro and X500 Pro Max Designs Revealed in Official Images Ahead of September Launch
+                          - generic [ref=e432]: 10 September 2026
+                    - listitem [ref=e433]:
+                      - link "Vivo X500 Series Launching September 21 in China With X500, X500 Pro and Pro Max Vivo X500 Series Launching September 21 in China With X500, X500 Pro and Pro Max 8 September 2026" [ref=e434] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-series-launch-date-announced-specifications-features-12016196#pfrom=relatedStories
+                        - img "Vivo X500 Series Launching September 21 in China With X500, X500 Pro and Pro Max" [ref=e436]
+                        - generic [ref=e438]:
+                          - generic [ref=e439]: Vivo X500 Series Launching September 21 in China With X500, X500 Pro and Pro Max
+                          - generic [ref=e440]: 8 September 2026
+                    - listitem [ref=e441]:
+                      - link "Vivo X500 Pro Max With Dimensity 9600 Pro Chip Crosses 4,000 Single-Core Score on Geekbench Vivo X500 Pro Max With Dimensity 9600 Pro Chip Crosses 4,000 Single-Core Score on Geekbench 7 September 2026" [ref=e442] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-chinese-variant-geekbench-listing-specifications-12011697#pfrom=relatedStories
+                        - img "Vivo X500 Pro Max With Dimensity 9600 Pro Chip Crosses 4,000 Single-Core Score on Geekbench" [ref=e444]
+                        - generic [ref=e446]:
+                          - generic [ref=e447]: Vivo X500 Pro Max With Dimensity 9600 Pro Chip Crosses 4,000 Single-Core Score on Geekbench
+                          - generic [ref=e448]: 7 September 2026
+                    - listitem [ref=e449]:
+                      - link "Vivo X500 Pro Max Camera Details Revealed Ahead of Launch, Leak Reveals New Camera Island Vivo X500 Pro Max Camera Details Revealed Ahead of Launch, Leak Reveals New Camera Island 1 September 2026" [ref=e450] [cursor=pointer]:
+                        - /url: https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-camera-sample-expected-design-weibo-leak-11985630#pfrom=relatedStories
+                        - img "Vivo X500 Pro Max Camera Details Revealed Ahead of Launch, Leak Reveals New Camera Island" [ref=e452]
+                        - generic [ref=e454]:
+                          - generic [ref=e455]: Vivo X500 Pro Max Camera Details Revealed Ahead of Launch, Leak Reveals New Camera Island
+                          - generic [ref=e456]: 1 September 2026
+                    - listitem [ref=e457]:
+                      - 'link "Smartphones Launching in September 2026: iPhone 18 Pro Lineup, iPhone Ultra, Poco F9 Series and More Smartphones Launching in September 2026: iPhone 18 Pro Lineup, iPhone Ultra, Poco F9 Series and More 30 August 2026" [ref=e458] [cursor=pointer]':
+                        - /url: https://www.gadgets360.com/mobiles/features/smartphones-launching-in-september-2026-iphone-18-pro-lineup-ultra-poco-f9-series-11967791#pfrom=relatedStories
+                        - 'img "Smartphones Launching in September 2026: iPhone 18 Pro Lineup, iPhone Ultra, Poco F9 Series and More" [ref=e460]'
+                        - generic [ref=e462]:
+                          - generic [ref=e463]: "Smartphones Launching in September 2026: iPhone 18 Pro Lineup, iPhone Ultra, Poco F9 Series and More"
+                          - generic [ref=e464]: 30 August 2026
+      - generic [ref=e467]:
+        - 'link "Tech News : Gadgets 360" [ref=e469] [cursor=pointer]':
+          - /url: https://www.gadgets360.com/
+          - 'img "Tech News : Gadgets 360" [ref=e470]'
+        - generic [ref=e471]: Vivo X500 Pro Max Design, Colourways Revealed Alongside the New Extender Kit
+        - generic [ref=e472]:
+          - list [ref=e473]:
+            - listitem [ref=e474] [cursor=pointer]
+            - listitem [ref=e477] [cursor=pointer]:
+              - link "Share via Facebook" [ref=e478]:
+                - /url: https://www.facebook.com/sharer.php?u=https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339&text=Here%E2%80%99s+How+the+Vivo+X500+Pro+Max+Will+Look%3A+See+Expected+Specs
+            - listitem [ref=e480] [cursor=pointer]:
+              - link "Gadgets360 Twitter Share" [ref=e481]:
+                - /url: https://twitter.com/intent/tweet?url=https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339&text=Here%E2%80%99s+How+the+Vivo+X500+Pro+Max+Will+Look%3A+See+Expected+Specs
+                - img "Gadgets360 Twitter Share" [ref=e482]
+            - listitem [ref=e483] [cursor=pointer]
+            - listitem [ref=e486] [cursor=pointer]:
+              - link "Share via Email" [ref=e487]:
+                - /url: "mailto:?Subject=Here’s How the Vivo X500 Pro Max Will Look: See Expected Specs&body=https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339"
+            - listitem [ref=e489] [cursor=pointer]:
+              - link "Share via Reddit" [ref=e490]:
+                - /url: https://www.reddit.com/r/technology/submit?url=https://www.gadgets360.com/mobiles/news/vivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339
+          - generic [ref=e492]: Comment
+    - generic [ref=e494]:
+      - paragraph [ref=e496]: Advertisement
+      - iframe [ref=e499]:
+        - generic [ref=f24e2] [cursor=pointer]:
+          - img [ref=f24e3]
+          - img [ref=f24e4]
+      - generic [ref=e501]:
+        - link "Trending Products »" [ref=e504] [cursor=pointer]:
+          - /url: https://pricee.com/api/redirect/t.php?itemid=deal-4798&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user
+          - img [ref=e505]
+          - text: Trending Products »
+        - generic [ref=e508]:
+          - textbox [ref=e509]
+          - generic [ref=e510]:
+            - text: Search for
+            - generic [ref=e511]: HP 1
+        - list [ref=e513]:
+          - listitem [ref=e514]:
+            - generic [ref=e515]:
+              - link "Vivo Y51 Pro 5G (8GB RAM, 256GB) - Festive Red" [ref=e517] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqgm7wrj&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=1&clicked_on=2
+              - link "₹30,999" [ref=e519] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqgm7wrj&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=1&clicked_on=3
+                - generic [ref=e520]: ₹
+                - text: 30,999
+              - generic [ref=e521]:
+                - link "Amazon" [ref=e522] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqgm7wrj&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=1&clicked_on=7
+                  - img "Amazon" [ref=e523]
+                - link "Buy Now" [ref=e524] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqgm7wrj&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=1&clicked_on=7
+            - link "Vivo Y51 Pro 5G (8GB RAM, 256GB) - Festive Red" [ref=e526] [cursor=pointer]:
+              - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqgm7wrj&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=1&clicked_on=1
+              - img "Vivo Y51 Pro 5G (8GB RAM, 256GB) - Festive Red" [ref=e527]
+          - listitem [ref=e528]:
+            - generic [ref=e529]:
+              - link "Vivo V70 (8GB RAM, 256GB) - Lemon Yellow" [ref=e531] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0ghqvh9b7&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=2&clicked_on=2
+              - link "₹52,000" [ref=e533] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0ghqvh9b7&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=2&clicked_on=3
+                - generic [ref=e534]: ₹
+                - text: 52,000
+              - generic [ref=e535]:
+                - link "Amazon" [ref=e536] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0ghqvh9b7&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=2&clicked_on=7
+                  - img "Amazon" [ref=e537]
+                - link "Buy Now" [ref=e538] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0ghqvh9b7&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=2&clicked_on=7
+            - link "Vivo V70 (8GB RAM, 256GB) - Lemon Yellow" [ref=e540] [cursor=pointer]:
+              - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0ghqvh9b7&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=2&clicked_on=1
+              - img "Vivo V70 (8GB RAM, 256GB) - Lemon Yellow" [ref=e541]
+          - listitem [ref=e542]:
+            - generic [ref=e543]:
+              - link "Vivo S2 (8GB RAM, 128GB) - Silk White" [ref=e545] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h99ss8b2&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=3&clicked_on=2
+              - link "₹39,999" [ref=e547] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h99ss8b2&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=3&clicked_on=3
+                - generic [ref=e548]: ₹
+                - text: 39,999
+              - generic [ref=e549]:
+                - link "Amazon" [ref=e550] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h99ss8b2&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=3&clicked_on=7
+                  - img "Amazon" [ref=e551]
+                - link "Buy Now" [ref=e552] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h99ss8b2&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=3&clicked_on=7
+            - link "Vivo S2 (8GB RAM, 128GB) - Silk White" [ref=e554] [cursor=pointer]:
+              - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h99ss8b2&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=3&clicked_on=1
+              - img "Vivo S2 (8GB RAM, 128GB) - Silk White" [ref=e555]
+          - listitem [ref=e556]:
+            - generic [ref=e557]:
+              - link "Vivo Y51 Pro 5G (8GB RAM, 128GB) - Festive Red" [ref=e559] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqghztrp&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=4&clicked_on=2
+              - link "₹32,995" [ref=e561] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqghztrp&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=4&clicked_on=3
+                - generic [ref=e562]: ₹
+                - text: 32,995
+              - generic [ref=e563]:
+                - link "Amazon" [ref=e564] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqghztrp&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=4&clicked_on=7
+                  - img "Amazon" [ref=e565]
+                - link "Buy Now" [ref=e566] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqghztrp&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=4&clicked_on=7
+            - link "Vivo Y51 Pro 5G (8GB RAM, 128GB) - Festive Red" [ref=e568] [cursor=pointer]:
+              - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0gqghztrp&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=4&clicked_on=1
+              - img "Vivo Y51 Pro 5G (8GB RAM, 128GB) - Festive Red" [ref=e569]
+          - listitem [ref=e570]:
+            - generic [ref=e571]:
+              - link "Vivo X300 FE (8GB RAM, 256GB) - Lilac Purple" [ref=e573] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h9kykhc3&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=5&clicked_on=2
+              - link "₹83,490" [ref=e575] [cursor=pointer]:
+                - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h9kykhc3&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=5&clicked_on=3
+                - generic [ref=e576]: ₹
+                - text: 83,490
+              - generic [ref=e577]:
+                - link "Amazon" [ref=e578] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h9kykhc3&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=5&clicked_on=7
+                  - img "Amazon" [ref=e579]
+                - link "Buy Now" [ref=e580] [cursor=pointer]:
+                  - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h9kykhc3&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=5&clicked_on=7
+            - link "Vivo X300 FE (8GB RAM, 256GB) - Lilac Purple" [ref=e582] [cursor=pointer]:
+              - /url: https://pricee.com/api/redirect/t.php?itemid=2-b0h9kykhc3&platform=1&utm_source=RHS&origin_url=https%3A%2F%2Fwww.gadgets360.com%2Fmobiles%2Fnews%2Fvivo-x500-pro-max-design-revealed-extender-kit-specifications-features-12022339%3Futm_source%3DApple_User%26utm_medium%3DApple_User%26utm_campaign%3DApple_User%26utm_content%3DApple_User%26utm_term%3DUser%26utm_id%3DUser&pgtyp=story&pgcat=mobiles&campaign=apple_user&pos=5&clicked_on=1
+              - img "Vivo X300 FE (8GB RAM, 256GB) - Lilac Purple" [ref=e583]
+        - link "Best Deals of the Day »" [ref=e585] [cursor=pointer]:
+          - /url: https://pricee.com/api/redirect/t.php?itemid=2-dealoftheday&utm_source=KP-DEALS
+      - generic [ref=e586]:
+        - link "Featured" [ref=e588] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/sponsored#pfrom=brandStories_featured
+          - text: Featured
+        - list [ref=e589]:
+          - listitem [ref=e590]:
+            - 'link "How Samsung Made Folding Phones Feel Normal: Eight Generations of the Galaxy Fold" [ref=e591] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/mobiles/sponsored/how-samsung-made-folding-phones-feel-normal-eight-generations-of-the-galaxy-fold-12032002#pfrom=brandStories_featured
+              - 'img "How Samsung Made Folding Phones Feel Normal: Eight Generations of the Galaxy Fold" [ref=e592]'
+            - 'link "How Samsung Made Folding Phones Feel Normal: Eight Generations of the Galaxy Fold" [ref=e594] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/mobiles/sponsored/how-samsung-made-folding-phones-feel-normal-eight-generations-of-the-galaxy-fold-12032002#pfrom=brandStories_featured
+          - listitem [ref=e595]:
+            - 'link "Samsung Galaxy A Series Festival Offer Guide: The Right Time to Buy During India''s Festive" [ref=e596] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/brand-story/sponsored/samsung-galaxy-a-series-festival-offer-guide-the-right-time-to-buy-during-indias-festive-season-11967543#pfrom=brandStories_featured
+              - 'img "Samsung Galaxy A Series Festival Offer Guide: The Right Time to Buy During India''s Festive" [ref=e597]'
+            - 'link "Samsung Galaxy A Series Festival Offer Guide: The Right Time to Buy During India''s Festive" [ref=e599] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/brand-story/sponsored/samsung-galaxy-a-series-festival-offer-guide-the-right-time-to-buy-during-indias-festive-season-11967543#pfrom=brandStories_featured
+          - listitem [ref=e600]:
+            - link "New Galaxy Z Fold8 and Fold8 Ultra Show What Seven Generations of Foldable Experience Look" [ref=e601] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/mobiles/sponsored/new-galaxy-z-fold8-and-fold8-ultra-show-what-seven-generations-of-foldable-experience-looks-like-11848960#pfrom=brandStories_featured
+              - img "New Galaxy Z Fold8 and Fold8 Ultra Show What Seven Generations of Foldable Experience Look" [ref=e602]
+            - link "New Galaxy Z Fold8 and Fold8 Ultra Show What Seven Generations of Foldable Experience Look" [ref=e604] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/mobiles/sponsored/new-galaxy-z-fold8-and-fold8-ultra-show-what-seven-generations-of-foldable-experience-looks-like-11848960#pfrom=brandStories_featured
+      - generic [ref=e606]:
+        - textbox "Enter email for our newsletter" [ref=e607]
+        - button "Subscribe" [ref=e608] [cursor=pointer]
+      - generic [ref=e609]:
+        - generic [ref=e610]: Follow Us
+        - list [ref=e611]:
+          - listitem [ref=e612]:
+            - link "Facebook" [ref=e613] [cursor=pointer]:
+              - /url: https://www.facebook.com/Gadgets360
+              - img "Gadgets360 Facebook Share" [ref=e614]
+          - listitem [ref=e615]:
+            - link "Twitter" [ref=e616] [cursor=pointer]:
+              - /url: https://twitter.com/Gadgets360
+              - img "Gadgets360 Twitter Share" [ref=e617]
+          - listitem [ref=e618]:
+            - link "Youtube" [ref=e619] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCx5e1u7BX0aKwEj3sdYXdXg?sub_confirmation=1
+              - img "Gadgets360 Youtube Share" [ref=e620]
+          - listitem [ref=e621]:
+            - link "Instagram" [ref=e622] [cursor=pointer]:
+              - /url: https://www.instagram.com/gadgets.360/?hl=en
+              - img "Gadgets360 Instagram Share" [ref=e623]
+          - listitem [ref=e624]:
+            - link "Gadgets360 Whatsapp Channel" [ref=e625] [cursor=pointer]:
+              - /url: https://whatsapp.com/channel/0029VaB3o5hHltY9SJbXg335
+              - img "Gadgets360 Whatsapp Channel" [ref=e626]
+          - listitem [ref=e627]:
+            - link "Google News" [ref=e628] [cursor=pointer]:
+              - /url: https://news.google.com/publications/CAAqBwgKMILm3AowtoHPAQ
+              - img "Gadgets360 Google News" [ref=e629]
+      - generic [ref=e630]:
+        - link "Latest Videos" [ref=e633] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/videos
+        - list [ref=e635]:
+          - listitem [ref=e636]:
+            - 'link "Samsung Galaxy Watch Ultra 2 Review: Is This the Best Android Smartwatch? 05:20 Samsung Galaxy Watch Ultra 2 Review: Is This the Best Android Smartwatch?" [ref=e637] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/videos/samsung-galaxy-watch-ultra-2-review-is-this-the-best-android-smartwatch-1154433
+              - generic [ref=e638]:
+                - 'img "Samsung Galaxy Watch Ultra 2 Review: Is This the Best Android Smartwatch?" [ref=e639]'
+                - paragraph [ref=e640]:
+                  - generic [ref=e642]: 05:20
+              - generic [ref=e643]: "Samsung Galaxy Watch Ultra 2 Review: Is This the Best Android Smartwatch?"
+          - listitem [ref=e644]:
+            - 'link "Samsung Galaxy Z Fold 8 Review: Is This the Best Foldable Phone? 07:01 Samsung Galaxy Z Fold 8 Review: Is This the Best Foldable Phone?" [ref=e645] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/videos/samsung-galaxy-z-fold-8-review-is-this-the-best-foldable-phone-1154224
+              - generic [ref=e646]:
+                - 'img "Samsung Galaxy Z Fold 8 Review: Is This the Best Foldable Phone?" [ref=e647]'
+                - paragraph [ref=e648]:
+                  - generic [ref=e650]: 07:01
+              - generic [ref=e651]: "Samsung Galaxy Z Fold 8 Review: Is This the Best Foldable Phone?"
+          - listitem [ref=e652]:
+            - 'link "Samsung Galaxy Z Fold8 Ultra Review: Cameras, Battery, Performance Tested 06:39 Samsung Galaxy Z Fold8 Ultra Review: Cameras, Battery, Performance Tested" [ref=e653] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/videos/samsung-galaxy-z-fold8-ultra-review-cameras-battery-performance-tested-1141872
+              - generic [ref=e654]:
+                - 'img "Samsung Galaxy Z Fold8 Ultra Review: Cameras, Battery, Performance Tested" [ref=e655]'
+                - paragraph [ref=e656]:
+                  - generic [ref=e658]: 06:39
+              - generic [ref=e659]: "Samsung Galaxy Z Fold8 Ultra Review: Cameras, Battery, Performance Tested"
+          - listitem [ref=e660]:
+            - 'link "[Sponsored] JBL Live 780NC: Great Sound, Perfect Comfort, Smart ANC & 80-Hour Battery 04:33 [Sponsored] JBL Live 780NC: Great Sound, Perfect Comfort, Smart ANC & 80-Hour Battery" [ref=e661] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/videos/sponsored-jbl-live-780nc-great-sound-perfect-comfort-smart-anc-80-hour-battery-1140822
+              - generic [ref=e662]:
+                - 'img "[Sponsored] JBL Live 780NC: Great Sound, Perfect Comfort, Smart ANC & 80-Hour Battery" [ref=e663]'
+                - paragraph [ref=e664]:
+                  - generic [ref=e666]: 04:33
+              - generic [ref=e667]: "[Sponsored] JBL Live 780NC: Great Sound, Perfect Comfort, Smart ANC & 80-Hour Battery"
+          - listitem [ref=e668]:
+            - 'link "[Partner Content] OPPO Reno16 Series Deep Dive: Built for Creators? 12:04 [Partner Content] OPPO Reno16 Series Deep Dive: Built for Creators?" [ref=e669] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/videos/partner-content-oppo-reno16-series-deep-dive-built-for-creators-1139772
+              - generic [ref=e670]:
+                - 'img "[Partner Content] OPPO Reno16 Series Deep Dive: Built for Creators?" [ref=e671]'
+                - paragraph [ref=e672]:
+                  - generic [ref=e674]: 12:04
+              - generic [ref=e675]: "[Partner Content] OPPO Reno16 Series Deep Dive: Built for Creators?"
+        - link "More Videos" [ref=e677] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/videos
+          - text: More Videos
+      - generic [ref=e679]:
+        - link "Tech News in Hindi" [ref=e682] [cursor=pointer]:
+          - /url: https://hindi.gadgets360.com/
+          - text: Tech News in Hindi
+        - list [ref=e685]:
+          - listitem [ref=e686]:
+            - link "iPhone Duo के लिए ₹3 लाख का बजट नहीं है? ये 4 सस्ते फोल्डेबल फोन देखिए iPhone Duo के लिए ₹3 लाख का बजट नहीं है? ये 4 सस्ते फोल्डेबल फोन देखिए" [ref=e687] [cursor=pointer]:
+              - /url: https://hindi.gadgets360.com/mobiles/cheapest-foldable-phones-in-india-2026-iphone-duo-budget-alternatives-tecno-motorola-samsung-flip-more-features-12031624#pfrom=topstory
+              - img "iPhone Duo के लिए ₹3 लाख का बजट नहीं है? ये 4 सस्ते फोल्डेबल फोन देखिए" [ref=e689]
+              - generic [ref=e690]: iPhone Duo के लिए ₹3 लाख का बजट नहीं है? ये 4 सस्ते फोल्डेबल फोन देखिए
+          - listitem [ref=e691]:
+            - link "सोशल मीडिया में छाया 80s AI Photo Trend, आप भी आजमाएं ये 5 Prompts सोशल मीडिया में छाया 80s AI Photo Trend, आप भी आजमाएं ये 5 Prompts" [ref=e692] [cursor=pointer]:
+              - /url: https://hindi.gadgets360.com/ai/80s-ai-photo-trend-chatgpt-prompts-create-retro-bollywood-hero-heroine-gamily-college-photos-for-free-features-12030235#pfrom=topstory
+              - img "सोशल मीडिया में छाया 80s AI Photo Trend, आप भी आजमाएं ये 5 Prompts" [ref=e694]
+              - generic [ref=e695]: सोशल मीडिया में छाया 80s AI Photo Trend, आप भी आजमाएं ये 5 Prompts
+          - listitem [ref=e696]:
+            - link "Motorola के 7000mAh बैटरी वाले फोन पर ₹4,500 तक की बचत Motorola के 7000mAh बैटरी वाले फोन पर ₹4,500 तक की बचत" [ref=e697] [cursor=pointer]:
+              - /url: https://hindi.gadgets360.com/mobiles/motorola-edge-70-fusion-deal-rs-4500-discount-offer-7000mah-battery-phones-in-india-2026-specifications-availability-news-12031375#pfrom=topstory
+              - img "Motorola के 7000mAh बैटरी वाले फोन पर ₹4,500 तक की बचत" [ref=e699]
+              - generic [ref=e700]: Motorola के 7000mAh बैटरी वाले फोन पर ₹4,500 तक की बचत
+          - listitem [ref=e701]:
+            - link "Vivo X Fold 6 के इंटरनेशनल मार्केट में लॉन्च की तैयारी, Geekbench पर हुई लिस्टिंग Vivo X Fold 6 के इंटरनेशनल मार्केट में लॉन्च की तैयारी, Geekbench पर हुई लिस्टिंग" [ref=e702] [cursor=pointer]:
+              - /url: https://hindi.gadgets360.com/mobiles/vivo-x-fold-6-to-soon-launch-in-international-market-listed-on-geekbench-samsung-news-12038709#pfrom=topstory
+              - img "Vivo X Fold 6 के इंटरनेशनल मार्केट में लॉन्च की तैयारी, Geekbench पर हुई लिस्टिंग" [ref=e704]
+              - generic [ref=e705]: Vivo X Fold 6 के इंटरनेशनल मार्केट में लॉन्च की तैयारी, Geekbench पर हुई लिस्टिंग
+          - listitem [ref=e706]:
+            - link "Mivi One 5G सस्ता फोन भारत में आएगा तीन रंगों में, Android 16 सपोर्ट, 24 सितंबर को है लॉन्च Mivi One 5G सस्ता फोन भारत में आएगा तीन रंगों में, Android 16 सपोर्ट, 24 सितंबर को है लॉन्च" [ref=e707] [cursor=pointer]:
+              - /url: https://hindi.gadgets360.com/mobiles/mivi-one-5g-budget-5g-phone-launch-24-september-india-features-three-colours-vivo-oppo-xiaomi-news-12035865#pfrom=topstory
+              - img "Mivi One 5G सस्ता फोन भारत में आएगा तीन रंगों में, Android 16 सपोर्ट, 24 सितंबर को है लॉन्च" [ref=e709]
+              - generic [ref=e710]: Mivi One 5G सस्ता फोन भारत में आएगा तीन रंगों में, Android 16 सपोर्ट, 24 सितंबर को है लॉन्च
+        - link "More Technology News in Hindi" [ref=e712] [cursor=pointer]:
+          - /url: https://hindi.gadgets360.com/news
+          - text: More Technology News in Hindi
+      - paragraph [ref=e715]: Advertisement
+  - generic [ref=e716]:
+    - generic [ref=e717]:
+      - generic [ref=e718]:
+        - generic [ref=e719]:
+          - generic [ref=e720]: Popular on Gadgets
+          - list [ref=e721]:
+            - listitem [ref=e722]:
+              - link "Samsung Galaxy S26 Ultra" [ref=e723] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/samsung-galaxy-s26-ultra-price-in-india-135780#pfrom=topstory
+            - listitem [ref=e724]:
+              - link "Motorola Razr Fold" [ref=e725] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/motorola-razr-fold-price-in-india-135807#pfrom=topstory
+            - listitem [ref=e726]:
+              - link "ChatGPT" [ref=e727] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/tags/chatgpt#pfrom=topstory
+            - listitem [ref=e728]:
+              - link "OPPO Find N6" [ref=e729] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/oppo-find-n6-price-in-india-135934#pfrom=topstory
+            - listitem [ref=e730]:
+              - link "Mobiles Under Rs. 40,000" [ref=e731] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/guide/best-mobiles-in-india-under-40000-april-2026-11355218#pfrom=topstory
+            - listitem [ref=e732]:
+              - link "Vivo X300 Ultra" [ref=e733] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/vivo-x300-ultra-price-in-india-136017#pfrom=topstory
+            - listitem [ref=e734]:
+              - link "Asus Zenbook S14" [ref=e735] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/asus-zenbook-s14-price-in-india-136148#pfrom=topstory
+            - listitem [ref=e736]:
+              - link "iQOO 15" [ref=e737] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/iqoo-15-price-in-india-134716#pfrom=topstory
+            - listitem [ref=e738]:
+              - link "Vivo X300 Pro" [ref=e739] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/vivo-x300-pro-price-in-india-134647#pfrom=topstory
+            - listitem [ref=e740]:
+              - link "Lenovo Yoga Slim 7i Aura Edition" [ref=e741] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/lenovo-yoga-slim-7i-aura-edition-price-in-india-128169#pfrom=topstory
+            - listitem [ref=e742]:
+              - link "iQOO 15R" [ref=e743] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/iqoo-15r-price-in-india-135753#pfrom=topstory
+            - listitem [ref=e744]:
+              - link "Vivo X Fold 5" [ref=e745] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/vivo-x-fold-5-price-in-india-133304#pfrom=topstory
+            - listitem [ref=e746]:
+              - link "Sony PlayStation 5" [ref=e747] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/sony-playstation-5-94914#pfrom=topstory
+            - listitem [ref=e748]:
+              - link "HP OmniPad 12" [ref=e749] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/hp-omnipad-12-price-in-india-136428#pfrom=topstory
+            - listitem [ref=e750]:
+              - link "OnePlus Nord CE 6 Lite" [ref=e751] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/oneplus-nord-ce-6-lite-price-in-india-136397#pfrom=topstory
+            - listitem [ref=e752]:
+              - link "OnePlus Pad 4" [ref=e753] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/oneplus-pad-4-price-in-india-136318#pfrom=topstory
+            - listitem [ref=e754]:
+              - link "OPPO F33 Pro 5G" [ref=e755] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/oppo-f33-pro-5g-price-in-india-136151#pfrom=topstory
+            - listitem [ref=e756]:
+              - link "Cryptocurrency" [ref=e757] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/cryptocurrency#pfrom=topstory
+            - listitem [ref=e758]:
+              - link "HP OmniBook Ultra 14 (2026)" [ref=e759] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/hp-omnibook-ultra-14-snapdragon-2026-price-in-india-136426#pfrom=topstory
+            - listitem [ref=e760]:
+              - link "iPhone 17" [ref=e761] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/iphone-17-price-in-india-134371#pfrom=topstory
+            - listitem [ref=e762]:
+              - link "Eureka Forbes AP 355 Room Air Purifier" [ref=e763] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/eureka-forbes-ap-355-room-air-purifier-price-in-india-123488#pfrom=topstory
+            - listitem [ref=e764]:
+              - link "Latest Mobile Phones" [ref=e765] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/phone-finder
+            - listitem [ref=e766]:
+              - link "Compare Phones" [ref=e767] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/compare-best-phones
+        - generic [ref=e768]:
+          - generic [ref=e769]: Latest Gadgets
+          - list [ref=e770]:
+            - listitem [ref=e771]:
+              - link "iPhone Duo" [ref=e772] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/iphone-duo-price-in-india-137458
+            - listitem [ref=e773]:
+              - link "OPPO A7 Pro" [ref=e774] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/oppo-a7-pro-price-in-india-137452
+            - listitem [ref=e775]:
+              - link "Huawei Mate XT 2 Ultimate Design" [ref=e776] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/huawei-mate-xt-2-ultimate-design-price-in-india-137440
+            - listitem [ref=e777]:
+              - link "Realme 16 Pro Harry Potter Edition" [ref=e778] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/realme-16-pro-harry-potter-edition-price-in-india-137438
+            - listitem [ref=e779]:
+              - link "Samsung Galaxy A07s" [ref=e780] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/samsung-galaxy-a07s-price-in-india-137437
+            - listitem [ref=e781]:
+              - link "Huawei Pura X View" [ref=e782] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/pura-x-view-price-in-india-137434
+            - listitem [ref=e783]:
+              - link "Tecno Camon Slim 5G" [ref=e784] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/tecno-camon-slim-5g-price-in-india-137425
+            - listitem [ref=e785]:
+              - link "iQOO Z11xa" [ref=e786] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/iqoo-z11xa-price-in-india-137424
+            - listitem [ref=e787]:
+              - link "Acer Aspire G 3D 16" [ref=e788] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/acer-aspire-g-3d-16-price-in-india-137421
+            - listitem [ref=e789]:
+              - link "Acer Swift Air 16 (2026)" [ref=e790] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/acer-swift-air-16-2026-price-in-india-137420
+            - listitem [ref=e791]:
+              - link "Infinix Xpad 30 Pro" [ref=e792] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/infinix-xpad-30-pro-price-in-india-137451
+            - listitem [ref=e793]:
+              - link "Lenovo Yoga Tab Gen 2" [ref=e794] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/lenovo-yoga-tab-gen-2-price-in-india-137413
+            - listitem [ref=e795]:
+              - link "Apple Watch Ultra 4" [ref=e796] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/apple-watch-ultra-4-price-in-india-137467
+            - listitem [ref=e797]:
+              - link "Apple Watch Series 12" [ref=e798] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/apple-watch-series-12-price-in-india-137466
+            - listitem [ref=e799]:
+              - link "Haier M70 Mini LED 65-inch" [ref=e800] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/haier-mini-led-m70-65-inch-price-in-india-137339
+            - listitem [ref=e801]:
+              - link "Xiaomi TV FX Mini LED 65" [ref=e802] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/xiaomi-tv-fx-mini-led-65-price-in-india-137300
+            - listitem [ref=e803]:
+              - link "Acer Predator Atlas 8" [ref=e804] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/acer-predator-atlas-8-price-in-india-136610
+            - listitem [ref=e805]:
+              - link "Asus ROG Ally" [ref=e806] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/asus-rog-ally-price-in-india-131775
+            - listitem [ref=e807]:
+              - link "Blue Star 1.5 Ton 5 Star Inverter Split AC (IE518ZNURS)" [ref=e808] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/blue-star-1-5-ton-5-star-inverter-split-ac-ie518znurs-price-in-india-136584
+            - listitem [ref=e809]:
+              - link "Blue Star 2 Ton 3 Star Inverter Window AC (WIE324L)" [ref=e810] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/blue-star-2-ton-3-star-inverter-window-ac-wie324l-price-in-india-136583
+        - generic [ref=e811]:
+          - generic [ref=e812]: Popular Mobile Brands
+          - list [ref=e813]:
+            - listitem [ref=e814]:
+              - link "Ai+" [ref=e815] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/ai-plus-phones
+            - listitem [ref=e816]:
+              - link "Apple" [ref=e817] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/apple-phones
+            - listitem [ref=e818]:
+              - link "Google" [ref=e819] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/google-phones
+            - listitem [ref=e820]:
+              - link "HMD" [ref=e821] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/hmd-phones
+            - listitem [ref=e822]:
+              - link "Honor" [ref=e823] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/honor-phones
+            - listitem [ref=e824]:
+              - link "Huawei" [ref=e825] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/huawei-phones
+            - listitem [ref=e826]:
+              - link "Infinix" [ref=e827] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/infinix-phones
+            - listitem [ref=e828]:
+              - link "iQOO" [ref=e829] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/iqoo-phones
+            - listitem [ref=e830]:
+              - link "Itel" [ref=e831] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/itel-phones
+            - listitem [ref=e832]:
+              - link "Lava" [ref=e833] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/lava-phones
+            - listitem [ref=e834]:
+              - link "Lenovo" [ref=e835] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/lenovo-phones
+            - listitem [ref=e836]:
+              - link "Motorola" [ref=e837] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/motorola-phones
+            - listitem [ref=e838]:
+              - link "Nothing" [ref=e839] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/nothing-phones
+            - listitem [ref=e840]:
+              - link "Nubia" [ref=e841] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/nubia-phones
+            - listitem [ref=e842]:
+              - link "OnePlus" [ref=e843] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/oneplus-phones
+            - listitem [ref=e844]:
+              - link "OPPO" [ref=e845] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/oppo-phones
+            - listitem [ref=e846]:
+              - link "Philips" [ref=e847] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/philips-phones
+            - listitem [ref=e848]:
+              - link "Poco" [ref=e849] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/poco-phones
+            - listitem [ref=e850]:
+              - link "Realme" [ref=e851] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/realme-phones
+            - listitem [ref=e852]:
+              - link "Redmi" [ref=e853] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/redmi-phones
+            - listitem [ref=e854]:
+              - link "Samsung" [ref=e855] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/samsung-phones
+            - listitem [ref=e856]:
+              - link "Sharp" [ref=e857] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/sharp-phones
+            - listitem [ref=e858]:
+              - link "Sony" [ref=e859] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/sony-phones
+            - listitem [ref=e860]:
+              - link "TCL" [ref=e861] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/tcl-phones
+            - listitem [ref=e862]:
+              - link "Tecno" [ref=e863] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/tecno-phones
+            - listitem [ref=e864]:
+              - link "Xiaomi" [ref=e865] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/mobiles/xiaomi-phones
+      - generic [ref=e866]:
+        - link "#Trending Stories" [ref=e868] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/trends
+        - list [ref=e870]:
+          - listitem [ref=e871]:
+            - 'link "Best Compact Smartphones in India: iPhone 17, Google Pixel 11 and More" [ref=e872] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/mobiles/features/best-compact-smartphones-in-india-iphone-17-google-pixel-11-vivo-x300-fe-and-more-12018197
+      - generic [ref=e875]:
+        - link "#Latest Stories" [ref=e877] [cursor=pointer]:
+          - /url: https://www.gadgets360.com/latest
+        - list [ref=e879]:
+          - listitem [ref=e880]:
+            - link "Japan Digital Agency Reports Potential Leak of 246,000 Records After Cyberattack" [ref=e881] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/cryptocurrency/news/japan-digital-agency-reports-potential-leak-of-246000-records-after-cyberattack-crypto-scams-hacks-data-breach-12034550
+          - listitem [ref=e882]:
+            - link "Samsung Galaxy SmartTag 3 Design, Colourways and Price Leaked Online" [ref=e883] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/smart-home/news/samsung-galaxy-smarttag-3-design-expected-colour-options-leak-price-report-12034272
+          - listitem [ref=e884]:
+            - link "Denmark Central Bank Flags Risks as Stablecoin Market Expands" [ref=e885] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/cryptocurrency/news/denmark-central-bank-flags-risks-as-stablecoin-market-expands-crypto-adoption-crypto-markets-mica-eurr-12034092
+          - listitem [ref=e886]:
+            - 'link "Google Makes It Easier to Switch Password Managers on Android: How to Transfer Passwords and Passkeys" [ref=e887] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/apps/news/how-to-transfer-passwords-and-passkeys-between-password-managers-on-android-12034036
+          - listitem [ref=e888]:
+            - link "Instagram Lets Users Add Tagged Posts to Their Main Profile Grid" [ref=e889] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/apps/news/instagram-rolling-out-out-new-option-to-add-tagged-posts-to-profile-grid-12033425
+          - listitem [ref=e890]:
+            - link "BGMI 4.6 Update Set to Arrive on September 16 With Supernatural Midnight Hunters Theme Mode" [ref=e891] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/games/news/krafton-india-bgmi-4-6-update-date-midnight-hunters-theme-mode-12033410
+          - listitem [ref=e892]:
+            - link "India Adopts Digital Rupee for Bond Transaction Settlements" [ref=e893] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/cryptocurrency/news/india-adopts-digital-rupee-for-bond-transaction-settlements-crypto-adoption-in-india-tokenisation-of-bonds-rwa-12033506
+          - listitem [ref=e894]:
+            - link "iQOO 16 Design, Colourway Revealed as Firm Confirms Major Camera Upgrade" [ref=e895] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/mobiles/news/iqoo-16-design-camera-zoom-revealed-specifications-features-12033317
+          - listitem [ref=e896]:
+            - 'link "AMD Ryzen 7500 and Ryzen 5 5500F Desktop Processors Launched: Specifications, Features" [ref=e897] [cursor=pointer]':
+              - /url: https://www.gadgets360.com/laptops/news/amd-ryzen-5-7500-5-5500f-desktop-processors-launch-specifications-features-12033187
+          - listitem [ref=e898]:
+            - link "Snapdragon 8 Elite Extreme Gen 6 Outperforms MediaTek’s Upcoming Flagship Smartphone Chipset" [ref=e899] [cursor=pointer]:
+              - /url: https://www.gadgets360.com/mobiles/news/snapdragon-8-elite-extreme-gen-6-outperforms-mediatek-dimensity-9600-pro-chipset-benchmark-performance-12033126
+    - generic [ref=e903]:
+      - link "Technology News" [ref=e905] [cursor=pointer]:
+        - /url: https://www.gadgets360.com/
+        - img "Technology News" [ref=e906]
+      - list [ref=e907]:
+        - listitem [ref=e908]:
+          - link "About Us" [ref=e909] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/about-us
+        - listitem [ref=e910]:
+          - link "Sitemaps" [ref=e911] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/sitemap
+        - listitem [ref=e912]:
+          - link "Feedback" [ref=e913] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/feedback
+        - listitem [ref=e914]:
+          - link "Archives" [ref=e915] [cursor=pointer]:
+            - /url: https://archives.ndtv.com
+        - listitem [ref=e916]:
+          - link "Contact Us" [ref=e917] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/feedback
+        - listitem [ref=e918]:
+          - link "RSS" [ref=e919] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/rss
+        - listitem [ref=e920]:
+          - link "Advertise" [ref=e921] [cursor=pointer]:
+            - /url: https://www.ndtv.com/convergence/ndtv/advertise/ndtv_leaderboard.aspx#pfrom=home-footer2015
+        - listitem [ref=e922]:
+          - link "Career" [ref=e923] [cursor=pointer]:
+            - /url: https://www.ndtv.com/careers
+        - listitem [ref=e924]:
+          - link "Privacy Policy" [ref=e925] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/privacy-policy
+        - listitem [ref=e926]:
+          - link "Ethics" [ref=e927] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/ethics
+        - listitem [ref=e928]:
+          - link "Editorial Policy" [ref=e929] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/editorial-policy
+        - listitem [ref=e930]:
+          - link "Terms & Conditions" [ref=e931] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/terms
+        - listitem [ref=e932]:
+          - link "Complaint Redressal" [ref=e933] [cursor=pointer]:
+            - /url: https://www.gadgets360.com/feedback
+      - generic [ref=e934]:
+        - generic [ref=e935]:
+          - generic [ref=e936]: Gadgets 360 is available in
+          - list [ref=e937]:
+            - listitem [ref=e938]:
+              - link "English" [ref=e939] [cursor=pointer]:
+                - /url: https://www.gadgets360.com
+            - listitem [ref=e940]:
+              - link "Hindi" [ref=e941] [cursor=pointer]:
+                - /url: https://hindi.gadgets360.com/
+            - listitem [ref=e942]:
+              - link "বাংলা" [ref=e943] [cursor=pointer]:
+                - /url: https://bengali.gadgets360.com/
+            - listitem [ref=e944]:
+              - link "தமிழ்" [ref=e945] [cursor=pointer]:
+                - /url: https://tamil.gadgets360.com/
+            - listitem [ref=e946]:
+              - link "తెలుగు" [ref=e947] [cursor=pointer]:
+                - /url: https://telugu.gadgets360.com/
+            - listitem [ref=e948]:
+              - link "मराठी" [ref=e949] [cursor=pointer]:
+                - /url: https://marathi.gadgets360.com/
+            - listitem [ref=e950]:
+              - link "ગુજરાતી" [ref=e951] [cursor=pointer]:
+                - /url: https://gujarati.gadgets360.com/
+            - listitem [ref=e952]:
+              - link "മലയാളം" [ref=e953] [cursor=pointer]:
+                - /url: https://malayalam.gadgets360.com/
+            - listitem [ref=e954]:
+              - link "Deutsch" [ref=e955] [cursor=pointer]:
+                - /url: https://www.gadgets360.de/
+            - listitem [ref=e956]:
+              - link "Française" [ref=e957] [cursor=pointer]:
+                - /url: https://www.gadgets360.fr/
+        - generic [ref=e958]:
+          - generic [ref=e959]: Follow Us
+          - list [ref=e960]:
+            - listitem [ref=e961]:
+              - link "Facebook" [ref=e962] [cursor=pointer]:
+                - /url: https://www.facebook.com/Gadgets360
+            - listitem [ref=e963]:
+              - link "Gadgets360 Twitter Share Twitter" [ref=e964] [cursor=pointer]:
+                - /url: https://twitter.com/Gadgets360
+                - img "Gadgets360 Twitter Share" [ref=e965]
+                - generic [ref=e966]: Twitter
+            - listitem [ref=e967]:
+              - link "Youtube" [ref=e968] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCx5e1u7BX0aKwEj3sdYXdXg?sub_confirmation=1
+            - listitem [ref=e969]:
+              - link "Gadgets360 Instagram Share Instagram" [ref=e970] [cursor=pointer]:
+                - /url: https://www.instagram.com/gadgets.360/?hl=en
+                - img "Gadgets360 Instagram Share" [ref=e971]
+                - generic [ref=e972]: Instagram
+            - listitem [ref=e973]:
+              - link "WhatsApp" [ref=e974] [cursor=pointer]:
+                - /url: https://whatsapp.com/channel/0029VaB3o5hHltY9SJbXg335
+            - listitem [ref=e975]:
+              - link "Rss" [ref=e976] [cursor=pointer]:
+                - /url: https://www.gadgets360.com/rss
+      - generic [ref=e977]:
+        - generic [ref=e978]: Download Our Apps
+        - link "App Store" [ref=e979] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.ndtv.gadgets
+          - img "App Store" [ref=e980]
+        - link "App Store" [ref=e981] [cursor=pointer]:
+          - /url: https://itunes.apple.com/in/app/ndtv-gadgets/id620437614
+          - img "App Store" [ref=e982]
+        - generic [ref=e983]: Available in Hindi
+        - link "App Store" [ref=e984] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.ndtv.gadgetshindi
+          - img "App Store" [ref=e985]
+    - generic [ref=e986]: © Copyright Red Pixels Ventures Limited 2026. All rights reserved.
+```

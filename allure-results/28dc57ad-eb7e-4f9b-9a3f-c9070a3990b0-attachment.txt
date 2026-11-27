@@ -1,0 +1,7 @@
+Character 'd' occurs 1 times.
+Character 'e' occurs 1 times.
+Character 'h' occurs 1 times.
+Character 'l' occurs 3 times.
+Character 'o' occurs 2 times.
+Character 'r' occurs 1 times.
+Character 'w' occurs 1 times.

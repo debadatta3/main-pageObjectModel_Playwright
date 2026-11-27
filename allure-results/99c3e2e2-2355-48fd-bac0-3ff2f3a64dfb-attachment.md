@@ -1,0 +1,1228 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - generic [ref=e2]:
+      - link "Home link" [ref=e3] [cursor=pointer]:
+        - /url: https://www.w3schools.com
+        - generic [ref=e4]: 
+      - navigation [ref=e5]:
+        - button "Tutorials" [ref=e6] [cursor=pointer]:
+          - text: Tutorials
+          - generic [ref=e7]: 
+          - text: 
+        - button "References" [ref=e8] [cursor=pointer]:
+          - text: References
+          - generic [ref=e9]: 
+          - text: 
+        - button "Exercises" [ref=e10] [cursor=pointer]:
+          - text: Exercises
+          - generic [ref=e11]: 
+          - text: 
+        - button "Certificates" [ref=e12] [cursor=pointer]:
+          - text: Certificates
+          - generic [ref=e13]: 
+          - text: 
+      - text:  
+      - generic [ref=e15]:
+        - generic [ref=e16]: Search field
+        - textbox "Search field" [ref=e17]:
+          - /placeholder: Search...
+        - button "Button to search" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+      - button "All our services" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+      - generic [ref=e25]:
+        - link "W3Schools Adventure App - iOS and Android" [ref=e26] [cursor=pointer]:
+          - /url: /adventure/index.php
+          - generic [ref=e27]: NEW
+          - generic [ref=e28]:
+            - generic [ref=e29]: W3Schools app
+            - generic [ref=e30]: Start the adventure
+        - button "Sign in to your account" [ref=e31] [cursor=pointer]: Sign In
+        - link "Become a PLUS user and unlock powerful features" [ref=e32] [cursor=pointer]:
+          - /url: https://order.w3schools.com/plans
+          - text: Upgrade
+        - link "W3Schools Paid Courses" [ref=e33] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - text: Paid Courses
+    - text:      
+    - generic:
+      - generic: Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate Certificate 
+  - generic [ref=e37]:
+    - generic [ref=e39] [cursor=pointer]: ❯
+    - generic:
+      - generic: 
+    - link "HTML" [ref=e40] [cursor=pointer]:
+      - /url: /html/default.asp
+    - link "CSS" [ref=e41] [cursor=pointer]:
+      - /url: /css/default.asp
+    - link "JAVASCRIPT" [ref=e42] [cursor=pointer]:
+      - /url: /js/default.asp
+    - link "SQL" [ref=e43] [cursor=pointer]:
+      - /url: /sql/default.asp
+    - link "PYTHON" [ref=e44] [cursor=pointer]:
+      - /url: /python/default.asp
+    - link "JAVA" [ref=e45] [cursor=pointer]:
+      - /url: /java/default.asp
+    - link "PHP" [ref=e46] [cursor=pointer]:
+      - /url: /php/default.asp
+    - link "C" [ref=e47] [cursor=pointer]:
+      - /url: /c/index.php
+    - link "C++" [ref=e48] [cursor=pointer]:
+      - /url: /cpp/default.asp
+    - link "C#" [ref=e49] [cursor=pointer]:
+      - /url: /cs/index.php
+    - link "AWS" [ref=e50] [cursor=pointer]:
+      - /url: /aws/index.php
+    - link "W3.CSS" [ref=e51] [cursor=pointer]:
+      - /url: /w3css/default.asp
+    - link "HOW TO" [ref=e52] [cursor=pointer]:
+      - /url: /howto/default.asp
+    - link "BOOTSTRAP" [ref=e53] [cursor=pointer]:
+      - /url: /bootstrap/bootstrap_ver.asp
+    - link "REACT" [ref=e54] [cursor=pointer]:
+      - /url: /react/default.asp
+    - link "MYSQL" [ref=e55] [cursor=pointer]:
+      - /url: /mysql/default.asp
+    - link "JQUERY" [ref=e56] [cursor=pointer]:
+      - /url: /jquery/default.asp
+    - link "EXCEL" [ref=e57] [cursor=pointer]:
+      - /url: /excel/index.php
+    - link "XML" [ref=e58] [cursor=pointer]:
+      - /url: /xml/default.asp
+    - link "DJANGO" [ref=e59] [cursor=pointer]:
+      - /url: /django/index.php
+    - link "NUMPY" [ref=e60] [cursor=pointer]:
+      - /url: /python/numpy/default.asp
+    - link "PANDAS" [ref=e61] [cursor=pointer]:
+      - /url: /python/pandas/default.asp
+    - link "NODEJS" [ref=e62] [cursor=pointer]:
+      - /url: /nodejs/default.asp
+    - link "DSA" [ref=e63] [cursor=pointer]:
+      - /url: /dsa/index.php
+    - link "TYPESCRIPT" [ref=e64] [cursor=pointer]:
+      - /url: /typescript/index.php
+    - link "ANGULAR" [ref=e65] [cursor=pointer]:
+      - /url: /angular/default.asp
+    - link "ANGULARJS" [ref=e66] [cursor=pointer]:
+      - /url: /angularjs/default.asp
+    - link "GIT" [ref=e67] [cursor=pointer]:
+      - /url: /git/default.asp
+    - link "POSTGRESQL" [ref=e68] [cursor=pointer]:
+      - /url: /postgresql/index.php
+    - link "MONGODB" [ref=e69] [cursor=pointer]:
+      - /url: /mongodb/index.php
+    - link "ASP" [ref=e70] [cursor=pointer]:
+      - /url: /asp/default.asp
+    - link "AI" [ref=e71] [cursor=pointer]:
+      - /url: /ai/default.asp
+    - link "R" [ref=e72] [cursor=pointer]:
+      - /url: /r/default.asp
+    - link "GO" [ref=e73] [cursor=pointer]:
+      - /url: /go/index.php
+    - link "KOTLIN" [ref=e74] [cursor=pointer]:
+      - /url: /kotlin/index.php
+    - link "SWIFT" [ref=e75] [cursor=pointer]:
+      - /url: /swift/default.asp
+    - link "SASS" [ref=e76] [cursor=pointer]:
+      - /url: /sass/default.asp
+    - link "VUE" [ref=e77] [cursor=pointer]:
+      - /url: /vue/index.php
+    - link "GEN AI" [ref=e78] [cursor=pointer]:
+      - /url: /gen_ai/index.php
+    - link "SCIPY" [ref=e79] [cursor=pointer]:
+      - /url: /python/scipy/index.php
+    - link "CYBERSECURITY" [ref=e80] [cursor=pointer]:
+      - /url: /cybersecurity/index.php
+    - link "DATA SCIENCE" [ref=e81] [cursor=pointer]:
+      - /url: /datascience/default.asp
+    - link "INTRO TO PROGRAMMING" [ref=e82] [cursor=pointer]:
+      - /url: /programming/index.php
+    - link "INTRO TO HTML & CSS" [ref=e83] [cursor=pointer]:
+      - /url: /htmlcss/default.asp
+    - link "BASH" [ref=e84] [cursor=pointer]:
+      - /url: /bash/index.php
+    - link "RUST" [ref=e85] [cursor=pointer]:
+      - /url: /rust/index.php
+    - link "TOOLS" [ref=e86] [cursor=pointer]:
+      - /url: /tools/index.php
+  - generic [ref=e88]:
+    - generic [ref=e91]:
+      - textbox "Search..." [ref=e93]
+      - heading "HOW TO" [level=2] [ref=e94]
+      - link "HowTo Home" [ref=e95] [cursor=pointer]:
+        - /url: default.asp
+      - heading "Menus" [level=2] [ref=e96]
+      - link "Icon Bar" [ref=e97] [cursor=pointer]:
+        - /url: howto_css_icon_bar.asp
+      - link "Menu Icon" [ref=e98] [cursor=pointer]:
+        - /url: howto_css_menu_icon.asp
+      - link "Accordion" [ref=e99] [cursor=pointer]:
+        - /url: howto_js_accordion.asp
+      - link "Tabs" [ref=e100] [cursor=pointer]:
+        - /url: howto_js_tabs.asp
+      - link "Vertical Tabs" [ref=e101] [cursor=pointer]:
+        - /url: howto_js_vertical_tabs.asp
+      - link "Tab Headers" [ref=e102] [cursor=pointer]:
+        - /url: howto_js_tab_header.asp
+      - link "Full Page Tabs" [ref=e103] [cursor=pointer]:
+        - /url: howto_js_full_page_tabs.asp
+      - link "Hover Tabs" [ref=e104] [cursor=pointer]:
+        - /url: howto_js_hover_tabs.asp
+      - link "Top Navigation" [ref=e105] [cursor=pointer]:
+        - /url: howto_js_topnav.asp
+      - link "Responsive Topnav" [ref=e106] [cursor=pointer]:
+        - /url: howto_js_topnav_responsive.asp
+      - link "Split Navigation" [ref=e107] [cursor=pointer]:
+        - /url: howto_css_topnav_split.asp
+      - link "Navbar with Icons" [ref=e108] [cursor=pointer]:
+        - /url: howto_css_navbar_icon.asp
+      - link "Search Menu" [ref=e109] [cursor=pointer]:
+        - /url: howto_js_search_menu.asp
+      - link "Search Bar" [ref=e110] [cursor=pointer]:
+        - /url: howto_css_searchbar.asp
+      - link "Fixed Sidebar" [ref=e111] [cursor=pointer]:
+        - /url: howto_css_fixed_sidebar.asp
+      - link "Side Navigation" [ref=e112] [cursor=pointer]:
+        - /url: howto_js_sidenav.asp
+      - link "Responsive Sidebar" [ref=e113] [cursor=pointer]:
+        - /url: howto_css_sidebar_responsive.asp
+      - link "Fullscreen Navigation" [ref=e114] [cursor=pointer]:
+        - /url: howto_js_fullscreen_overlay.asp
+      - link "Off-Canvas Menu" [ref=e115] [cursor=pointer]:
+        - /url: howto_js_off-canvas.asp
+      - link "Hover Sidenav Buttons" [ref=e116] [cursor=pointer]:
+        - /url: howto_css_sidenav_buttons.asp
+      - link "Sidebar with Icons" [ref=e117] [cursor=pointer]:
+        - /url: howto_css_sidebar_icons.asp
+      - link "Horizontal Scroll Menu" [ref=e118] [cursor=pointer]:
+        - /url: howto_css_menu_horizontal_scroll.asp
+      - link "Vertical Menu" [ref=e119] [cursor=pointer]:
+        - /url: howto_css_vertical_menu.asp
+      - link "Bottom Navigation" [ref=e120] [cursor=pointer]:
+        - /url: howto_css_bottom_nav.asp
+      - link "Responsive Bottom Nav" [ref=e121] [cursor=pointer]:
+        - /url: howto_js_bottom_nav_responsive.asp
+      - link "Bottom Border Nav Links" [ref=e122] [cursor=pointer]:
+        - /url: howto_css_navbar_border.asp
+      - link "Right Aligned Menu Links" [ref=e123] [cursor=pointer]:
+        - /url: howto_css_topnav_right.asp
+      - link "Centered Menu Link" [ref=e124] [cursor=pointer]:
+        - /url: howto_css_topnav_centered.asp
+      - link "Equal Width Menu Links" [ref=e125] [cursor=pointer]:
+        - /url: howto_css_topnav_equal_width.asp
+      - link "Fixed Menu" [ref=e126] [cursor=pointer]:
+        - /url: howto_css_fixed_menu.asp
+      - link "Slide Down Bar on Scroll" [ref=e127] [cursor=pointer]:
+        - /url: howto_js_navbar_slide.asp
+      - link "Hide Navbar on Scroll" [ref=e128] [cursor=pointer]:
+        - /url: howto_js_navbar_hide_scroll.asp
+      - link "Shrink Navbar on Scroll" [ref=e129] [cursor=pointer]:
+        - /url: howto_js_navbar_shrink_scroll.asp
+      - link "Sticky Navbar" [ref=e130] [cursor=pointer]:
+        - /url: howto_js_navbar_sticky.asp
+      - link "Navbar on Image" [ref=e131] [cursor=pointer]:
+        - /url: howto_css_navbar_image.asp
+      - link "Hover Dropdowns" [ref=e132] [cursor=pointer]:
+        - /url: howto_css_dropdown.asp
+      - link "Click Dropdowns" [ref=e133] [cursor=pointer]:
+        - /url: howto_js_dropdown.asp
+      - link "Cascading Dropdown" [ref=e134] [cursor=pointer]:
+        - /url: howto_js_cascading_dropdown.asp
+      - link "Dropdown in Topnav" [ref=e135] [cursor=pointer]:
+        - /url: howto_css_dropdown_navbar.asp
+      - link "Dropdown in Sidenav" [ref=e136] [cursor=pointer]:
+        - /url: howto_js_dropdown_sidenav.asp
+      - link "Resp Navbar Dropdown" [ref=e137] [cursor=pointer]:
+        - /url: howto_js_responsive_navbar_dropdown.asp
+      - link "Subnavigation Menu" [ref=e138] [cursor=pointer]:
+        - /url: howto_css_subnav.asp
+      - link "Dropup" [ref=e139] [cursor=pointer]:
+        - /url: howto_css_dropup.asp
+      - link "Mega Menu" [ref=e140] [cursor=pointer]:
+        - /url: howto_css_mega_menu.asp
+      - link "Mobile Menu" [ref=e141] [cursor=pointer]:
+        - /url: howto_js_mobile_navbar.asp
+      - link "Curtain Menu" [ref=e142] [cursor=pointer]:
+        - /url: howto_js_curtain_menu.asp
+      - link "Collapsed Sidebar" [ref=e143] [cursor=pointer]:
+        - /url: howto_js_collapse_sidebar.asp
+      - link "Collapsed Sidepanel" [ref=e144] [cursor=pointer]:
+        - /url: howto_js_collapse_sidepanel.asp
+      - link "Pagination" [ref=e145] [cursor=pointer]:
+        - /url: howto_css_pagination.asp
+      - link "Breadcrumbs" [ref=e146] [cursor=pointer]:
+        - /url: howto_css_breadcrumbs.asp
+      - link "Button Group" [ref=e147] [cursor=pointer]:
+        - /url: howto_css_button_group.asp
+      - link "Vertical Button Group" [ref=e148] [cursor=pointer]:
+        - /url: howto_css_button_group_vertical.asp
+      - link "Sticky Social Bar" [ref=e149] [cursor=pointer]:
+        - /url: howto_css_sticky_social_bar.asp
+      - link "Pill Navigation" [ref=e150] [cursor=pointer]:
+        - /url: howto_css_pill_nav.asp
+      - link "Responsive Header" [ref=e151] [cursor=pointer]:
+        - /url: howto_css_responsive_header.asp
+      - heading "Images" [level=2] [ref=e152]
+      - link "Slideshow" [ref=e153] [cursor=pointer]:
+        - /url: howto_js_slideshow.asp
+      - link "Slideshow Gallery" [ref=e154] [cursor=pointer]:
+        - /url: howto_js_slideshow_gallery.asp
+      - link "Modal Images" [ref=e155] [cursor=pointer]:
+        - /url: howto_css_modal_images.asp
+      - link "Lightbox" [ref=e156] [cursor=pointer]:
+        - /url: howto_js_lightbox.asp
+      - link "Responsive Image Grid" [ref=e157] [cursor=pointer]:
+        - /url: howto_css_image_grid_responsive.asp
+      - link "Image Grid" [ref=e158] [cursor=pointer]:
+        - /url: howto_js_image_grid.asp
+      - link "Image Gallery" [ref=e159] [cursor=pointer]:
+        - /url: howto_css_image_gallery.asp
+      - link "Scrollable Image Gallery" [ref=e160] [cursor=pointer]:
+        - /url: howto_css_image_gallery_scroll.asp
+      - link "Tab Gallery" [ref=e161] [cursor=pointer]:
+        - /url: howto_js_tab_img_gallery.asp
+      - link "Image Overlay Fade" [ref=e162] [cursor=pointer]:
+        - /url: howto_css_image_overlay.asp
+      - link "Image Overlay Slide" [ref=e163] [cursor=pointer]:
+        - /url: howto_css_image_overlay_slide.asp
+      - link "Image Overlay Zoom" [ref=e164] [cursor=pointer]:
+        - /url: howto_css_image_overlay_zoom.asp
+      - link "Image Overlay Title" [ref=e165] [cursor=pointer]:
+        - /url: howto_css_image_overlay_title.asp
+      - link "Image Overlay Icon" [ref=e166] [cursor=pointer]:
+        - /url: howto_css_image_overlay_icon.asp
+      - link "Image Effects" [ref=e167] [cursor=pointer]:
+        - /url: howto_css_image_effects.asp
+      - link "Black and White Image" [ref=e168] [cursor=pointer]:
+        - /url: howto_css_image_bw.asp
+      - link "Image Text" [ref=e169] [cursor=pointer]:
+        - /url: howto_css_image_text.asp
+      - link "Image Text Blocks" [ref=e170] [cursor=pointer]:
+        - /url: howto_css_image_text_blocks.asp
+      - link "Transparent Image Text" [ref=e171] [cursor=pointer]:
+        - /url: howto_css_image_transparent.asp
+      - link "Full Page Image" [ref=e172] [cursor=pointer]:
+        - /url: howto_css_full_page.asp
+      - link "Form on Image" [ref=e173] [cursor=pointer]:
+        - /url: howto_css_form_on_image.asp
+      - link "Hero Image" [ref=e174] [cursor=pointer]:
+        - /url: howto_css_hero_image.asp
+      - link "Blur Background Image" [ref=e175] [cursor=pointer]:
+        - /url: howto_css_blurred_background.asp
+      - link "Change Bg on Scroll" [ref=e176] [cursor=pointer]:
+        - /url: howto_css_bg_change_scroll.asp
+      - link "Side-by-Side Images" [ref=e177] [cursor=pointer]:
+        - /url: howto_css_images_side_by_side.asp
+      - link "Rounded Images" [ref=e178] [cursor=pointer]:
+        - /url: howto_css_rounded_images.asp
+      - link "Avatar Images" [ref=e179] [cursor=pointer]:
+        - /url: howto_css_image_avatar.asp
+      - link "Responsive Images" [ref=e180] [cursor=pointer]:
+        - /url: howto_css_image_responsive.asp
+      - link "Center Images" [ref=e181] [cursor=pointer]:
+        - /url: howto_css_image_center.asp
+      - link "Thumbnails" [ref=e182] [cursor=pointer]:
+        - /url: howto_css_thumbnail.asp
+      - link "Border Around Image" [ref=e183] [cursor=pointer]:
+        - /url: howto_css_border_image.asp
+      - link "Meet the Team" [ref=e184] [cursor=pointer]:
+        - /url: howto_css_team.asp
+      - link "Sticky Image" [ref=e185] [cursor=pointer]:
+        - /url: howto_css_image_sticky.asp
+      - link "Flip an Image" [ref=e186] [cursor=pointer]:
+        - /url: howto_css_flip_image.asp
+      - link "Shake an Image" [ref=e187] [cursor=pointer]:
+        - /url: howto_css_shake_image.asp
+      - link "Portfolio Gallery" [ref=e188] [cursor=pointer]:
+        - /url: howto_css_portfolio_gallery.asp
+      - link "Portfolio with Filtering" [ref=e189] [cursor=pointer]:
+        - /url: howto_js_portfolio_filter.asp
+      - link "Image Zoom" [ref=e190] [cursor=pointer]:
+        - /url: howto_js_image_zoom.asp
+      - link "Image Magnifier Glass" [ref=e191] [cursor=pointer]:
+        - /url: howto_js_image_magnifier_glass.asp
+      - link "Image Comparison Slider" [ref=e192] [cursor=pointer]:
+        - /url: howto_js_image_comparison.asp
+      - link "Favicon" [ref=e193] [cursor=pointer]:
+        - /url: howto_html_favicon.asp
+      - heading "Buttons" [level=2] [ref=e194]
+      - link "Alert Buttons" [ref=e195] [cursor=pointer]:
+        - /url: howto_css_alert_buttons.asp
+      - link "Outline Buttons" [ref=e196] [cursor=pointer]:
+        - /url: howto_css_outline_buttons.asp
+      - link "Split Buttons" [ref=e197] [cursor=pointer]:
+        - /url: howto_css_button_split.asp
+      - link "Animated Buttons" [ref=e198] [cursor=pointer]:
+        - /url: howto_css_animate_buttons.asp
+      - link "Fading Buttons" [ref=e199] [cursor=pointer]:
+        - /url: howto_css_fading_buttons.asp
+      - link "Button on Image" [ref=e200] [cursor=pointer]:
+        - /url: howto_css_button_on_image.asp
+      - link "Social Media Buttons" [ref=e201] [cursor=pointer]:
+        - /url: howto_css_social_media_buttons.asp
+      - link "Read More Read Less" [ref=e202] [cursor=pointer]:
+        - /url: howto_js_read_more.asp
+      - link "Loading Buttons" [ref=e203] [cursor=pointer]:
+        - /url: howto_css_loading_buttons.asp
+      - link "Download Buttons" [ref=e204] [cursor=pointer]:
+        - /url: howto_css_download_button.asp
+      - link "Pill Buttons" [ref=e205] [cursor=pointer]:
+        - /url: howto_css_pill_button.asp
+      - link "Notification Button" [ref=e206] [cursor=pointer]:
+        - /url: howto_css_notification_button.asp
+      - link "Icon Buttons" [ref=e207] [cursor=pointer]:
+        - /url: howto_css_icon_buttons.asp
+      - link "Next/prev Buttons" [ref=e208] [cursor=pointer]:
+        - /url: howto_css_next_prev.asp
+      - link "More Button in Nav" [ref=e209] [cursor=pointer]:
+        - /url: howto_css_more_button.asp
+      - link "Block Buttons" [ref=e210] [cursor=pointer]:
+        - /url: howto_css_block_buttons.asp
+      - link "Text Buttons" [ref=e211] [cursor=pointer]:
+        - /url: howto_css_text_buttons.asp
+      - link "Round Buttons" [ref=e212] [cursor=pointer]:
+        - /url: howto_css_round_buttons.asp
+      - link "Scroll To Top Button" [ref=e213] [cursor=pointer]:
+        - /url: howto_js_scroll_to_top.asp
+      - heading "Forms" [level=2] [ref=e214]
+      - link "Login Form" [ref=e215] [cursor=pointer]:
+        - /url: howto_css_login_form.asp
+      - link "Signup Form" [ref=e216] [cursor=pointer]:
+        - /url: howto_css_signup_form.asp
+      - link "Checkout Form" [ref=e217] [cursor=pointer]:
+        - /url: howto_css_checkout_form.asp
+      - link "Contact Form" [ref=e218] [cursor=pointer]:
+        - /url: howto_css_contact_form.asp
+      - link "Social Login Form" [ref=e219] [cursor=pointer]:
+        - /url: howto_css_social_login.asp
+      - link "Register Form" [ref=e220] [cursor=pointer]:
+        - /url: howto_css_register_form.asp
+      - link "Form with Icons" [ref=e221] [cursor=pointer]:
+        - /url: howto_css_form_icon.asp
+      - link "Newsletter" [ref=e222] [cursor=pointer]:
+        - /url: howto_css_newsletter.asp
+      - link "Stacked Form" [ref=e223] [cursor=pointer]:
+        - /url: howto_css_stacked_form.asp
+      - link "Responsive Form" [ref=e224] [cursor=pointer]:
+        - /url: howto_css_responsive_form.asp
+      - link "Popup Form" [ref=e225] [cursor=pointer]:
+        - /url: howto_js_popup_form.asp
+      - link "Inline Form" [ref=e226] [cursor=pointer]:
+        - /url: howto_css_inline_form.asp
+      - link "Clear Input Field" [ref=e227] [cursor=pointer]:
+        - /url: howto_html_clear_input.asp
+      - link "Hide Number Arrows" [ref=e228] [cursor=pointer]:
+        - /url: howto_css_hide_arrow_number.asp
+      - link "Copy Text to Clipboard" [ref=e229] [cursor=pointer]:
+        - /url: howto_js_copy_clipboard.asp
+      - link "Animated Search" [ref=e230] [cursor=pointer]:
+        - /url: howto_css_animated_search.asp
+      - link "Search Button" [ref=e231] [cursor=pointer]:
+        - /url: howto_css_search_button.asp
+      - link "Fullscreen Search" [ref=e232] [cursor=pointer]:
+        - /url: howto_css_fullscreen_search.asp
+      - link "Input Field in Navbar" [ref=e233] [cursor=pointer]:
+        - /url: howto_css_input_navbar.asp
+      - link "Login Form in Navbar" [ref=e234] [cursor=pointer]:
+        - /url: howto_css_login_form_navbar.asp
+      - link "Custom Checkbox/Radio" [ref=e235] [cursor=pointer]:
+        - /url: howto_css_custom_checkbox.asp
+      - link "Custom Select" [ref=e236] [cursor=pointer]:
+        - /url: howto_custom_select.asp
+      - link "Toggle Switch" [ref=e237] [cursor=pointer]:
+        - /url: howto_css_switch.asp
+      - link "Check Checkbox" [ref=e238] [cursor=pointer]:
+        - /url: howto_js_display_checkbox_text.asp
+      - link "Detect Caps Lock" [ref=e239] [cursor=pointer]:
+        - /url: howto_js_detect_capslock.asp
+      - link "Trigger Button on Enter" [ref=e240] [cursor=pointer]:
+        - /url: howto_js_trigger_button_enter.asp
+      - link "Password Validation" [ref=e241] [cursor=pointer]:
+        - /url: howto_js_password_validation.asp
+      - link "Toggle Password Visibility" [ref=e242] [cursor=pointer]:
+        - /url: howto_js_toggle_password.asp
+      - link "Multiple Step Form" [ref=e243] [cursor=pointer]:
+        - /url: howto_js_form_steps.asp
+      - link "Autocomplete" [ref=e244] [cursor=pointer]:
+        - /url: howto_js_autocomplete.asp
+      - link "Turn off autocomplete" [ref=e245] [cursor=pointer]:
+        - /url: howto_html_autocomplete_off.asp
+      - link "Turn off spellcheck" [ref=e246] [cursor=pointer]:
+        - /url: howto_html_spellcheck_disable.asp
+      - link "File Upload Button" [ref=e247] [cursor=pointer]:
+        - /url: howto_html_file_upload_button.asp
+      - link "Empty Input Validation" [ref=e248] [cursor=pointer]:
+        - /url: howto_js_validation_empty_input.asp
+      - heading "Filters" [level=2] [ref=e249]
+      - link "Filter List" [ref=e250] [cursor=pointer]:
+        - /url: howto_js_filter_lists.asp
+      - link "Filter Table" [ref=e251] [cursor=pointer]:
+        - /url: howto_js_filter_table.asp
+      - link "Filter Elements" [ref=e252] [cursor=pointer]:
+        - /url: howto_js_filter_elements.asp
+      - link "Filter Dropdown" [ref=e253] [cursor=pointer]:
+        - /url: howto_js_filter_dropdown.asp
+      - link "Sort List" [ref=e254] [cursor=pointer]:
+        - /url: howto_js_sort_list.asp
+      - link "Sort Table" [ref=e255] [cursor=pointer]:
+        - /url: howto_js_sort_table.asp
+      - heading "Tables" [level=2] [ref=e256]
+      - link "Zebra Striped Table" [ref=e257] [cursor=pointer]:
+        - /url: howto_css_table_zebra.asp
+      - link "Center Tables" [ref=e258] [cursor=pointer]:
+        - /url: howto_css_table_center.asp
+      - link "Full-width Table" [ref=e259] [cursor=pointer]:
+        - /url: howto_css_table_full_width.asp
+      - link "Nested Table" [ref=e260] [cursor=pointer]:
+        - /url: howto_html_table_nested.asp
+      - link "Side-by-side Tables" [ref=e261] [cursor=pointer]:
+        - /url: howto_css_table_side_by_side.asp
+      - link "Responsive Tables" [ref=e262] [cursor=pointer]:
+        - /url: howto_css_table_responsive.asp
+      - link "Comparison Table" [ref=e263] [cursor=pointer]:
+        - /url: howto_css_comparison_table.asp
+      - heading "More" [level=2] [ref=e264]
+      - link "Fullscreen Video" [ref=e265] [cursor=pointer]:
+        - /url: howto_css_fullscreen_video.asp
+      - link "Modal Boxes" [ref=e266] [cursor=pointer]:
+        - /url: howto_css_modals.asp
+      - link "Delete Modal" [ref=e267] [cursor=pointer]:
+        - /url: howto_css_delete_modal.asp
+      - link "Timeline" [ref=e268] [cursor=pointer]:
+        - /url: howto_css_timeline.asp
+      - link "Scroll Indicator" [ref=e269] [cursor=pointer]:
+        - /url: howto_js_scroll_indicator.asp
+      - link "Progress Bars" [ref=e270] [cursor=pointer]:
+        - /url: howto_js_progressbar.asp
+      - link "Skill Bar" [ref=e271] [cursor=pointer]:
+        - /url: howto_css_skill_bar.asp
+      - link "Range Sliders" [ref=e272] [cursor=pointer]:
+        - /url: howto_js_rangeslider.asp
+      - link "Color Picker" [ref=e273] [cursor=pointer]:
+        - /url: howto_html_colorpicker.asp
+      - link "Email Field" [ref=e274] [cursor=pointer]:
+        - /url: howto_html_email_field.asp
+      - link "Tooltips" [ref=e275] [cursor=pointer]:
+        - /url: howto_css_tooltip.asp
+      - link "Display Element Hover" [ref=e276] [cursor=pointer]:
+        - /url: howto_css_display_element_hover.asp
+      - link "Popups" [ref=e277] [cursor=pointer]:
+        - /url: howto_js_popup.asp
+      - link "Collapsible" [ref=e278] [cursor=pointer]:
+        - /url: howto_js_collapsible.asp
+      - link "Calendar" [ref=e279] [cursor=pointer]:
+        - /url: howto_css_calendar.asp
+      - link "HTML Includes" [ref=e280] [cursor=pointer]:
+        - /url: howto_html_include.asp
+      - link "To Do List" [ref=e281] [cursor=pointer]:
+        - /url: howto_js_todolist.asp
+      - link "Loaders" [ref=e282] [cursor=pointer]:
+        - /url: howto_css_loader.asp
+      - link "Badges" [ref=e283] [cursor=pointer]:
+        - /url: howto_css_badge.asp
+      - link "Star Rating" [ref=e284] [cursor=pointer]:
+        - /url: howto_css_star_rating.asp
+      - link "User Rating" [ref=e285] [cursor=pointer]:
+        - /url: howto_css_user_rating.asp
+      - link "Overlay Effect" [ref=e286] [cursor=pointer]:
+        - /url: howto_css_overlay.asp
+      - link "Contact Chips" [ref=e287] [cursor=pointer]:
+        - /url: howto_css_contact_chips.asp
+      - link "Cards" [ref=e288] [cursor=pointer]:
+        - /url: howto_css_cards.asp
+      - link "Flip Card" [ref=e289] [cursor=pointer]:
+        - /url: howto_css_flip_card.asp
+      - link "Profile Card" [ref=e290] [cursor=pointer]:
+        - /url: howto_css_profile_card.asp
+      - link "Product Card" [ref=e291] [cursor=pointer]:
+        - /url: howto_css_product_card.asp
+      - link "Alerts" [ref=e292] [cursor=pointer]:
+        - /url: howto_js_alert.asp
+      - link "Callout" [ref=e293] [cursor=pointer]:
+        - /url: howto_js_callout.asp
+      - link "Notes" [ref=e294] [cursor=pointer]:
+        - /url: howto_css_notes.asp
+      - link "Labels" [ref=e295] [cursor=pointer]:
+        - /url: howto_css_labels.asp
+      - link "Ribbon" [ref=e296] [cursor=pointer]:
+        - /url: howto_css_ribbon.asp
+      - link "Tag Cloud" [ref=e297] [cursor=pointer]:
+        - /url: howto_css_tag_cloud.asp
+      - link "Circles" [ref=e298] [cursor=pointer]:
+        - /url: howto_css_circles.asp
+      - link "Style HR" [ref=e299] [cursor=pointer]:
+        - /url: howto_css_style_hr.asp
+      - link "Coupon" [ref=e300] [cursor=pointer]:
+        - /url: howto_css_coupon.asp
+      - link "List Group" [ref=e301] [cursor=pointer]:
+        - /url: howto_css_list_group.asp
+      - link "List Group with Badges" [ref=e302] [cursor=pointer]:
+        - /url: howto_css_list_group_badges.asp
+      - link "List Without Bullets" [ref=e303] [cursor=pointer]:
+        - /url: howto_css_list_without_bullets.asp
+      - link "Responsive Text" [ref=e304] [cursor=pointer]:
+        - /url: howto_css_responsive_text.asp
+      - link "Cutout Text" [ref=e305] [cursor=pointer]:
+        - /url: howto_css_cutout_text.asp
+      - link "Glowing Text" [ref=e306] [cursor=pointer]:
+        - /url: howto_css_glowing_text.asp
+      - link "Fixed Footer" [ref=e307] [cursor=pointer]:
+        - /url: howto_css_fixed_footer.asp
+      - link "Sticky Element" [ref=e308] [cursor=pointer]:
+        - /url: howto_css_sticky_element.asp
+      - link "Equal Height" [ref=e309] [cursor=pointer]:
+        - /url: howto_css_equal_height.asp
+      - link "Clearfix" [ref=e310] [cursor=pointer]:
+        - /url: howto_css_clearfix.asp
+      - link "Responsive Floats" [ref=e311] [cursor=pointer]:
+        - /url: howto_css_responsive_floats.asp
+      - link "Snackbar" [ref=e312] [cursor=pointer]:
+        - /url: howto_js_snackbar.asp
+      - link "Fullscreen Window" [ref=e313] [cursor=pointer]:
+        - /url: howto_js_fullscreen.asp
+      - link "Scroll Drawing" [ref=e314] [cursor=pointer]:
+        - /url: howto_js_scrolldrawing.asp
+      - link "Smooth Scroll" [ref=e315] [cursor=pointer]:
+        - /url: howto_css_smooth_scroll.asp
+      - link "Gradient Bg Scroll" [ref=e316] [cursor=pointer]:
+        - /url: howto_css_bg_gradient_scroll.asp
+      - link "Sticky Header" [ref=e317] [cursor=pointer]:
+        - /url: howto_js_sticky_header.asp
+      - link "Shrink Header on Scroll" [ref=e318] [cursor=pointer]:
+        - /url: howto_js_shrink_header_scroll.asp
+      - link "Pricing Table" [ref=e319] [cursor=pointer]:
+        - /url: howto_css_pricing_table.asp
+      - link "Parallax" [ref=e320] [cursor=pointer]:
+        - /url: howto_css_parallax.asp
+      - link "Aspect Ratio" [ref=e321] [cursor=pointer]:
+        - /url: howto_css_aspect_ratio.asp
+      - link "Responsive Iframes" [ref=e322] [cursor=pointer]:
+        - /url: howto_css_responsive_iframes.asp
+      - link "Toggle Like/Dislike" [ref=e323] [cursor=pointer]:
+        - /url: howto_js_toggle_like.asp
+      - link "Toggle Hide/Show" [ref=e324] [cursor=pointer]:
+        - /url: howto_js_toggle_hide_show.asp
+      - link "Toggle Dark Mode" [ref=e325] [cursor=pointer]:
+        - /url: howto_js_toggle_dark_mode.asp
+      - link "Toggle Text" [ref=e326] [cursor=pointer]:
+        - /url: howto_js_toggle_text.asp
+      - link "Toggle Class" [ref=e327] [cursor=pointer]:
+        - /url: howto_js_toggle_class.asp
+      - link "Add Class" [ref=e328] [cursor=pointer]:
+        - /url: howto_js_add_class.asp
+      - link "Remove Class" [ref=e329] [cursor=pointer]:
+        - /url: howto_js_remove_class.asp
+      - link "Change Class" [ref=e330] [cursor=pointer]:
+        - /url: howto_js_change_class.asp
+      - link "Active Class" [ref=e331] [cursor=pointer]:
+        - /url: howto_js_active_element.asp
+      - link "Tree View" [ref=e332] [cursor=pointer]:
+        - /url: howto_js_treeview.asp
+      - link "Remove Decimals" [ref=e333] [cursor=pointer]:
+        - /url: howto_js_remove_decimals.asp
+      - link "Remove Property" [ref=e334] [cursor=pointer]:
+        - /url: howto_js_remove_property_object.asp
+      - link "Offline Detection" [ref=e335] [cursor=pointer]:
+        - /url: howto_js_offline_detection.asp
+      - link "Find Hidden Element" [ref=e336] [cursor=pointer]:
+        - /url: howto_js_check_hidden.asp
+      - link "Redirect Webpage" [ref=e337] [cursor=pointer]:
+        - /url: howto_js_redirect_webpage.asp
+      - link "Format a Number" [ref=e338] [cursor=pointer]:
+        - /url: howto_js_format_number_dec.asp
+      - link "Zoom Hover" [ref=e339] [cursor=pointer]:
+        - /url: howto_css_zoom_hover.asp
+      - link "Flip Box" [ref=e340] [cursor=pointer]:
+        - /url: howto_css_flip_box.asp
+      - link "Center Vertically" [ref=e341] [cursor=pointer]:
+        - /url: howto_css_center-vertical.asp
+      - link "Center Button in DIV" [ref=e342] [cursor=pointer]:
+        - /url: howto_css_center_button.asp
+      - link "Center a List" [ref=e343] [cursor=pointer]:
+        - /url: howto_css_center-list.asp
+      - link "Transition on Hover" [ref=e344] [cursor=pointer]:
+        - /url: howto_css_transition_hover.asp
+      - link "Arrows" [ref=e345] [cursor=pointer]:
+        - /url: howto_css_arrows.asp
+      - link "Shapes" [ref=e346] [cursor=pointer]:
+        - /url: howto_css_shapes.asp
+      - link "Download Link" [ref=e347] [cursor=pointer]:
+        - /url: howto_html_download_link.asp
+      - link "Full Height Element" [ref=e348] [cursor=pointer]:
+        - /url: howto_css_div_full_height.asp
+      - link "Browser Window" [ref=e349] [cursor=pointer]:
+        - /url: howto_css_browser_window.asp
+      - link "Custom Scrollbar" [ref=e350] [cursor=pointer]:
+        - /url: howto_css_custom_scrollbar.asp
+      - link "Hide Scrollbar" [ref=e351] [cursor=pointer]:
+        - /url: howto_css_hide_scrollbars.asp
+      - link "Show/Force Scrollbar" [ref=e352] [cursor=pointer]:
+        - /url: howto_css_force_scrollbars.asp
+      - link "Device Look" [ref=e353] [cursor=pointer]:
+        - /url: howto_css_devices.asp
+      - link "Contenteditable Border" [ref=e354] [cursor=pointer]:
+        - /url: howto_css_contenteditable_border.asp
+      - link "Placeholder Color" [ref=e355] [cursor=pointer]:
+        - /url: howto_css_placeholder.asp
+      - link "Disable Resizing of Textarea" [ref=e356] [cursor=pointer]:
+        - /url: howto_css_disable_resize_textarea.asp
+      - link "Disable Text Selection" [ref=e357] [cursor=pointer]:
+        - /url: howto_css_disable_text_selection.asp
+      - link "Text Selection Color" [ref=e358] [cursor=pointer]:
+        - /url: howto_css_text_selection.asp
+      - link "Bullet Color" [ref=e359] [cursor=pointer]:
+        - /url: howto_css_bullet_color.asp
+      - link "Vertical Line" [ref=e360] [cursor=pointer]:
+        - /url: howto_css_vertical_line.asp
+      - link "Dividers" [ref=e361] [cursor=pointer]:
+        - /url: howto_css_dividers.asp
+      - link "Text Divider" [ref=e362] [cursor=pointer]:
+        - /url: howto_css_text_divider.asp
+      - link "Animate Icons" [ref=e363] [cursor=pointer]:
+        - /url: howto_js_animate_icons.asp
+      - link "Countdown Timer" [ref=e364] [cursor=pointer]:
+        - /url: howto_js_countdown.asp
+      - link "Typewriter" [ref=e365] [cursor=pointer]:
+        - /url: howto_js_typewriter.asp
+      - link "Coming Soon Page" [ref=e366] [cursor=pointer]:
+        - /url: howto_css_coming_soon.asp
+      - link "Chat Messages" [ref=e367] [cursor=pointer]:
+        - /url: howto_css_chat.asp
+      - link "Popup Chat Window" [ref=e368] [cursor=pointer]:
+        - /url: howto_js_popup_chat.asp
+      - link "Split Screen" [ref=e369] [cursor=pointer]:
+        - /url: howto_css_split_screen.asp
+      - link "Testimonials" [ref=e370] [cursor=pointer]:
+        - /url: howto_css_testimonials.asp
+      - link "Section Counter" [ref=e371] [cursor=pointer]:
+        - /url: howto_css_section_counter.asp
+      - link "Quotes Slideshow" [ref=e372] [cursor=pointer]:
+        - /url: howto_js_quotes_slideshow.asp
+      - link "Closable List Items" [ref=e373] [cursor=pointer]:
+        - /url: howto_js_close_list_items.asp
+      - link "Typical Device Breakpoints" [ref=e374] [cursor=pointer]:
+        - /url: howto_css_media_query_breakpoints.asp
+      - link "Draggable HTML Element" [ref=e375] [cursor=pointer]:
+        - /url: howto_js_draggable.asp
+      - link "JS Media Queries" [ref=e376] [cursor=pointer]:
+        - /url: howto_js_media_queries.asp
+      - link "Syntax Highlighter" [ref=e377] [cursor=pointer]:
+        - /url: howto_syntax_highlight.asp
+      - link "JS Animations" [ref=e378] [cursor=pointer]:
+        - /url: howto_js_animate.asp
+      - link "JS String Length" [ref=e379] [cursor=pointer]:
+        - /url: howto_js_string_length.asp
+      - link "JS Exponentiation" [ref=e380] [cursor=pointer]:
+        - /url: howto_js_exponentiation.asp
+      - link "JS Default Parameters" [ref=e381] [cursor=pointer]:
+        - /url: howto_js_default_parameters.asp
+      - link "JS Random Number" [ref=e382] [cursor=pointer]:
+        - /url: howto_js_random_number_two_nums.asp
+      - link "JS Sort Numeric Array" [ref=e383] [cursor=pointer]:
+        - /url: howto_js_sort_numeric_array.asp
+      - link "JS Spread Operator" [ref=e384] [cursor=pointer]:
+        - /url: howto_js_spread_operator.asp
+      - link "JS Scroll Into View" [ref=e385] [cursor=pointer]:
+        - /url: howto_js_scroll_into_view.asp
+      - link "Get Current Date" [ref=e386] [cursor=pointer]:
+        - /url: howto_js_get_date.asp
+      - link "Get Current URL" [ref=e387] [cursor=pointer]:
+        - /url: howto_js_get_url.asp
+      - link "Get Current Screen Size" [ref=e388] [cursor=pointer]:
+        - /url: howto_js_get_current_window.asp
+      - link "Get Iframe Elements" [ref=e389] [cursor=pointer]:
+        - /url: howto_js_element_iframe.asp
+      - heading "Website" [level=2] [ref=e390]
+      - link "Create a Website" [ref=e391] [cursor=pointer]:
+        - /url: howto_website_create_website.asp
+      - link "Make a Website" [ref=e392] [cursor=pointer]:
+        - /url: howto_make_a_website.asp
+      - link "Make a Static Website" [ref=e393] [cursor=pointer]:
+        - /url: howto_website_static.asp
+      - link "Host a Static Website" [ref=e394] [cursor=pointer]:
+        - /url: howto_website_host_staticwebsite.asp
+      - link "Make a Website (W3.CSS)" [ref=e395] [cursor=pointer]:
+        - /url: howto_website.asp
+      - link "Make a Website (BS3)" [ref=e396] [cursor=pointer]:
+        - /url: howto_website_bootstrap.asp
+      - link "Make a Website (BS4)" [ref=e397] [cursor=pointer]:
+        - /url: howto_website_bootstrap4.asp
+      - link "Make a Website (BS5)" [ref=e398] [cursor=pointer]:
+        - /url: howto_website_bootstrap5.asp
+      - link "Create and View a Website" [ref=e399] [cursor=pointer]:
+        - /url: howto_create_and_view.asp
+      - link "Create a Link Tree Website" [ref=e400] [cursor=pointer]:
+        - /url: howto_website_create_linktree.asp
+      - link "Create a Portfolio" [ref=e401] [cursor=pointer]:
+        - /url: howto_website_create_portfolio.asp
+      - link "Create a Resume" [ref=e402] [cursor=pointer]:
+        - /url: howto_website_create_resume.asp
+      - link "Make a Restaurant Website" [ref=e403] [cursor=pointer]:
+        - /url: howto_website_restaurant.asp
+      - link "Make a Business Website" [ref=e404] [cursor=pointer]:
+        - /url: howto_website_business.asp
+      - link "Make a WebBook" [ref=e405] [cursor=pointer]:
+        - /url: howto_make_a_webbook.asp
+      - link "Center Website" [ref=e406] [cursor=pointer]:
+        - /url: howto_css_center_website.asp
+      - link "Contact Section" [ref=e407] [cursor=pointer]:
+        - /url: howto_css_contact_section.asp
+      - link "About Page" [ref=e408] [cursor=pointer]:
+        - /url: howto_css_about_page.asp
+      - link "Big Header" [ref=e409] [cursor=pointer]:
+        - /url: howto_css_style_header.asp
+      - link "Example Website" [ref=e410] [cursor=pointer]:
+        - /url: howto_css_example_website.asp
+      - heading "Grid" [level=2] [ref=e411]
+      - link "2 Column Layout" [ref=e412] [cursor=pointer]:
+        - /url: howto_css_two_columns.asp
+      - link "3 Column Layout" [ref=e413] [cursor=pointer]:
+        - /url: howto_css_three_columns.asp
+      - link "4 Column Layout" [ref=e414] [cursor=pointer]:
+        - /url: howto_css_four_columns.asp
+      - link "Expanding Grid" [ref=e415] [cursor=pointer]:
+        - /url: howto_js_expanding_grid.asp
+      - link "List Grid View" [ref=e416] [cursor=pointer]:
+        - /url: howto_js_list_grid_view.asp
+      - link "Mixed Column Layout" [ref=e417] [cursor=pointer]:
+        - /url: howto_css_mixed_columns.asp
+      - link "Column Cards" [ref=e418] [cursor=pointer]:
+        - /url: howto_css_column_cards.asp
+      - link "Zig Zag Layout" [ref=e419] [cursor=pointer]:
+        - /url: howto_css_zig_zag_layout.asp
+      - link "Blog Layout" [ref=e420] [cursor=pointer]:
+        - /url: howto_css_blog_layout.asp
+      - heading "Google" [level=2] [ref=e421]
+      - link "Google Charts" [ref=e422] [cursor=pointer]:
+        - /url: howto_google_charts.asp
+      - link "Google Fonts" [ref=e423] [cursor=pointer]:
+        - /url: howto_google_fonts.asp
+      - link "Google Font Pairings" [ref=e424] [cursor=pointer]:
+        - /url: howto_google_fonts_pairings.asp
+      - link "Google Set up Analytics" [ref=e425] [cursor=pointer]:
+        - /url: howto_google_analytics.asp
+      - heading "Converters" [level=2] [ref=e426]
+      - link "Convert Weight" [ref=e427] [cursor=pointer]:
+        - /url: howto_js_weight_converter.asp
+      - link "Convert Temperature" [ref=e428] [cursor=pointer]:
+        - /url: howto_js_temperature_converter.asp
+      - link "Convert Length" [ref=e429] [cursor=pointer]:
+        - /url: howto_js_length_converter.asp
+      - link "Convert Speed" [ref=e430] [cursor=pointer]:
+        - /url: howto_js_speed_converter.asp
+      - heading "Blog" [level=2] [ref=e431]
+      - link "Get a Developer Job" [ref=e432] [cursor=pointer]:
+        - /url: howto_blog_developer_job.asp
+      - link "Become a Front-End Dev." [ref=e433] [cursor=pointer]:
+        - /url: howto_blog_become_frontenddev.asp
+      - link "Hire Developers" [ref=e434] [cursor=pointer]:
+        - /url: howto_blog_hire_developers.asp
+    - generic [ref=e436]:
+      - generic [ref=e437]:
+        - heading "How TO - Responsive Tables" [level=1] [ref=e439]
+        - generic [ref=e440]:
+          - link "❮ Previous" [ref=e441] [cursor=pointer]:
+            - /url: howto_css_table_side_by_side.asp
+          - link "Next ❯" [ref=e442] [cursor=pointer]:
+            - /url: howto_css_comparison_table.asp
+        - separator [ref=e443]
+        - paragraph [ref=e444]: Learn how to create a responsive table.
+        - separator [ref=e445]
+        - generic [ref=e446]:
+          - generic [ref=e447]: Share
+          - button "Share on X" [ref=e448] [cursor=pointer]:
+            - img [ref=e449]
+          - button "Share on Facebook" [ref=e451] [cursor=pointer]:
+            - img [ref=e452]
+          - button "Share on LinkedIn" [ref=e454] [cursor=pointer]:
+            - img [ref=e455]
+          - button "Copy link" [ref=e457] [cursor=pointer]:
+            - img [ref=e458]
+            - generic: Link Copied
+        - heading "Responsive Tables" [level=2] [ref=e460]
+        - paragraph [ref=e461]: "A responsive table will display a horizontal scroll bar if the screen is too small to display the full content. Resize the browser window to see the effect:"
+        - table [ref=e463]:
+          - rowgroup [ref=e464]:
+            - row "First Name Last Name Points Points Points Points Points Points Points Points Points Points Points Points Points Points Points Points Points Points Points" [ref=e465]:
+              - columnheader "First Name" [ref=e466]
+              - columnheader "Last Name" [ref=e467]
+              - columnheader "Points" [ref=e468]
+              - columnheader "Points" [ref=e469]
+              - columnheader "Points" [ref=e470]
+              - columnheader "Points" [ref=e471]
+              - columnheader "Points" [ref=e472]
+              - columnheader "Points" [ref=e473]
+              - columnheader "Points" [ref=e474]
+              - columnheader "Points" [ref=e475]
+              - columnheader "Points" [ref=e476]
+              - columnheader "Points" [ref=e477]
+              - columnheader "Points" [ref=e478]
+              - columnheader "Points" [ref=e479]
+              - columnheader "Points" [ref=e480]
+              - columnheader "Points" [ref=e481]
+              - columnheader "Points" [ref=e482]
+              - columnheader "Points" [ref=e483]
+              - columnheader "Points" [ref=e484]
+              - columnheader "Points" [ref=e485]
+              - columnheader "Points" [ref=e486]
+            - row "Jill Smith 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50" [ref=e487]:
+              - cell "Jill" [ref=e488]
+              - cell "Smith" [ref=e489]
+              - cell "50" [ref=e490]
+              - cell "50" [ref=e491]
+              - cell "50" [ref=e492]
+              - cell "50" [ref=e493]
+              - cell "50" [ref=e494]
+              - cell "50" [ref=e495]
+              - cell "50" [ref=e496]
+              - cell "50" [ref=e497]
+              - cell "50" [ref=e498]
+              - cell "50" [ref=e499]
+              - cell "50" [ref=e500]
+              - cell "50" [ref=e501]
+              - cell "50" [ref=e502]
+              - cell "50" [ref=e503]
+              - cell "50" [ref=e504]
+              - cell "50" [ref=e505]
+              - cell "50" [ref=e506]
+              - cell "50" [ref=e507]
+              - cell "50" [ref=e508]
+            - row "Eve Jackson 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94 94" [ref=e509]:
+              - cell "Eve" [ref=e510]
+              - cell "Jackson" [ref=e511]
+              - cell "94" [ref=e512]
+              - cell "94" [ref=e513]
+              - cell "94" [ref=e514]
+              - cell "94" [ref=e515]
+              - cell "94" [ref=e516]
+              - cell "94" [ref=e517]
+              - cell "94" [ref=e518]
+              - cell "94" [ref=e519]
+              - cell "94" [ref=e520]
+              - cell "94" [ref=e521]
+              - cell "94" [ref=e522]
+              - cell "94" [ref=e523]
+              - cell "94" [ref=e524]
+              - cell "94" [ref=e525]
+              - cell "94" [ref=e526]
+              - cell "94" [ref=e527]
+              - cell "94" [ref=e528]
+              - cell "94" [ref=e529]
+              - cell "94" [ref=e530]
+            - row "Adam Johnson 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67" [ref=e531]:
+              - cell "Adam" [ref=e532]
+              - cell "Johnson" [ref=e533]
+              - cell "67" [ref=e534]
+              - cell "67" [ref=e535]
+              - cell "67" [ref=e536]
+              - cell "67" [ref=e537]
+              - cell "67" [ref=e538]
+              - cell "67" [ref=e539]
+              - cell "67" [ref=e540]
+              - cell "67" [ref=e541]
+              - cell "67" [ref=e542]
+              - cell "67" [ref=e543]
+              - cell "67" [ref=e544]
+              - cell "67" [ref=e545]
+              - cell "67" [ref=e546]
+              - cell "67" [ref=e547]
+              - cell "67" [ref=e548]
+              - cell "67" [ref=e549]
+              - cell "67" [ref=e550]
+              - cell "67" [ref=e551]
+              - cell "67" [ref=e552]
+        - paragraph [ref=e553]:
+          - text: To create a responsive table, add a container element with
+          - code [ref=e554]: overflow-x:auto
+          - text: "around the <table>:"
+        - generic [ref=e555]:
+          - heading "Example" [level=3] [ref=e556]
+          - generic [ref=e557]:
+            - generic [ref=e558]:
+              - text: <div
+              - generic [ref=e559]: style="overflow-x:auto;"
+              - text: ">"
+            - generic [ref=e560]: <table>
+            - text: ...
+            - generic [ref=e561]: </table>
+            - generic [ref=e562]: </div>
+          - link "Try it Yourself »" [ref=e563] [cursor=pointer]:
+            - /url: tryit.asp?filename=tryhow_css_table_responsive
+        - paragraph [ref=e565]:
+          - strong [ref=e566]: "Note:"
+          - text: In OS X Lion (on Mac), scrollbars are hidden by default and only shown when being used (even though "overflow:scroll" or auto is set).
+        - paragraph [ref=e567]:
+          - strong [ref=e568]: "Tip:"
+          - text: Go to our
+          - link "CSS Tables Tutorial" [ref=e569] [cursor=pointer]:
+            - /url: /css/css_table.asp
+          - text: to learn more about how to style tables.
+        - separator [ref=e570]
+        - paragraph [ref=e573]:
+          - link "REMOVE ADS" [ref=e574] [cursor=pointer]:
+            - /url: https://order.w3schools.com/plans
+        - separator [ref=e575]
+        - generic [ref=e576]:
+          - link "❮ Previous" [ref=e577] [cursor=pointer]:
+            - /url: howto_css_table_side_by_side.asp
+          - link "Next ❯" [ref=e578] [cursor=pointer]:
+            - /url: howto_css_comparison_table.asp
+        - link "Sign in to track your progress" [ref=e581] [cursor=pointer]:
+          - /url: https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fpathfinder.w3schools.com&origin=https%3A%2F%2Fwww.w3schools.com%2Fhowto%2Fhowto_css_table_responsive.asp
+          - text: Sign in to track progress
+      - generic [ref=e582]:
+        - link "W3Schools Halloween sale - 35% off all courses and exams" [ref=e584] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - img "W3Schools Halloween sale - 35% off all courses and exams" [ref=e586]
+        - generic [ref=e588]:
+          - link "" [ref=e589] [cursor=pointer]:
+            - /url: https://www.youtube.com/@w3schools
+            - generic [ref=e590]: 
+          - link "" [ref=e591] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/w3schools.com/
+            - generic [ref=e592]: 
+          - link "" [ref=e593] [cursor=pointer]:
+            - /url: https://discord.com/invite/w3schools
+            - generic [ref=e594]: 
+          - link "" [ref=e595] [cursor=pointer]:
+            - /url: https://www.facebook.com/w3schoolscom/
+            - generic [ref=e596]: 
+          - link "" [ref=e597] [cursor=pointer]:
+            - /url: https://www.instagram.com/w3schools.com_official/
+            - generic [ref=e598]: 
+          - link "" [ref=e599] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@w3schools.com
+            - generic [ref=e600]: 
+        - generic [ref=e602]:
+          - paragraph [ref=e603]:
+            - link "REMOVE ADS" [ref=e604] [cursor=pointer]:
+              - /url: https://order.w3schools.com/plans
+          - iframe [ref=e607]:
+            - generic [active] [ref=f198e1]:
+              - generic:
+                - img [ref=f198e5]
+                - generic [ref=f198e10]:
+                  - generic [ref=f198e13]: "-01:59"
+                  - link [ref=f198e20] [cursor=pointer]:
+                    - /url: https://www.viously.com
+  - generic [ref=e611]:
+    - generic [ref=e612]:
+      - generic:
+        - img "This way to the W3Schools Adventure app"
+        - link "Learn more about Adventure Mode›" [ref=e615] [cursor=pointer]:
+          - /url: /adventure/
+      - generic [ref=e616]:
+        - generic [ref=e618]:
+          - paragraph [ref=e619]: Free account
+          - heading "Track your progress" [level=2] [ref=e620]
+          - generic [ref=e621]:
+            - generic [ref=e622]:
+              - text: XP earned
+              - generic [ref=e623]: "0"
+            - generic [ref=e624]:
+              - text: Day streak
+              - generic [ref=e625]: "0"
+            - generic [ref=e626]:
+              - text: Spaces
+              - generic [ref=e627]: "0"
+            - generic [ref=e628]:
+              - text: League
+              - generic [ref=e629]: —
+          - link "Sign in to track progress" [ref=e631] [cursor=pointer]:
+            - /url: https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fwww.w3schools.com%2Fhowto%2Fhowto_css_table_responsive.asp
+        - generic [ref=e632]:
+          - paragraph [ref=e633]: New
+          - heading "Learn in Adventure Mode" [level=2] [ref=e634]
+          - paragraph [ref=e635]: Coding fundamentals as bite-sized lessons and challenges.
+          - generic [ref=e637]:
+            - link "Download on the App Store" [ref=e638] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/w3schools/id6770531503
+              - img [ref=e639]:
+                - generic [ref=e643]: Download on the
+                - generic [ref=e644]: App Store
+            - link "Get it on Google Play" [ref=e645] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.w3schools.app.prod
+              - img [ref=e646]:
+                - generic [ref=e653]: GET IT ON
+                - generic [ref=e654]: Google Play
+            - link "Try Adventure Mode now in your browser" [ref=e655] [cursor=pointer]:
+              - /url: https://app.w3schools.com/
+              - img [ref=e656]:
+                - generic [ref=e659]: TRY NOW IN
+                - generic [ref=e660]: Browser
+    - generic [ref=e661]:
+      - generic [ref=e662]:
+        - link "W3Schools.com" [ref=e664] [cursor=pointer]:
+          - /url: //www.w3schools.com
+          - generic [ref=e665]: 
+        - link "PLUS" [ref=e667] [cursor=pointer]:
+          - /url: https://order.w3schools.com/plans
+        - link "SPACES" [ref=e669] [cursor=pointer]:
+          - /url: /spaces/index.php
+        - link "GET CERTIFIED" [ref=e671] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications
+        - link "FOR TEACHERS" [ref=e673] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/pages/for-teams
+        - link "PRACTICE" [ref=e675] [cursor=pointer]:
+          - /url: /practice/index.php
+        - link "CONTACT US" [ref=e677] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e678]:
+        - generic [ref=e679]:
+          - heading "Top Tutorials" [level=5] [ref=e680]
+          - link "HTML Tutorial" [ref=e681] [cursor=pointer]:
+            - /url: /html/default.asp
+          - link "CSS Tutorial" [ref=e682] [cursor=pointer]:
+            - /url: /css/default.asp
+          - link "JavaScript Tutorial" [ref=e683] [cursor=pointer]:
+            - /url: /js/default.asp
+          - link "How To Tutorial" [ref=e684] [cursor=pointer]:
+            - /url: /howto/default.asp
+          - link "SQL Tutorial" [ref=e685] [cursor=pointer]:
+            - /url: /sql/default.asp
+          - link "Python Tutorial" [ref=e686] [cursor=pointer]:
+            - /url: /python/default.asp
+          - link "W3.CSS Tutorial" [ref=e687] [cursor=pointer]:
+            - /url: /w3css/default.asp
+          - link "Bootstrap Tutorial" [ref=e688] [cursor=pointer]:
+            - /url: /bootstrap/bootstrap_ver.asp
+          - link "PHP Tutorial" [ref=e689] [cursor=pointer]:
+            - /url: /php/default.asp
+          - link "Java Tutorial" [ref=e690] [cursor=pointer]:
+            - /url: /java/default.asp
+          - link "C++ Tutorial" [ref=e691] [cursor=pointer]:
+            - /url: /cpp/default.asp
+          - link "jQuery Tutorial" [ref=e692] [cursor=pointer]:
+            - /url: /jquery/default.asp
+        - generic [ref=e693]:
+          - heading "Top References" [level=5] [ref=e694]
+          - link "HTML Reference" [ref=e695] [cursor=pointer]:
+            - /url: /tags/default.asp
+          - link "CSS Reference" [ref=e696] [cursor=pointer]:
+            - /url: /cssref/index.php
+          - link "JavaScript Reference" [ref=e697] [cursor=pointer]:
+            - /url: /jsref/default.asp
+          - link "SQL Reference" [ref=e698] [cursor=pointer]:
+            - /url: /sql/sql_ref_keywords.asp
+          - link "Python Reference" [ref=e699] [cursor=pointer]:
+            - /url: /python/python_reference.asp
+          - link "W3.CSS Reference" [ref=e700] [cursor=pointer]:
+            - /url: /w3css/w3css_references.asp
+          - link "Bootstrap Reference" [ref=e701] [cursor=pointer]:
+            - /url: /bootstrap/bootstrap_ref_all_classes.asp
+          - link "PHP Reference" [ref=e702] [cursor=pointer]:
+            - /url: /php/php_ref_overview.asp
+          - link "HTML Colors" [ref=e703] [cursor=pointer]:
+            - /url: /colors/colors_names.asp
+          - link "Java Reference" [ref=e704] [cursor=pointer]:
+            - /url: /java/java_ref_keywords.asp
+          - link "AngularJS Reference" [ref=e705] [cursor=pointer]:
+            - /url: /angularjs/angularjs_ref_directives.asp
+          - link "jQuery Reference" [ref=e706] [cursor=pointer]:
+            - /url: /jquery/jquery_ref_overview.asp
+        - generic [ref=e707]:
+          - heading "Top Examples" [level=5] [ref=e708]
+          - link "HTML Examples" [ref=e709] [cursor=pointer]:
+            - /url: /html/html_examples.asp
+          - link "CSS Examples" [ref=e710] [cursor=pointer]:
+            - /url: /css/css_examples.asp
+          - link "JavaScript Examples" [ref=e711] [cursor=pointer]:
+            - /url: /js/js_examples.asp
+          - link "How To Examples" [ref=e712] [cursor=pointer]:
+            - /url: /howto/default.asp
+          - link "SQL Examples" [ref=e713] [cursor=pointer]:
+            - /url: /sql/sql_examples.asp
+          - link "Python Examples" [ref=e714] [cursor=pointer]:
+            - /url: /python/python_examples.asp
+          - link "W3.CSS Examples" [ref=e715] [cursor=pointer]:
+            - /url: /w3css/w3css_examples.asp
+          - link "Bootstrap Examples" [ref=e716] [cursor=pointer]:
+            - /url: /bootstrap/bootstrap_examples.asp
+          - link "PHP Examples" [ref=e717] [cursor=pointer]:
+            - /url: /php/php_examples.asp
+          - link "Java Examples" [ref=e718] [cursor=pointer]:
+            - /url: /java/java_examples.asp
+          - link "XML Examples" [ref=e719] [cursor=pointer]:
+            - /url: /xml/xml_examples.asp
+          - link "jQuery Examples" [ref=e720] [cursor=pointer]:
+            - /url: /jquery/jquery_examples.asp
+        - generic [ref=e721]:
+          - link "Get Certified" [ref=e722] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/course-catalog
+            - heading "Get Certified" [level=5] [ref=e723]
+          - link "HTML Certificate" [ref=e724] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/html-certificate
+          - link "CSS Certificate" [ref=e725] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/css-certificate
+          - link "JavaScript Certificate" [ref=e726] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/javascript-certificate
+          - link "Front End Certificate" [ref=e727] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/front-end-certificate
+          - link "SQL Certificate" [ref=e728] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/sql-certificate
+          - link "Python Certificate" [ref=e729] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/python-certificate
+          - link "PHP Certificate" [ref=e730] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/php-certificate
+          - link "jQuery Certificate" [ref=e731] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/jquery-certificate
+          - link "Java Certificate" [ref=e732] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/java-certificate
+          - link "C++ Certificate" [ref=e733] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate
+          - link "C# Certificate" [ref=e734] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate-1
+          - link "XML Certificate" [ref=e735] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/xml-certificate
+      - generic [ref=e736]:
+        - link "" [ref=e737] [cursor=pointer]:
+          - /url: https://www.youtube.com/@w3schools
+          - generic [ref=e738]: 
+        - link "" [ref=e739] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/w3schools.com/
+          - generic [ref=e740]: 
+        - link "" [ref=e741] [cursor=pointer]:
+          - /url: https://discord.com/invite/w3schools
+          - generic [ref=e742]: 
+        - link "" [ref=e743] [cursor=pointer]:
+          - /url: https://www.facebook.com/w3schoolscom/
+          - generic [ref=e744]: 
+        - link "" [ref=e745] [cursor=pointer]:
+          - /url: https://www.instagram.com/w3schools.com_official/
+          - generic [ref=e746]: 
+        - link "FORUM" [ref=e747] [cursor=pointer]:
+          - /url: /forum/index.php
+        - link "ABOUT" [ref=e748] [cursor=pointer]:
+          - /url: /about/default.asp
+        - link "CAMPUS" [ref=e749] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/pages/for-teams
+      - generic [ref=e750]:
+        - text: W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning. Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness of all content. While using W3Schools, you agree to have read and accepted our
+        - link "terms of use" [ref=e751] [cursor=pointer]:
+          - /url: /about/about_copyright.asp
+        - text: ", cookies and"
+        - link "privacy policy" [ref=e752] [cursor=pointer]:
+          - /url: /about/about_privacy.asp
+        - text: .
+        - link "Copyright 1999-2026" [ref=e753] [cursor=pointer]:
+          - /url: /about/about_copyright.asp
+        - text: by Refsnes Data. All Rights Reserved.
+        - link "W3Schools is Powered by W3.CSS" [ref=e754] [cursor=pointer]:
+          - /url: //www.w3schools.com/w3css/default.asp
+        - text: .
+  - generic [ref=e755]:
+    - iframe [ref=e758]:
+      - generic [active] [ref=f212e1]:
+        - link "Unmute" [ref=f212e3] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f212e5]:
+          - iframe [ref=f212e7]:
+            
+          - generic [ref=f212e8]:
+            - generic [ref=f212e10]: Ad
+            - img [ref=f212e12]
+    - img [ref=e760] [cursor=pointer]
+```

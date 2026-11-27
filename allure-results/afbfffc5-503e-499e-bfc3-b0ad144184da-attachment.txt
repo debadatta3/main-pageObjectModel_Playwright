@@ -1,0 +1,48 @@
+Error occurred: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByText('Open link in new tab')
+
+    at C:\Users\mishr\OneDrive\Desktop\playwright-workplace\tests\practiceClass.spec.ts:8:48 {
+  name: 'Error',
+  [Symbol(step)]: {
+    location: {
+      file: 'C:\\Users\\mishr\\OneDrive\\Desktop\\playwright-workplace\\tests\\practiceClass.spec.ts',
+      line: 8,
+      column: 48
+    },
+    category: 'pw:api',
+    title: "Click getByText('Open link in new tab')",
+    apiName: 'locator.click',
+    params: {
+      selector: 'internal:text="Open link in new tab"i',
+      strict: true,
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@36',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@36',
+      _title: "Click getByText('Open link in new tab')",
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1793896524392,
+    error: {
+      message: 'Error: locator.click: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('Open link in new tab')\x1B[22m\n",
+      stack: 'Error: locator.click: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for getByText('Open link in new tab')\x1B[22m\n" +
+        '\n' +
+        '    at C:\\Users\\mishr\\OneDrive\\Desktop\\playwright-workplace\\tests\\practiceClass.spec.ts:8:48',
+      cause: undefined
+    }
+  }
+}

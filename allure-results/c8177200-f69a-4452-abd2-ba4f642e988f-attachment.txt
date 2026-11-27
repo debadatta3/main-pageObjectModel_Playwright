@@ -1,0 +1,8 @@
+confirm
+Select Ok or Cancel
+Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 907,
+  [Symbol(trigger_async_id_symbol)]: 740,
+  [Symbol(kResourceStore)]: undefined
+}

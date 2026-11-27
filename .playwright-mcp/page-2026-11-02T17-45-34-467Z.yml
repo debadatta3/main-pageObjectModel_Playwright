@@ -1,0 +1,157 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - list [ref=e8]:
+      - listitem [ref=e9]:
+        - link " Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e11]: 
+          - text: Homepage
+      - listitem [ref=e12]:
+        - link "  Single UI Elements" [ref=e13] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e14]: 
+          - generic [ref=e15]: 
+          - text: Single UI Elements
+      - listitem [ref=e16]:
+        - link "  Forms" [ref=e17] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e18]: 
+          - generic [ref=e19]: 
+          - text: Forms
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - link "Practice Form" [ref=e22] [cursor=pointer]:
+              - /url: /forms/practice-form
+    - generic [ref=e23]:
+      - generic [ref=e25]:
+        - heading "Student Registration Form" [level=5] [ref=e26]
+        - generic [ref=e27]:
+          - generic [ref=e29]:
+            - generic [ref=e30]: First Name*
+            - textbox "First Name*" [ref=e31]:
+              - /placeholder: First Name
+          - generic [ref=e33]:
+            - generic [ref=e34]: Last Name*
+            - textbox "Last Name*" [ref=e35]:
+              - /placeholder: Last Name
+        - generic [ref=e36]:
+          - generic [ref=e37]: Email
+          - textbox "Email" [ref=e38]:
+            - /placeholder: name@example.com
+        - generic [ref=e39]:
+          - generic [ref=e40]: Gender*
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - radio "Male" [ref=e43]
+              - generic [ref=e44]: Male
+            - generic [ref=e45]:
+              - radio "Female" [ref=e46]
+              - generic [ref=e47]: Female
+            - generic [ref=e48]:
+              - radio "Other" [ref=e49]
+              - generic [ref=e50]: Other
+        - generic [ref=e51]:
+          - generic [ref=e52]: Mobile (10 Digits)*
+          - textbox "Mobile (10 Digits)*" [ref=e53]:
+            - /placeholder: Mobile Number
+        - generic [ref=e54]:
+          - generic [ref=e55]: Date of Birth
+          - generic [ref=e56]:
+            - textbox "Date of Birth" [active] [ref=e57] [cursor=pointer]: 02 Nov 2026
+            - button "event" [ref=e58] [cursor=pointer]
+        - generic [ref=e60]:
+          - generic [ref=e61]: Subjects
+          - textbox "Type to search subjects..." [ref=e63]
+        - generic [ref=e64]:
+          - generic [ref=e65]: Hobbies
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - checkbox "Sports" [ref=e68]
+              - generic [ref=e69]: Sports
+            - generic [ref=e70]:
+              - checkbox "Reading" [ref=e71]
+              - generic [ref=e72]: Reading
+            - generic [ref=e73]:
+              - checkbox "Music" [ref=e74]
+              - generic [ref=e75]: Music
+        - generic [ref=e76]:
+          - generic [ref=e77]: Picture
+          - button "Picture" [ref=e79] [cursor=pointer]
+        - generic [ref=e80]:
+          - generic [ref=e81]: Current Address
+          - textbox "Current Address" [ref=e82]
+        - generic [ref=e83]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: State
+            - generic [ref=e87]: Select State
+          - generic [ref=e92]:
+            - generic [ref=e93]: City
+            - generic [ref=e94]: Select City
+        - button "Submit" [ref=e95] [cursor=pointer]
+      - generic [ref=e96]: Ad placeholder - This element may overlap with form fields during automation
+  - generic [ref=e97]:
+    - link "Contact" [ref=e98] [cursor=pointer]:
+      - /url: /contact/
+    - link "What's new" [ref=e99] [cursor=pointer]:
+      - /url: /whats_new/
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - text: "© 2026 Copyright:"
+      - link "www.qa-practice.com" [ref=e102] [cursor=pointer]:
+        - /url: https://www.qa-practice.com/
+  - generic [ref=e104]:
+    - generic [ref=e105]:
+      - generic [ref=e106] [cursor=pointer]: 
+      - generic [ref=e108] [cursor=pointer]: November 2026
+      - generic [ref=e109] [cursor=pointer]: 
+    - table [ref=e111]:
+      - rowgroup [ref=e112]:
+        - row [ref=e113]:
+          - columnheader "S" [ref=e114]
+          - columnheader "M" [ref=e116]
+          - columnheader "T" [ref=e118]
+          - columnheader "W" [ref=e120]
+          - columnheader "T" [ref=e122]
+          - columnheader "F" [ref=e124]
+          - columnheader "S" [ref=e126]
+      - rowgroup [ref=e128]:
+        - row [ref=e129]:
+          - cell "1" [ref=e130] [cursor=pointer]
+          - cell "2" [ref=e132] [cursor=pointer]
+          - cell "3" [ref=e134] [cursor=pointer]
+          - cell "4" [ref=e136] [cursor=pointer]
+          - cell "5" [ref=e138] [cursor=pointer]
+          - cell "6" [ref=e140] [cursor=pointer]
+          - cell "7" [ref=e142] [cursor=pointer]
+        - row [ref=e144]:
+          - cell "8" [ref=e145] [cursor=pointer]
+          - cell "9" [ref=e147] [cursor=pointer]
+          - cell "10" [ref=e149] [cursor=pointer]
+          - cell "11" [ref=e151] [cursor=pointer]
+          - cell "12" [ref=e153] [cursor=pointer]
+          - cell "13" [ref=e155] [cursor=pointer]
+          - cell "14" [ref=e157] [cursor=pointer]
+        - row [ref=e159]:
+          - cell "15" [ref=e160] [cursor=pointer]
+          - cell "16" [ref=e162] [cursor=pointer]
+          - cell "17" [ref=e164] [cursor=pointer]
+          - cell "18" [ref=e166] [cursor=pointer]
+          - cell "19" [ref=e168] [cursor=pointer]
+          - cell "20" [ref=e170] [cursor=pointer]
+          - cell "21" [ref=e172] [cursor=pointer]
+        - row [ref=e174]:
+          - cell "22" [ref=e175] [cursor=pointer]
+          - cell "23" [ref=e177] [cursor=pointer]
+          - cell "24" [ref=e179] [cursor=pointer]
+          - cell "25" [ref=e181] [cursor=pointer]
+          - cell "26" [ref=e183] [cursor=pointer]
+          - cell "27" [ref=e185] [cursor=pointer]
+          - cell "28" [ref=e187] [cursor=pointer]
+        - row [ref=e189]:
+          - cell "29" [ref=e190] [cursor=pointer]
+          - cell "30" [ref=e192] [cursor=pointer]
+          - cell "1" [ref=e194] [cursor=pointer]
+          - cell "2" [ref=e196] [cursor=pointer]
+          - cell "3" [ref=e198] [cursor=pointer]
+          - cell "4" [ref=e200] [cursor=pointer]
+          - cell "5" [ref=e202] [cursor=pointer]
