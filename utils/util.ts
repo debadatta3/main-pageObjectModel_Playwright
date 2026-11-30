@@ -1,5 +1,6 @@
 import {test} from '@playwright/test'
 import {logIn} from '../pages/logIn.page'
+import xlsx from 'xlsx'
 
 let login :logIn
 
@@ -7,8 +8,11 @@ test.beforeEach(async ({page})=>{
     login = new logIn(page);
 })
 
-test.beforeAll(async ({page})=>{
-    login = new logIn(page);
-})
 
-export { login };
+const workbook = xlsx.readFile('./testdata/logIn.xlsx');
+const sheet = workbook.Sheets[workbook.SheetNames[0]]
+const datas = xlsx.utils.sheet_to_json<{ url: string; username: string; password: string }>(sheet)
+
+
+
+export { login, datas };

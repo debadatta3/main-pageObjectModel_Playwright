@@ -1,6 +1,5 @@
 import {test} from '@playwright/test'
-import {login} from '../utils/util'
-import datas from '../testdata/logIn.json'
+import {login, datas} from '../utils/util'
 
 for(let data of datas)
 {
