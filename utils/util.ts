@@ -11,8 +11,8 @@ test.beforeEach(async ({page})=>{
 
 const workbook = xlsx.readFile('./testdata/logIn.xlsx');
 const sheet = workbook.Sheets[workbook.SheetNames[0]]
-const datas = xlsx.utils.sheet_to_json<{ url: string; username: string; password: string }>(sheet)
+const ExcelDatas = xlsx.utils.sheet_to_json<{ url: string; username: string; password: string }>(sheet)
 
 
 
-export { login, datas };
+export { login, ExcelDatas };
