@@ -22,6 +22,6 @@ export class logIn
         await this.username.fill(username);
         await this.password.fill(password);
         await this.logIn.click();
-        expect.soft(this.error).not.toBeVisible();
+        await expect.soft(this.error).not.toBeVisible();
     }
 }
