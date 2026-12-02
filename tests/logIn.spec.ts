@@ -6,7 +6,7 @@ for(let data of ExcelDatas)
 {
     test(`For ${data.username} to OrangeHrm`, async()=>
     {
-        await loginPage.login(url, username, password);
+        await loginPage.login(url, username, String(password));
     })
 
 }
